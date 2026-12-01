@@ -1,160 +1,160 @@
 {
-  "date": "2026-11-28",
-  "renderedAt": "2026-11-28T02:09:01.091Z",
+  "date": "2026-12-01",
+  "renderedAt": "2026-12-01T09:04:42.992Z",
   "posts": [
     {
-      "id": "20261128-you-clean-your-pc-with-booster-apps",
+      "id": "20261201-your-laptop-is-always-hot",
       "slot": 0,
-      "niche": "it-support",
-      "nicheLabel": "IT Support & Troubleshooting",
-      "accent": "#00E5FF",
-      "emoji": "🛠️",
+      "niche": "hardware",
+      "nicheLabel": "Laptops & PC Hardware",
+      "accent": "#8FE3B0",
+      "emoji": "💻",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You 'clean' your PC with booster apps",
+      "title": "Your laptop is always hot",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You 'clean' your PC with booster apps\nThey delete the wrong things and claim to fix problems you don't have."
+          "text": "Your laptop is always hot\nDust and dried thermal paste silently throttle performance."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — They delete the wrong things and claim to fix problems you don't have."
+          "text": "WHY IT'S A PROBLEM — Dust and dried thermal paste silently throttle performance."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Use Settings > Storage and Disk Cleanup — nothing more."
+          "text": "THE FIX — Clean the vents quarterly, repaste every couple of years."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYou 'clean' your PC with booster apps\n\nWhy it's a problem: They delete the wrong things and claim to fix problems you don't have.\nThe fix: Use Settings > Storage and Disk Cleanup — nothing more.\n\nSave this before it becomes a repair bill →\n\n#pchelp #fixyourpc #techsupport #windows #pc\n\n@theitsupportguru — daily tech fixes for IT pros.\n\nWhat's your fix for this one? Drop it in the comments.",
+      "caption": "🚩 DAILY RED FLAG\n\nYour laptop is always hot\n\nWhy it's a problem: Dust and dried thermal paste silently throttle performance.\nThe fix: Clean the vents quarterly, repaste every couple of years.\n\nSave this before it becomes a repair bill →\n\n#techreview #laptop #hardware #cpu #ssd\n\n@theitsupportguru — daily tech fixes for IT pros.\n\nTag the coworker who needs this one.",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261128-you-clean-your-pc-with-booster-apps/01.png",
-        "out/instagram-ready/20261128-you-clean-your-pc-with-booster-apps/02.png",
-        "out/instagram-ready/20261128-you-clean-your-pc-with-booster-apps/03.png",
-        "out/instagram-ready/20261128-you-clean-your-pc-with-booster-apps/04.png"
+        "out/instagram-ready/20261201-your-laptop-is-always-hot/01.png",
+        "out/instagram-ready/20261201-your-laptop-is-always-hot/02.png",
+        "out/instagram-ready/20261201-your-laptop-is-always-hot/03.png",
+        "out/instagram-ready/20261201-your-laptop-is-always-hot/04.png"
       ]
     },
     {
-      "id": "20261128-antivirus-means-you-can-t-get-hacked",
+      "id": "20261201-you-must-charge-your-iphone-to-100",
       "slot": 1,
-      "niche": "security",
-      "nicheLabel": "Cybersecurity & Privacy",
-      "accent": "#FF4D4D",
-      "emoji": "🔐",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "Antivirus means you can't get hacked",
+      "title": "You must charge your iPhone to 100%",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Antivirus means you can't get hacked"
+          "text": "You must charge your iPhone to 100%"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — AV catches known malware, not the social engineering that steals most accounts and sessions. The weakest link is always the human."
+          "text": "THE TRUTH — Lithium batteries age fastest at the extremes. Charging to 80% for daily use keeps meaningful capacity for years instead of months."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Antivirus means you can't get hacked\nTruth: AV catches known malware, not the social engineering that steals most accounts and sessions. The weakest link is always the human.\n\nShare this with the person who still believes it →\n\n#2fa #security #cyberdefense #infosec #phishing\n\n@theitsupportguru — separating tech fact from fiction.\n\nBookmark this — you'll need it at 2am.",
+      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: You must charge your iPhone to 100%\nTruth: Lithium batteries age fastest at the extremes. Charging to 80% for daily use keeps meaningful capacity for years instead of months.\n\nShare this with the person who still believes it →\n\n#macos #appletips #apple #iphone #ios\n\n@theitsupportguru — separating tech fact from fiction.\n\nTag the coworker who needs this one.",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261128-antivirus-means-you-can-t-get-hacked/01.png",
-        "out/instagram-ready/20261128-antivirus-means-you-can-t-get-hacked/02.png",
-        "out/instagram-ready/20261128-antivirus-means-you-can-t-get-hacked/03.png"
+        "out/instagram-ready/20261201-you-must-charge-your-iphone-to-100/01.png",
+        "out/instagram-ready/20261201-you-must-charge-your-iphone-to-100/02.png",
+        "out/instagram-ready/20261201-you-must-charge-your-iphone-to-100/03.png"
       ]
     },
     {
-      "id": "20261128-how-to-actually-verify-ai-output",
+      "id": "20261201-the-hidden-windows-tools-nobody-uses",
       "slot": 2,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "How to actually verify AI output",
+      "title": "The hidden Windows tools nobody uses",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "How to actually verify AI output\nAsk for a source for every key claim"
+          "text": "The hidden Windows tools nobody uses\n`sfc /scannow` repairs corrupted system files"
         },
         {
           "kind": "facts",
-          "text": "Ask for a source for every key claim\nIndependently check the top two sources\nWatch for plausible-but-wrong dates and names\nTreat AI as a lead, never the verdict\nWhen in doubt, mark it unverified"
+          "text": "`sfc /scannow` repairs corrupted system files\n`DISM /Online /Cleanup-Image /RestoreHealth` fixes the store\n`msinfo32` exports a full hardware report\n`resmon` shows what's actually maxing your disk\n`gpresult` reveals every applied policy at once"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "How to actually verify AI output 🔓\n\nInsider knowledge, free.\n\n• Ask for a source for every key claim\n• Independently check the top two sources\n• Watch for plausible-but-wrong dates and names\n• Treat AI as a lead, never the verdict\n\nSave this — it'll be your shortcut later →\n\n#futuretech #artificialintelligence #chatgpt #aitools #machinelearning\n\n@theitsupportguru — the IT secrets nobody else shares.\n\nSave this for the next ticket.",
+      "caption": "The hidden Windows tools nobody uses 🔓\n\nInsider knowledge, free.\n\n• `sfc /scannow` repairs corrupted system files\n• `DISM /Online /Cleanup-Image /RestoreHealth` fixes the store\n• `msinfo32` exports a full hardware report\n• `resmon` shows what's actually maxing your disk\n\nSave this — it'll be your shortcut later →\n\n#pchelp #windows11 #sysadmin #helpdesk #techsupport\n\n@theitsupportguru — the IT secrets nobody else shares.\n\nShare this with the colleague who keeps asking.",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261128-how-to-actually-verify-ai-output/01.png",
-        "out/instagram-ready/20261128-how-to-actually-verify-ai-output/02.png",
-        "out/instagram-ready/20261128-how-to-actually-verify-ai-output/03.png"
+        "out/instagram-ready/20261201-the-hidden-windows-tools-nobody-uses/01.png",
+        "out/instagram-ready/20261201-the-hidden-windows-tools-nobody-uses/02.png",
+        "out/instagram-ready/20261201-the-hidden-windows-tools-nobody-uses/03.png"
       ]
     },
     {
-      "id": "20261128-monitor-your-laptop-s-real-temps",
+      "id": "20261201-create-a-strong-memorable-passphrase",
       "slot": 3,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Monitor your laptop's real temps",
+      "title": "Create a strong, memorable passphrase",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Monitor your laptop's real temps\nInstall a lightweight temp tool (open-source)"
+          "text": "Create a strong, memorable passphrase\nPick four random words, e.g. Guitar-Maple-Frost-Cedar"
         },
         {
           "kind": "step",
-          "text": "Install a lightweight temp tool (open-source)"
+          "text": "Pick four random words, e.g. Guitar-Maple-Frost-Cedar"
         },
         {
           "kind": "step",
-          "text": "Run a 15-minute stress load or a game"
+          "text": "Keep it long — 16+ characters"
         },
         {
           "kind": "step",
-          "text": "Watch CPU/GPU temps while under load"
+          "text": "Add symbols only if a site demands them"
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "Monitor your laptop's real temps 💻\n\n1. Install a lightweight temp tool (open-source)\n2. Run a 15-minute stress load or a game\n3. Watch CPU/GPU temps while under load\n\nSave this for the next ticket →\n\n#benchmark #cpu #pc #ssd #laptop\n\n@theitsupportguru — daily tech intel for IT pros.\n\nSave time, save money, save your devices. Follow for 5 posts a day.",
+      "caption": "Create a strong, memorable passphrase 🔐\n\n1. Pick four random words, e.g. Guitar-Maple-Frost-Cedar\n2. Keep it long\n     ✓ 16+ characters\n3. Add symbols only if a site demands them\n\nSave this for the next ticket →\n\n#phishing #cybersectips #cyberdefense #cybersecurity #datasecurity\n\n@theitsupportguru — daily tech intel for IT pros.\n\nSave this for the next ticket.",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261128-monitor-your-laptop-s-real-temps/01.png",
-        "out/instagram-ready/20261128-monitor-your-laptop-s-real-temps/02.png",
-        "out/instagram-ready/20261128-monitor-your-laptop-s-real-temps/03.png",
-        "out/instagram-ready/20261128-monitor-your-laptop-s-real-temps/04.png",
-        "out/instagram-ready/20261128-monitor-your-laptop-s-real-temps/05.png"
+        "out/instagram-ready/20261201-create-a-strong-memorable-passphrase/01.png",
+        "out/instagram-ready/20261201-create-a-strong-memorable-passphrase/02.png",
+        "out/instagram-ready/20261201-create-a-strong-memorable-passphrase/03.png",
+        "out/instagram-ready/20261201-create-a-strong-memorable-passphrase/04.png",
+        "out/instagram-ready/20261201-create-a-strong-memorable-passphrase/05.png"
       ]
     }
   ]

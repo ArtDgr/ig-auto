@@ -386,5 +386,34 @@
       "dueAt": "2026-11-28T04:00:00.000Z",
       "niche": "gadgets"
     }
+  },
+  "2026-12-04": {
+    "0": {
+      "postId": "20261204-you-ve-never-checked-iphone-battery-health",
+      "bufferId": "6b11ceed9d07e0afd53527c4",
+      "dueAt": "2026-12-04T01:06:00.000Z",
+      "niche": "apple",
+      "title": "You've never checked iPhone battery health"
+    },
+    "2": {
+      "postId": "20261204-ops-rules-that-prevent-the-worst-outages",
+      "bufferId": "6b11ceebec832d74e310d577",
+      "dueAt": "2026-12-04T08:06:00.000Z",
+      "niche": "cloud-devops",
+      "title": "Ops rules that prevent the worst outages"
+    },
+    "4": {
+      "postId": "20261204-gadget-focus-deals-galaxy-fold-8-450-off-free-buds-pixelsnap-stand-24",
+      "bufferId": "6b11ceef9d07e0afd5352887",
+      "dueAt": "2026-12-04T07:36:00.000Z",
+      "niche": "gadgets",
+      "title": "Deals: Galaxy Fold 8 $450 off + FREE Buds, Pixelsnap…"
+    },
+    "reel": {
+      "file": "20261204-apple-backs-nsa-bid-for-stronger-encryption-to-protect-again.mp4",
+      "bufferId": "6b11cef2ee1c4715d3f62901",
+      "dueAt": "2026-12-04T04:00:00.000Z",
+      "niche": "apple"
+    }
   }
 }

@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T15:45:40.996Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T20:19:38.891Z",
   "posts": [
     {
-      "id": "20261203-your-phone-hits-0-by-3pm",
+      "id": "20261204-you-ve-never-checked-iphone-battery-health",
       "slot": 0,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "Your phone hits 0% by 3pm",
+      "title": "You've never checked iPhone battery health",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Your phone hits 0% by 3pm\nThat's a worn battery or a background app hogging power."
+          "text": "You've never checked iPhone battery\nA worn battery dies at the worst moment."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — That's a worn battery or a background app hogging power."
+          "text": "WHY IT'S A PROBLEM — A worn battery dies at the worst moment."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Check battery health and Settings > Battery for the biggest drainer."
+          "text": "THE FIX — Settings > Battery > Battery Health — one tap."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 Your phone hits 0% by 3pm #smartphone #Android #techtips Follow for daily tech intel.",
+      "caption": "🚩 You've never checked iPhone battery health #macOS #iOS #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261203-you-need-the-most-expensive-model",
+      "id": "20261204-you-need-the-most-expensive-model",
       "slot": 1,
       "niche": "ai",
       "nicheLabel": "AI & Machine Learning",
@@ -63,83 +63,112 @@
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: You need the most expensive model Truth: Small models handle most daily tasks — summarising, translating, drafting — faster and… #MachineLearning #AI #tech Follow for daily tech intel.",
+      "caption": "🛑 Myth: You need the most expensive model Truth: Small models handle most daily tasks — summarising, translating, drafting — faster and… #AI #GenAI #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261203-why-works-on-my-machine-finally-died",
+      "id": "20261204-the-upgrade-that-changes-everything",
       "slot": 2,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "hardware",
+      "nicheLabel": "Laptops & PC Hardware",
+      "accent": "#8FE3B0",
+      "emoji": "💻",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "Why 'works on my machine' finally died",
+      "title": "The upgrade that changes everything",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Why 'works on my machine' finally died\nDocker packages the app with its runtime"
+          "text": "The upgrade that changes everything\nSSD over HDD is the single biggest speed gain"
         },
         {
           "kind": "facts",
-          "text": "Docker packages the app with its runtime\nDev and prod now run identical containers\nConfig drift is the real enemy, not the code\nIaC makes every change reviewable in PRs\nLocal repros became a checkbox, not a mystery"
+          "text": "SSD over HDD is the single biggest speed gain\nRAM matters when tabs pile up — check Task Manager first\nA laptop stand unlocks bottom airflow\nClean vents quarterly — dust is the silent throttler\n`powercfg /batteryreport` shows true battery health"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 Why 'works on my machine' finally died — Docker packages the app with its runtime #DevOps #AWS #itsupportguru Follow for daily tech intel.",
+      "caption": "🔓 The upgrade that changes everything — SSD over HDD is the single biggest speed gain #hardware #PC #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261203-buy-a-laptop-that-fits-your-work",
+      "id": "20261204-stop-apps-tracking-your-every-move",
       "slot": 3,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Buy a laptop that fits your work",
+      "title": "Stop apps tracking your every move",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Buy a laptop that fits your work\nList the three apps that slow your current PC"
+          "text": "Stop apps tracking your every move\nSettings > Privacy > Location services"
         },
         {
           "kind": "step",
-          "text": "List the three apps that slow your current PC"
+          "text": "Settings > Privacy > Location services"
         },
         {
           "kind": "step",
-          "text": "Match CPU tier and RAM to that list"
+          "text": "Deny location for apps that don't need it"
         },
         {
           "kind": "step",
-          "text": "Confirm the port needs — USB-C, HDMI, storage"
+          "text": "Revoke camera and mic access you don't use"
         },
         {
           "kind": "step",
-          "text": "Get 16GB+ RAM and an SSD minimum"
+          "text": "Reset your advertising ID"
         },
         {
           "kind": "step",
-          "text": "Buy from a brand with known reliability and warranty."
+          "text": "You keep your data — apps still work the same."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "💻 Buy a laptop that fits your work #PC #GPU #tech Follow for daily tech intel.",
+      "caption": "📱 Stop apps tracking your every move #tech #Android #techtips Follow for daily tech intel.",
+      "status": "pending"
+    },
+    {
+      "id": "20261204-gadget-focus-deals-galaxy-fold-8-450-off-free-buds-pixelsnap-stand-24",
+      "slot": 4,
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
+      "format": "carousel",
+      "kind": "gadget-focus",
+      "title": "Deals: Galaxy Fold 8 $450 off + FREE Buds, Pixelsnap…",
+      "source": "9to5Google",
+      "link": "https://9to5google.com/2026/12/02/deals-fold-8-free-buds-pixel-watch-5-lenovo-idea-tab/",
+      "slides": [
+        {
+          "kind": "hook",
+          "text": "Deals: Galaxy Fold 8 $450 off + FREE Buds\nDeals: Galaxy Fold 8 $450 off + FREE Buds, Pixelsnap Stand $24, Pixel Watch 5 $115 off, Lenovo…"
+        },
+        {
+          "kind": "brief",
+          "text": "However, Samsung has now launched its official Cyber Week event with up to $800 in trade credit and as much as $450 straight cash…"
+        },
+        {
+          "kind": "cta",
+          "text": "Save this story — you'll want it later."
+        }
+      ],
+      "caption": "📱 Deals: Galaxy Fold 8 $450 off + FREE Buds, Pixelsnap… (9to5Google) https://9to5google.com/2026/12/02/deals-fold-8-free-buds-pixel-watch-5-lenovo-idea-tab/ #Android #gadgets #techtips Follow for daily tech intel.",
       "status": "pending"
     }
   ],

@@ -415,5 +415,27 @@
       "dueAt": "2026-12-04T04:00:00.000Z",
       "niche": "apple"
     }
+  },
+  "2026-12-05": {
+    "0": {
+      "postId": "20261205-you-bought-a-laptop-on-the-spec-sheet-alone",
+      "bufferId": "6b1370a0eaa13026b62dbce2",
+      "dueAt": "2026-12-05T08:52:00.000Z",
+      "niche": "hardware",
+      "title": "You bought a laptop on the spec sheet alone"
+    },
+    "3": {
+      "postId": "20261205-fix-a-pc-that-won-t-boot-to-windows",
+      "bufferId": "6b13709eeaa13026b62db94f",
+      "dueAt": "2026-12-05T08:08:00.000Z",
+      "niche": "it-support",
+      "title": "Fix a PC that won't boot to Windows"
+    },
+    "reel": {
+      "file": "20261205-apple-google-microsoft-anthropic-all-urge-adoption-of-post-q.mp4",
+      "bufferId": "6b1370a27dfe7571aa1c54f4",
+      "dueAt": "2026-12-05T04:00:00.000Z",
+      "niche": "apple"
+    }
   }
 }

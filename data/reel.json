@@ -1,26 +1,26 @@
 {
-  "date": "20261204",
+  "date": "20261205",
   "deck": {
-    "id": "apple-backs-nsa-bid-for-stronger-encryption-to-protect-again",
+    "id": "apple-google-microsoft-anthropic-all-urge-adoption-of-post-q",
     "niche": "apple",
-    "href": "https://www.macworld.com/article/3305166/apple-backs-nsa-bid-for-stronger-encryption-to-protect-against-ai.html",
-    "title": "Apple backs NSA bid for stronger encryption to protect against AI",
+    "href": "https://appleinsider.com/articles/26/12/03/apple-google-microsoft-anthropic-all-urge-adoption-of-post-quantum-encryption?utm_source=rss",
+    "title": "Apple, Google, Microsoft, Anthropic all urge adoption of post-quantum…",
     "pillar": "DAILY IT FIX",
     "slides": [
       {
-        "text": "Apple backs NSA bid for stronger encryption…",
+        "text": "Apple, Google, Microsoft, Anthropic all urg…",
         "kind": "hook"
       },
       {
-        "text": "Macworld On December 2, the cybersecurity world had a bit of a freak-out when t…",
+        "text": "Very late on Wednesday night, Apple, Amazon, Anthropic, Google, Cloudflare, Mic…",
         "kind": "body"
       },
       {
-        "text": "It’s all theoretical for now, as it would require a quantum computer far more p…",
+        "text": "Apple already has adopted post-quantum encryption, and it wants everybody to As…",
         "kind": "body"
       },
       {
-        "text": "As a result of this paper and NSA warning, Apple and a bunch of the biggest tec…",
+        "text": "There is the likelihood that that power coupled with AI-generated algorithms ca…",
         "kind": "body"
       },
       {
@@ -29,5 +29,5 @@
       }
     ]
   },
-  "caption": "Apple backs NSA bid for stronger encryption to protect against AI.\n\nSave this fix for later.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily\n\n@theitsupportguru — daily IT fixes for IT pros."
+  "caption": "Apple, Google, Microsoft, Anthropic all urge adoption of post-quantum.\n\nSave this fix for later.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily\n\n@theitsupportguru — daily IT fixes for IT pros."
 }

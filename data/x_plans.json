@@ -1,103 +1,103 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-03T20:19:38.891Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:01:52.272Z",
   "posts": [
     {
-      "id": "20261204-you-ve-never-checked-iphone-battery-health",
+      "id": "20261205-you-ve-never-run-a-battery-report",
       "slot": 0,
-      "niche": "apple",
-      "nicheLabel": "Apple & macOS",
-      "accent": "#C7E1FF",
-      "emoji": "🍎",
+      "niche": "hardware",
+      "nicheLabel": "Laptops & PC Hardware",
+      "accent": "#8FE3B0",
+      "emoji": "💻",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You've never checked iPhone battery health",
+      "title": "You've never run a battery report",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You've never checked iPhone battery\nA worn battery dies at the worst moment."
+          "text": "You've never run a battery report\nLaptop batteries degrade silently."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — A worn battery dies at the worst moment."
+          "text": "WHY IT'S A PROBLEM — Laptop batteries degrade silently."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Settings > Battery > Battery Health — one tap."
+          "text": "THE FIX — Run `powercfg /batteryreport` before you trust a 'like new' listing."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 You've never checked iPhone battery health #macOS #iOS #itsupportguru Follow for daily tech intel.",
+      "caption": "🚩 You've never run a battery report #PC #GPU #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261204-you-need-the-most-expensive-model",
+      "id": "20261205-more-ram-always-makes-your-pc-faster",
       "slot": 1,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "You need the most expensive model",
+      "title": "More RAM always makes your PC faster",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You need the most expensive model"
+          "text": "More RAM always makes your PC faster"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Small models handle most daily tasks — summarising, translating, drafting — faster and cheaper. Reach for the frontier model only for deep reasoning."
+          "text": "THE TRUTH — Adding RAM only helps if you're actually running out of it. If Task Manager shows plenty free, the extra stick just collects dust."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: You need the most expensive model Truth: Small models handle most daily tasks — summarising, translating, drafting — faster and… #AI #GenAI #itsupportguru Follow for daily tech intel.",
+      "caption": "🛑 Myth: More RAM always makes your PC faster Truth: Adding RAM only helps if you're actually running out of it. If Task Manager shows plenty… #techsupport #Windows11 #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261204-the-upgrade-that-changes-everything",
+      "id": "20261205-5-security-habits-it-pros-actually-run",
       "slot": 2,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "The upgrade that changes everything",
+      "title": "5 security habits IT pros actually run",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "The upgrade that changes everything\nSSD over HDD is the single biggest speed gain"
+          "text": "5 security habits IT pros actually run\nPassword manager + unique password per site"
         },
         {
           "kind": "facts",
-          "text": "SSD over HDD is the single biggest speed gain\nRAM matters when tabs pile up — check Task Manager first\nA laptop stand unlocks bottom airflow\nClean vents quarterly — dust is the silent throttler\n`powercfg /batteryreport` shows true battery health"
+          "text": "Password manager + unique password per site\nAuthenticator app instead of SMS codes\nLock screen on every device, every time\nUpdates installed within days of release\nBackups tested by restore, not by 'it said success'"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 The upgrade that changes everything — SSD over HDD is the single biggest speed gain #hardware #PC #tech Follow for daily tech intel.",
+      "caption": "🔓 5 security habits IT pros actually run — Password manager + unique password per site #infosec #2FA #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261204-stop-apps-tracking-your-every-move",
+      "id": "20261205-set-up-a-better-morning-phone-routine",
       "slot": 3,
       "niche": "gadgets",
       "nicheLabel": "Smartphones & Gadgets",
@@ -106,69 +106,40 @@
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Stop apps tracking your every move",
+      "title": "Set up a better morning phone routine",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Stop apps tracking your every move\nSettings > Privacy > Location services"
+          "text": "Set up a better morning phone routine\nPlug in at night — 80% is plenty"
         },
         {
           "kind": "step",
-          "text": "Settings > Privacy > Location services"
+          "text": "Plug in at night — 80% is plenty"
         },
         {
           "kind": "step",
-          "text": "Deny location for apps that don't need it"
+          "text": "Glance at the lock screen, don't dive in"
         },
         {
           "kind": "step",
-          "text": "Revoke camera and mic access you don't use"
+          "text": "Clear junk notifications once a day"
         },
         {
           "kind": "step",
-          "text": "Reset your advertising ID"
+          "text": "Enable battery saver on your commute"
         },
         {
           "kind": "step",
-          "text": "You keep your data — apps still work the same."
+          "text": "Arrive with 90% and a clearer head."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "📱 Stop apps tracking your every move #tech #Android #techtips Follow for daily tech intel.",
-      "status": "pending"
-    },
-    {
-      "id": "20261204-gadget-focus-deals-galaxy-fold-8-450-off-free-buds-pixelsnap-stand-24",
-      "slot": 4,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
-      "format": "carousel",
-      "kind": "gadget-focus",
-      "title": "Deals: Galaxy Fold 8 $450 off + FREE Buds, Pixelsnap…",
-      "source": "9to5Google",
-      "link": "https://9to5google.com/2026/12/02/deals-fold-8-free-buds-pixel-watch-5-lenovo-idea-tab/",
-      "slides": [
-        {
-          "kind": "hook",
-          "text": "Deals: Galaxy Fold 8 $450 off + FREE Buds\nDeals: Galaxy Fold 8 $450 off + FREE Buds, Pixelsnap Stand $24, Pixel Watch 5 $115 off, Lenovo…"
-        },
-        {
-          "kind": "brief",
-          "text": "However, Samsung has now launched its official Cyber Week event with up to $800 in trade credit and as much as $450 straight cash…"
-        },
-        {
-          "kind": "cta",
-          "text": "Save this story — you'll want it later."
-        }
-      ],
-      "caption": "📱 Deals: Galaxy Fold 8 $450 off + FREE Buds, Pixelsnap… (9to5Google) https://9to5google.com/2026/12/02/deals-fold-8-free-buds-pixel-watch-5-lenovo-idea-tab/ #Android #gadgets #techtips Follow for daily tech intel.",
+      "caption": "📱 Set up a better morning phone routine #tech #smartphone #techtips Follow for daily tech intel.",
       "status": "pending"
     }
   ],

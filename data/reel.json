@@ -1,26 +1,26 @@
 {
-  "date": "20261205",
+  "date": "20261208",
   "deck": {
-    "id": "apple-google-microsoft-anthropic-all-urge-adoption-of-post-q",
+    "id": "meta-brings-muse-ai-agent-to-carplay",
     "niche": "apple",
-    "href": "https://appleinsider.com/articles/26/12/03/apple-google-microsoft-anthropic-all-urge-adoption-of-post-quantum-encryption?utm_source=rss",
-    "title": "Apple, Google, Microsoft, Anthropic all urge adoption of post-quantum…",
+    "href": "https://www.macrumors.com/2026/12/07/meta-muse-carplay/",
+    "title": "Meta Brings Muse AI Agent to CarPlay",
     "pillar": "DAILY IT FIX",
     "slides": [
       {
-        "text": "Apple, Google, Microsoft, Anthropic all urg…",
+        "text": "Meta Brings Muse AI Agent to CarPlay",
         "kind": "hook"
       },
       {
-        "text": "Very late on Wednesday night, Apple, Amazon, Anthropic, Google, Cloudflare, Mic…",
+        "text": "Meta today added CarPlay integration to its Muse AI app , so Muse users can now…",
         "kind": "body"
       },
       {
-        "text": "Apple already has adopted post-quantum encryption, and it wants everybody to As…",
+        "text": "Muse conversations sync from the iPhone to the &zwnj;CarPlay&zwnj; interface, w…",
         "kind": "body"
       },
       {
-        "text": "There is the likelihood that that power coupled with AI-generated algorithms ca…",
+        "text": "Muse can answer questions hands-free, but it cannot control vehicle or iPhone f…",
         "kind": "body"
       },
       {
@@ -29,5 +29,5 @@
       }
     ]
   },
-  "caption": "Apple, Google, Microsoft, Anthropic all urge adoption of post-quantum.\n\nSave this fix for later.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily\n\n@theitsupportguru — daily IT fixes for IT pros."
+  "caption": "Meta Brings Muse AI Agent to CarPlay.\n\nSave this fix for later.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily\n\n@theitsupportguru — daily IT fixes for IT pros."
 }

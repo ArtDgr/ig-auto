@@ -1,0 +1,15 @@
+{
+  "url": "https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/",
+  "fetched": "2026-12-08T06:32:05.692Z",
+  "paragraphs": [
+    "More than a year after the launch of NVIDIA’s GB10 ecosystem and the original DGX Spark, we find that NVIDIA’s mini-PC SoC is doing better than ever. Even with multiple price hikes from the ongoing DRAM and NAND supply shortages, all sources indicate that demand for the workstation mini-PCs remains flying high. Thanks to a continual improvement in models and a renewed demand for local systems for both agentic tasks and use as coding assistants, these mini-PCs have proven to still have a strong value proposition.",
+    "At this point, the list of hardware companies that have released a GB10 system is a who’s who of NVIDIA partners. And that list would not be complete without MSI, one of NVIDIA’s critical Taiwanese OEMs. Over the past year, the company has expanded its Xpert lineup of systems to include both a DGX Station system, the XpertStation WS300, and a GB10-based system in the form of the EdgeXpert MS-C931.",
+    "Like the other GB10 systems we have reviewed so far, this is a small-form-factor system in the vein of NVIDIA’s DGX Spark, aimed at the professional market. And for that pro market, the theme coming from NVIDIA is standardization: with NVIDIA exercising tight control over all of these GB10 SFF workstations, the core hardware in each and every one thus far has been the same. That means a GB10 SoC paired with 128GB of LPDDR5X memory, an M.2 SSD for storage, a ConnectX-7 NIC for high-bandwidth networking, all in a chassis just over 1 liter in volume.",
+    "This makes GB10 SFF systems remarkably consistent from one vendor to another, though it leaves limited room for hardware innovation from partners beyond cooling and SSD selection. Nonetheless, for a core NVIDIA partner that wants to be able to offer its own customers a full suite of NVIDIA-based systems, a GB10 offering is a must.",
+    "If you want to find the MSI EdgeXpert MS-C931 online, here is a Newegg affiliate link. Here is an Amazon affiliate link.",
+    "For their take on NVIDIA’s popular mini-PC platform, MSI is keeping things simple here with a small black box. Like the rest of the GB10 systems, the MSI EdgeXpert MS-C931 is about 151mm x 110mm x 52mm in size.",
+    "As with most other GB10 workstations on the market right now, the front of the EdgeXpert is quite plain. The top portion of the front panel showcases the MSI logo, meanwhile the entire lower portion is devoted to ventilation. You will not find a single port or button on the front of the system. Even the power button is in the rear. It makes for a very nondescript system, though the plain front also means that there is no easy way to tell when the system is turned on.",
+    "Otherwise, with dimensions of 151 x 151 x 52mm, MSI’s take on the Spark concept is ever so slightly larger than NVIDIA’s DGX Spark, and uses a similar front-to-back cooling design."
+  ],
+  "image": "https://www.servethehome.com/wp-content/uploads/2026/10/MSI-MS-C931-Front-1.jpg"
+}

@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T02:01:52.272Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:35:20.669Z",
   "posts": [
     {
-      "id": "20261205-you-ve-never-run-a-battery-report",
+      "id": "20261208-you-click-links-in-unexpected-emails",
       "slot": 0,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You've never run a battery report",
+      "title": "You click links in unexpected emails",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You've never run a battery report\nLaptop batteries degrade silently."
+          "text": "You click links in unexpected emails\nDisplay names lie — the address and URL are what matter."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Laptop batteries degrade silently."
+          "text": "WHY IT'S A PROBLEM — Display names lie — the address and URL are what matter."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Run `powercfg /batteryreport` before you trust a 'like new' listing."
+          "text": "THE FIX — Hover links, check the sender address, verify through the real site."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 You've never run a battery report #PC #GPU #itsupportguru Follow for daily tech intel.",
+      "caption": "🚩 You click links in unexpected emails #privacy #cybersecurity #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261205-more-ram-always-makes-your-pc-faster",
+      "id": "20261208-chatgpt-remembers-everything",
       "slot": 1,
-      "niche": "it-support",
-      "nicheLabel": "IT Support & Troubleshooting",
-      "accent": "#00E5FF",
-      "emoji": "🛠️",
+      "niche": "ai",
+      "nicheLabel": "AI & Machine Learning",
+      "accent": "#FF5C7A",
+      "emoji": "🤖",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "More RAM always makes your PC faster",
+      "title": "ChatGPT remembers everything",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "More RAM always makes your PC faster"
+          "text": "ChatGPT remembers everything"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Adding RAM only helps if you're actually running out of it. If Task Manager shows plenty free, the extra stick just collects dust."
+          "text": "THE TRUTH — Sessions are ephemeral unless you save them. Context resets far more often than people assume — 'it knew my project last week' is the classic trap."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: More RAM always makes your PC faster Truth: Adding RAM only helps if you're actually running out of it. If Task Manager shows plenty… #techsupport #Windows11 #itsupportguru Follow for daily tech intel.",
+      "caption": "🛑 Myth: ChatGPT remembers everything Truth: Sessions are ephemeral unless you save them. Context resets far more often than people… #GenAI #MachineLearning #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261205-5-security-habits-it-pros-actually-run",
+      "id": "20261208-hidden-macos-tools-most-people-never-find",
       "slot": 2,
-      "niche": "security",
-      "nicheLabel": "Cybersecurity & Privacy",
-      "accent": "#FF4D4D",
-      "emoji": "🔐",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "5 security habits IT pros actually run",
+      "title": "Hidden macOS tools most people never find",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "5 security habits IT pros actually run\nPassword manager + unique password per site"
+          "text": "Hidden macOS tools most people never find\nThree-finger drag in Trackpad settings — a one-gesture superpower"
         },
         {
           "kind": "facts",
-          "text": "Password manager + unique password per site\nAuthenticator app instead of SMS codes\nLock screen on every device, every time\nUpdates installed within days of release\nBackups tested by restore, not by 'it said success'"
+          "text": "Three-finger drag in Trackpad settings — a one-gesture superpower\nControl Center custom controls — toggles without Settings hunting\nStage Manager for real multitasking\nApp Library search instead of page-swiping\nBattery Health — check it before you buy any used Apple device"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 5 security habits IT pros actually run — Password manager + unique password per site #infosec #2FA #techtips Follow for daily tech intel.",
+      "caption": "🔓 Hidden macOS tools most people never find — Three-finger drag in Trackpad settings — a one-gesture superpower #iPhone #Apple #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261205-set-up-a-better-morning-phone-routine",
+      "id": "20261208-buy-a-laptop-that-fits-your-work",
       "slot": 3,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "hardware",
+      "nicheLabel": "Laptops & PC Hardware",
+      "accent": "#8FE3B0",
+      "emoji": "💻",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Set up a better morning phone routine",
+      "title": "Buy a laptop that fits your work",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Set up a better morning phone routine\nPlug in at night — 80% is plenty"
+          "text": "Buy a laptop that fits your work\nList the three apps that slow your current PC"
         },
         {
           "kind": "step",
-          "text": "Plug in at night — 80% is plenty"
+          "text": "List the three apps that slow your current PC"
         },
         {
           "kind": "step",
-          "text": "Glance at the lock screen, don't dive in"
+          "text": "Match CPU tier and RAM to that list"
         },
         {
           "kind": "step",
-          "text": "Clear junk notifications once a day"
+          "text": "Confirm the port needs — USB-C, HDMI, storage"
         },
         {
           "kind": "step",
-          "text": "Enable battery saver on your commute"
+          "text": "Get 16GB+ RAM and an SSD minimum"
         },
         {
           "kind": "step",
-          "text": "Arrive with 90% and a clearer head."
+          "text": "Buy from a brand with known reliability and warranty."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "📱 Set up a better morning phone routine #tech #smartphone #techtips Follow for daily tech intel.",
+      "caption": "💻 Buy a laptop that fits your work #GPU #CPU #techtips Follow for daily tech intel.",
       "status": "pending"
     }
   ],

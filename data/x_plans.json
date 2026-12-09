@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T06:35:20.669Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T04:17:11.163Z",
   "posts": [
     {
-      "id": "20261208-you-click-links-in-unexpected-emails",
+      "id": "20261209-you-ve-never-run-a-battery-report",
       "slot": 0,
-      "niche": "security",
-      "nicheLabel": "Cybersecurity & Privacy",
-      "accent": "#FF4D4D",
-      "emoji": "🔐",
+      "niche": "hardware",
+      "nicheLabel": "Laptops & PC Hardware",
+      "accent": "#8FE3B0",
+      "emoji": "💻",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You click links in unexpected emails",
+      "title": "You've never run a battery report",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You click links in unexpected emails\nDisplay names lie — the address and URL are what matter."
+          "text": "You've never run a battery report\nLaptop batteries degrade silently."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Display names lie — the address and URL are what matter."
+          "text": "WHY IT'S A PROBLEM — Laptop batteries degrade silently."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Hover links, check the sender address, verify through the real site."
+          "text": "THE FIX — Run `powercfg /batteryreport` before you trust a 'like new' listing."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 You click links in unexpected emails #privacy #cybersecurity #techtips Follow for daily tech intel.",
+      "caption": "🚩 You've never run a battery report #PC #hardware #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261208-chatgpt-remembers-everything",
+      "id": "20261209-antivirus-alone-keeps-you-safe",
       "slot": 1,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "ChatGPT remembers everything",
+      "title": "Antivirus alone keeps you safe",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "ChatGPT remembers everything"
+          "text": "Antivirus alone keeps you safe"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Sessions are ephemeral unless you save them. Context resets far more often than people assume — 'it knew my project last week' is the classic trap."
+          "text": "THE TRUTH — A good antivirus is one layer, not a shield. The biggest entry points are phishing, weak passwords and unpatched software — none of which your AV stops by itself."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: ChatGPT remembers everything Truth: Sessions are ephemeral unless you save them. Context resets far more often than people… #GenAI #MachineLearning #tech Follow for daily tech intel.",
+      "caption": "🛑 Myth: Antivirus alone keeps you safe Truth: A good antivirus is one layer, not a shield. The biggest entry points are phishing, weak… #Windows11 #sysadmin #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261208-hidden-macos-tools-most-people-never-find",
+      "id": "20261209-what-reviewers-check-that-you-don-t",
       "slot": 2,
-      "niche": "apple",
-      "nicheLabel": "Apple & macOS",
-      "accent": "#C7E1FF",
-      "emoji": "🍎",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "Hidden macOS tools most people never find",
+      "title": "What reviewers check that you don't",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Hidden macOS tools most people never find\nThree-finger drag in Trackpad settings — a one-gesture superpower"
+          "text": "What reviewers check that you don't\nTGP — how many watts the GPU actually draws"
         },
         {
           "kind": "facts",
-          "text": "Three-finger drag in Trackpad settings — a one-gesture superpower\nControl Center custom controls — toggles without Settings hunting\nStage Manager for real multitasking\nApp Library search instead of page-swiping\nBattery Health — check it before you buy any used Apple device"
+          "text": "TGP — how many watts the GPU actually draws\nSustained performance, not peak benchmark numbers\nThermal throttling after 20 minutes of load\nScreen brightness in nits, not just resolution\nBattery health capacity, not just mAh"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 Hidden macOS tools most people never find — Three-finger drag in Trackpad settings — a one-gesture superpower #iPhone #Apple #tech Follow for daily tech intel.",
+      "caption": "🔓 What reviewers check that you don't — TGP — how many watts the GPU actually draws #gadgets #Android #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261208-buy-a-laptop-that-fits-your-work",
+      "id": "20261209-set-up-a-github-actions-pipeline",
       "slot": 3,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Buy a laptop that fits your work",
+      "title": "Set up a GitHub Actions pipeline",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Buy a laptop that fits your work\nList the three apps that slow your current PC"
+          "text": "Set up a GitHub Actions pipeline\nAdd a workflow file in .github/workflows/"
         },
         {
           "kind": "step",
-          "text": "List the three apps that slow your current PC"
+          "text": "Add a workflow file in .github/workflows/"
         },
         {
           "kind": "step",
-          "text": "Match CPU tier and RAM to that list"
+          "text": "Use a simple job: checkout + run tests"
         },
         {
           "kind": "step",
-          "text": "Confirm the port needs — USB-C, HDMI, storage"
+          "text": "Push — the pipeline runs automatically"
         },
         {
           "kind": "step",
-          "text": "Get 16GB+ RAM and an SSD minimum"
+          "text": "Add a deploy job that SSHes to your VM"
         },
         {
           "kind": "step",
-          "text": "Buy from a brand with known reliability and warranty."
+          "text": "Now every commit tests and ships, hands-free."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "💻 Buy a laptop that fits your work #GPU #CPU #techtips Follow for daily tech intel.",
+      "caption": "☁️ Set up a GitHub Actions pipeline #AWS #DevOps #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     }
   ],

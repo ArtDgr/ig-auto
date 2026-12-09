@@ -1,26 +1,26 @@
 {
-  "date": "20261208",
+  "date": "20261209",
   "deck": {
-    "id": "meta-brings-muse-ai-agent-to-carplay",
-    "niche": "apple",
-    "href": "https://www.macrumors.com/2026/12/07/meta-muse-carplay/",
-    "title": "Meta Brings Muse AI Agent to CarPlay",
+    "id": "apple-is-considering-an-app-store-for-ai-agents",
+    "niche": "gadgets",
+    "href": "https://www.gsmarena.com/apple_is_considering_an_app_store_for_ai_agents-news-75805.php",
+    "title": "Apple is considering an App Store for AI agents",
     "pillar": "DAILY IT FIX",
     "slides": [
       {
-        "text": "Meta Brings Muse AI Agent to CarPlay",
+        "text": "Apple is considering an App Store for AI ag…",
         "kind": "hook"
       },
       {
-        "text": "Meta today added CarPlay integration to its Muse AI app , so Muse users can now…",
+        "text": "A few weeks ago, Bloomberg's Mark Gurman reported that Apple is building its ow…",
         "kind": "body"
       },
       {
-        "text": "Muse conversations sync from the iPhone to the &zwnj;CarPlay&zwnj; interface, w…",
+        "text": "Now, he is adding a new detail: the company has held internal discussions about…",
         "kind": "body"
       },
       {
-        "text": "Muse can answer questions hands-free, but it cannot control vehicle or iPhone f…",
+        "text": "In one scenario he outlines, downloading an iPhone app would automatically inst…",
         "kind": "body"
       },
       {
@@ -29,5 +29,5 @@
       }
     ]
   },
-  "caption": "Meta Brings Muse AI Agent to CarPlay.\n\nSave this fix for later.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily\n\n@theitsupportguru — daily IT fixes for IT pros."
+  "caption": "Apple is considering an App Store for AI agents.\n\nSave this fix for later.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily\n\n@theitsupportguru — daily IT fixes for IT pros."
 }

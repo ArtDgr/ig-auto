@@ -1,9 +1,9 @@
 {
-  "it-support": 3,
-  "gadgets": 0.56,
-  "cloud-devops": 0.5,
+  "it-support": 0.5,
+  "gadgets": 1.02,
+  "cloud-devops": 0.96,
   "ai": 0.5,
-  "apple": 1.18,
-  "hardware": 0.79,
-  "security": 0.52
+  "apple": 0.86,
+  "hardware": 0.5,
+  "security": 3
 }

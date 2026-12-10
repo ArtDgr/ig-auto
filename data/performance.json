@@ -3562,7 +3562,7 @@
       ],
       "sentAt": "2026-12-08T21:25:41.998Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "apple",
       "firstSeenAt": "2026-12-10T20:03:25.866Z"
     },
     "6b1370a0eaa13026b62dbce2": {
@@ -3789,7 +3789,7 @@
       ],
       "sentAt": "2026-12-04T04:02:02.934Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "apple",
       "firstSeenAt": "2026-12-10T20:03:25.867Z"
     },
     "6b11ceef9d07e0afd5352887": {
@@ -4126,7 +4126,7 @@
       ],
       "sentAt": "2026-11-28T04:00:36.007Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "gadgets",
       "firstSeenAt": "2026-12-10T20:03:25.867Z"
     },
     "6b0a37d22a2e4f66caefda1e": {
@@ -4406,7 +4406,7 @@
       ],
       "sentAt": "2026-11-27T04:01:18.358Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "gadgets",
       "firstSeenAt": "2026-12-10T20:03:25.867Z"
     },
     "6b08e98a70e2a88e2ced34fc": {
@@ -4574,7 +4574,7 @@
       ],
       "sentAt": "2026-11-25T04:01:01.298Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "gadgets",
       "firstSeenAt": "2026-12-10T20:03:25.867Z"
     },
     "6b0651d9b6204bca46bfe84a": {
@@ -5020,7 +5020,7 @@
       ],
       "sentAt": "2026-11-18T04:00:57.353Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "gadgets",
       "firstSeenAt": "2026-12-10T20:03:25.867Z"
     },
     "6afd043039777dd13e09de54": {
@@ -5189,7 +5189,7 @@
       ],
       "sentAt": "2026-11-17T04:00:54.976Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "gadgets",
       "firstSeenAt": "2026-12-10T20:03:25.867Z"
     },
     "6afbbe46797935b975d7b77a": {
@@ -5413,7 +5413,7 @@
       ],
       "sentAt": "2026-11-12T04:01:30.421Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "gadgets",
       "firstSeenAt": "2026-12-10T20:03:25.867Z"
     },
     "6af518fd2f7f0a6952e2aa75": {
@@ -5803,7 +5803,7 @@
       ],
       "sentAt": "2026-11-07T04:01:19.096Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "apple",
       "firstSeenAt": "2026-12-10T20:03:25.867Z"
     },
     "6aee67edaf7e526d43eba2ad": {
@@ -6083,7 +6083,7 @@
       ],
       "sentAt": "2026-11-05T04:01:58.391Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "gadgets",
       "firstSeenAt": "2026-12-10T20:03:25.868Z"
     },
     "6aebce7ef283c8dd45ad3f8f": {
@@ -6306,7 +6306,7 @@
       ],
       "sentAt": "2026-11-04T04:00:58.978Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "gadgets",
       "firstSeenAt": "2026-12-10T20:03:25.868Z"
     },
     "6aea77ceff887f055cdaa436": {
@@ -6809,7 +6809,7 @@
       ],
       "sentAt": "2026-10-28T04:00:51.870Z",
       "type": "reel",
-      "niche": "it-support",
+      "niche": "apple",
       "firstSeenAt": "2026-12-10T20:03:25.868Z"
     },
     "6ae114962086adf9c11a3708": {
@@ -6920,7 +6920,7 @@
       ],
       "sentAt": "2026-10-28T08:07:38.713Z",
       "type": "card",
-      "niche": "it-support",
+      "niche": "security",
       "firstSeenAt": "2026-12-10T20:03:25.868Z"
     },
     "6adfe00376c9ef5aa223b2c9": {
@@ -8267,5 +8267,5 @@
       "firstSeenAt": "2026-12-10T20:03:25.868Z"
     }
   },
-  "updatedAt": "2026-12-10T20:03:25.868Z"
+  "updatedAt": "2026-12-10T20:22:04.100Z"
 }

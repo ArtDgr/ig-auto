@@ -34,12 +34,15 @@ overlap unless noted. Supersedes `growth-strategy.md` where they conflict
 - **Category:** `IT Services` (fallback `Education` if unlisted) — display category ON.
   ⚠️ Name + category are **app-only**: no Buffer/Graph API command exists for either.
   Manual steps in §10. Everything else in this rework is headless.
-- **Bio (paste-ready):**
+- **Bio (MERGED, live Dec 11 — Muse's format/asset + unified 60s promise):**
   ```
-  🚩 Daily red flags, myths & 60-second fixes
-  💾 Save-worthy checklists for busy pros & small IT teams
-  👇 Follow for a fix every weekday
+  Fix it in 60 seconds ⚡
+  Windows • Mac • Android
+  1 problem, 3 steps, on screen
+  👇 Free IT checklist
   ```
+  Website link (Muse's free-IT-checklist asset) stays as-is — links are
+  mobile-app-managed. See \u00a712 for the merge decision.
 - **Highlights:** 🚩 RED FLAGS · 🛑 MYTHS · ⚡ FIXES · 💾 SAVE THESE
 - **Pinned (first 3):** best Red Flag carousel, best Mythbuster, best reel —
   chosen from Buffer insights once monitoring backfills (§6).
@@ -222,3 +225,38 @@ views/reel, Dec 8 avg watch 4.82s).
 2. Category = IT Services (fallback Education), display-ON.
 3. IG Insights: confirm whether cards truly get 0 reach (vs Buffer
    under-reporting) + follower count / trial-reel eligibility.
+
+
+---
+
+## 12. Merge — Muse "+" Ember, Ember leads (Dec 11)
+
+**Account reality check (profile read, Dec 11): 160 posts \u00b7 1 follower \u00b7
+6 following.** This changes the strategy math: there is no follower base to
+serve yet, so Feed/carousel distribution is ~zero by construction (the
+"cards get 0 reach" finding is structural, not a content verdict). Phase =
+**pure discovery**: reels (non-follower ranker) + sends are the only growth
+path; cards are the **profile-visitor portfolio** that converts lookers.
+
+**Single-promise rule (the merge decision):** Muse's bio promised
+"15 seconds"; the pipeline promises "60 seconds" (hooks, footers, CTAs).
+One number wins: **60 seconds** — achievable for real fixes, survives an
+IT-pro audience. Bio updated in place to Muse's exact structure with the
+60s promise (verified live on profile); Muse's website/checklist asset
+untouched. Any future copy (either agent) uses 60s or it doesn't ship.
+
+**Integrated assets:** Muse — bio format + checklist lead-magnet link +
+profile photo. Ember — positioning, hooks, visuals, cadence (2 cards +
+2 reels), backgrounds, second-reel system, analytics loop.
+
+**Lead split going forward:** Ember owns promise/pipeline/cadence/
+analytics decisions. Muse owns content-bank expansion, comment
+engagement, and experiments (trial reels once eligible at \u2265200
+followers — NOT eligible at 1 follower; Collab outreach) — all under the
+single 60s promise and the 21-day repeat guard.
+
+**Pin picks (profile storefront, data-backed — pin when in app):**
+1. Top reel: Android 17 QPR2 fixes (203 views, Nov 12)
+2. Apple teases launches reel (188 views, Oct 28) or Galaxy S27 dummy (159)
+3. Best carousel by saves once metrics accumulate (currently only 1 save
+   in account history — pick the strongest Red Flag instead)

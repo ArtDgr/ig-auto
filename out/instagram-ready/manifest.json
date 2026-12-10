@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-10",
-  "renderedAt": "2026-12-10T08:31:38.164Z",
+  "date": "2026-12-11",
+  "renderedAt": "2026-12-10T19:53:07.583Z",
   "posts": [
     {
-      "id": "20261210-you-charge-overnight-to-100-every-night",
+      "id": "20261211-you-charge-overnight-to-100-every-night",
       "slot": 0,
       "niche": "gadgets",
       "nicheLabel": "Smartphones & Gadgets",
@@ -12,13 +12,14 @@
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
+      "hook": "Charging overnight to 100% every night",
       "title": "You charge overnight to 100% every night",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You charge overnight to 100% every night\nLithium batteries age fastest at the extremes."
+          "text": "Charging overnight to 100% every night\nLithium batteries age fastest at the extremes."
         },
         {
           "kind": "body",
@@ -33,17 +34,17 @@
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYou charge overnight to 100% every night\n\nWhy it's a problem: Lithium batteries age fastest at the extremes.\nThe fix: Charge to 80% for daily use and keep the phone off 100% at night.\n\nSave this before it becomes a repair bill →\n\n#iphone #gadgets #smartphone #batterytips #gadgetreviews\n\n@theitsupportguru — daily tech fixes for IT pros.\n\nWhat's your fix for this one? Drop it in the comments.",
+      "caption": "🚩 DAILY RED FLAG\n\nYou charge overnight to 100% every night\n\nWhy it's a problem: Lithium batteries age fastest at the extremes.\nThe fix: Charge to 80% for daily use and keep the phone off 100% at night.\n\nSave this before it becomes a repair bill. What's your fix for this one? Drop it in the comments.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#batterytips #gadgets #smartphone #theitsupportguru #techtips",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261210-you-charge-overnight-to-100-every-night/01.png",
-        "out/instagram-ready/20261210-you-charge-overnight-to-100-every-night/02.png",
-        "out/instagram-ready/20261210-you-charge-overnight-to-100-every-night/03.png",
-        "out/instagram-ready/20261210-you-charge-overnight-to-100-every-night/04.png"
+        "out/instagram-ready/20261211-you-charge-overnight-to-100-every-night/01.png",
+        "out/instagram-ready/20261211-you-charge-overnight-to-100-every-night/02.png",
+        "out/instagram-ready/20261211-you-charge-overnight-to-100-every-night/03.png",
+        "out/instagram-ready/20261211-you-charge-overnight-to-100-every-night/04.png"
       ]
     },
     {
-      "id": "20261210-you-must-charge-your-iphone-to-100",
+      "id": "20261211-macs-can-t-get-viruses",
       "slot": 1,
       "niche": "apple",
       "nicheLabel": "Apple & macOS",
@@ -52,109 +53,146 @@
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "You must charge your iPhone to 100%",
+      "hook": "FALSE: Macs can't get viruses",
+      "title": "Macs can't get viruses",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You must charge your iPhone to 100%"
+          "text": "FALSE: Macs can't get viruses"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Lithium batteries age fastest at the extremes. Charging to 80% for daily use keeps meaningful capacity for years instead of months."
+          "text": "THE TRUTH — macOS has malware too — it's just less common. Phishing and social engineering hit Mac users just as hard; good habits matter on every OS."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: You must charge your iPhone to 100%\nTruth: Lithium batteries age fastest at the extremes. Charging to 80% for daily use keeps meaningful capacity for years instead of months.\n\nShare this with the person who still believes it →\n\n#appletips #macos #ios #appleintelligence #iphone\n\n@theitsupportguru — separating tech fact from fiction.\n\nTag the coworker who needs this one.",
+      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Macs can't get viruses\nTruth: macOS has malware too — it's just less common. Phishing and social engineering hit Mac users just as hard; good habits matter on every OS.\n\nShare this with the person who still believes it. What's your fix for this one? Drop it in the comments.\n\n@theitsupportguru — tech myths, busted daily.\n\n#infosec #apple #iphone #theitsupportguru #sysadmin",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261210-you-must-charge-your-iphone-to-100/01.png",
-        "out/instagram-ready/20261210-you-must-charge-your-iphone-to-100/02.png",
-        "out/instagram-ready/20261210-you-must-charge-your-iphone-to-100/03.png"
+        "out/instagram-ready/20261211-macs-can-t-get-viruses/01.png",
+        "out/instagram-ready/20261211-macs-can-t-get-viruses/02.png",
+        "out/instagram-ready/20261211-macs-can-t-get-viruses/03.png"
       ]
     },
     {
-      "id": "20261210-the-upgrade-that-changes-everything",
+      "id": "20261211-how-to-actually-verify-ai-output",
       "slot": 2,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "ai",
+      "nicheLabel": "AI & Machine Learning",
+      "accent": "#FF5C7A",
+      "emoji": "🤖",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "The upgrade that changes everything",
+      "hook": "How to actually verify AI output",
+      "title": "How to actually verify AI output",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "The upgrade that changes everything\nSSD over HDD is the single biggest speed gain"
+          "text": "How to actually verify AI output\nAsk for a source for every key claim"
         },
         {
           "kind": "facts",
-          "text": "SSD over HDD is the single biggest speed gain\nRAM matters when tabs pile up — check Task Manager first\nA laptop stand unlocks bottom airflow\nClean vents quarterly — dust is the silent throttler\n`powercfg /batteryreport` shows true battery health"
+          "text": "Ask for a source for every key claim\nIndependently check the top two sources\nWatch for plausible-but-wrong dates and names\nTreat AI as a lead, never the verdict\nWhen in doubt, mark it unverified"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "The upgrade that changes everything 🔓\n\nInsider knowledge, free.\n\n• SSD over HDD is the single biggest speed gain\n• RAM matters when tabs pile up — check Task Manager first\n• A laptop stand unlocks bottom airflow\n• Clean vents quarterly — dust is the silent throttler\n\nSave this — it'll be your shortcut later →\n\n#laptop #benchmark #pcgaming #pc #laptops\n\n@theitsupportguru — the IT secrets nobody else shares.\n\nSave this for the next ticket.",
+      "caption": "How to actually verify AI output 🔓\n\nInsider knowledge, free.\n\n• Ask for a source for every key claim\n• Independently check the top two sources\n• Watch for plausible-but-wrong dates and names\n• Treat AI as a lead, never the verdict\n\nSave this — it'll be your shortcut later. Save this for the next ticket.\n\n@theitsupportguru — insider IT secrets, free. Every weekday.\n\n#aitools #ai #artificialintelligence #theitsupportguru #itsupportguru",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261210-the-upgrade-that-changes-everything/01.png",
-        "out/instagram-ready/20261210-the-upgrade-that-changes-everything/02.png",
-        "out/instagram-ready/20261210-the-upgrade-that-changes-everything/03.png"
+        "out/instagram-ready/20261211-how-to-actually-verify-ai-output/01.png",
+        "out/instagram-ready/20261211-how-to-actually-verify-ai-output/02.png",
+        "out/instagram-ready/20261211-how-to-actually-verify-ai-output/03.png"
       ]
     },
     {
-      "id": "20261210-build-a-simple-auto-classifier",
+      "id": "20261211-respond-to-a-suspected-breach",
       "slot": 3,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Build a simple auto-classifier",
+      "hook": "Respond to a suspected breach in 60 seconds",
+      "title": "Respond to a suspected breach",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Build a simple auto-classifier\nCollect 10-20 examples per category"
+          "text": "Respond to a suspected breach in 60 seconds\nIsolate the affected machine from the network"
         },
         {
           "kind": "step",
-          "text": "Collect 10-20 examples per category"
+          "text": "Isolate the affected machine from the network"
         },
         {
           "kind": "step",
-          "text": "Prompt: 'Classify each item into X, Y, or Z'"
+          "text": "Revoke the account's sessions and reset credentials"
         },
         {
           "kind": "step",
-          "text": "Test on items you've never shown it"
+          "text": "Check for persistence: mailbox rules, new MFA, scheduled tasks"
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "Build a simple auto-classifier 🤖\n\n1. Collect 10-20 examples per category\n2. Prompt: 'Classify each item into X, Y, or Z'\n3. Test on items you've never shown it\n\nSave this for the next ticket →\n\n#machinelearning #futuretech #artificialintelligence #aitech #ai\n\n@theitsupportguru — daily tech intel for IT pros.\n\nSave time, save money, save your devices. Follow for 5 posts a day.",
+      "caption": "Respond to a suspected breach 🔐\n\n1. Isolate the affected machine from the network\n2. Revoke the account's sessions and reset credentials\n3. Check for persistence: mailbox rules, new MFA, scheduled tasks\n\nSave this for the next ticket. Tag the coworker who needs this one.\n\n@theitsupportguru — a 60-second fix every weekday.\n\n#infosec #cybersecurity #security #theitsupportguru #helpdesk",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261210-build-a-simple-auto-classifier/01.png",
-        "out/instagram-ready/20261210-build-a-simple-auto-classifier/02.png",
-        "out/instagram-ready/20261210-build-a-simple-auto-classifier/03.png",
-        "out/instagram-ready/20261210-build-a-simple-auto-classifier/04.png",
-        "out/instagram-ready/20261210-build-a-simple-auto-classifier/05.png"
+        "out/instagram-ready/20261211-respond-to-a-suspected-breach/01.png",
+        "out/instagram-ready/20261211-respond-to-a-suspected-breach/02.png",
+        "out/instagram-ready/20261211-respond-to-a-suspected-breach/03.png",
+        "out/instagram-ready/20261211-respond-to-a-suspected-breach/04.png",
+        "out/instagram-ready/20261211-respond-to-a-suspected-breach/05.png"
+      ]
+    },
+    {
+      "id": "20261211-gadget-focus-these-were-the-most-downloaded-iphone-and-ipad-apps-and-",
+      "slot": 4,
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
+      "format": "carousel",
+      "kind": "gadget-focus",
+      "title": "These were the most downloaded iPhone and iPad apps…",
+      "source": "GSMArena",
+      "link": "https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php",
+      "slides": [
+        {
+          "kind": "hook",
+          "text": "2026\nThese were the most downloaded iPhone and iPad apps and games in 2026"
+        },
+        {
+          "kind": "brief",
+          "text": "Last week, Apple announced the winners of its 2026 App Store Awards, and now the company has shared which apps and games were…\nStarting with the top free iPhone apps, ChatGPT is once again in first place, just like in 2025.\nThe rest of the top 10 is comprised of Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.\nGemini made the biggest climb, jumping from tenth place last year to second, so the top two spots now belong to AI chatbots."
+        },
+        {
+          "kind": "cta",
+          "text": "Save this story — you'll want it later."
+        }
+      ],
+      "caption": "FRIDAY TECH GADGET FOCUS 📱\n\nThese were the most downloaded iPhone and iPad apps…\n\n• Last week, Apple announced the winners of its 2026 App Store Awards, and now the company has shared which apps and games were…\n• Starting with the top free iPhone apps, ChatGPT is once again in first place, just like in 2025.\n• The rest of the top 10 is comprised of Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.\n• Gemini made the biggest climb, jumping from tenth place last year to second, so the top two spots now belong to AI chatbots.\n\nSource: GSMArena — https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php\n\nWhich one's on your wishlist? Drop it below 👇\n\n#iphonetips #gadgets #smartphone #theitsupportguru #techtips\n\n@theitsupportguru — the gadget worth your attention.\n\nShare this with the colleague who keeps asking.",
+      "status": "pending",
+      "media": [
+        "out/instagram-ready/20261211-gadget-focus-these-were-the-most-downloaded-iphone-and-ipad-apps-and-/01.png",
+        "out/instagram-ready/20261211-gadget-focus-these-were-the-most-downloaded-iphone-and-ipad-apps-and-/02.png",
+        "out/instagram-ready/20261211-gadget-focus-these-were-the-most-downloaded-iphone-and-ipad-apps-and-/03.png"
       ]
     }
   ]

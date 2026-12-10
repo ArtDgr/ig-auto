@@ -1,145 +1,174 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T08:31:38.180Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T19:53:07.602Z",
   "posts": [
     {
-      "id": "20261210-you-keep-every-screenshot-you-ever-took",
+      "id": "20261211-your-backup-has-never-been-restored",
       "slot": 0,
-      "niche": "apple",
-      "nicheLabel": "Apple & macOS",
-      "accent": "#C7E1FF",
-      "emoji": "🍎",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You keep every screenshot you ever took",
+      "title": "Your backup has never been restored",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You keep every screenshot you ever took\nThey pile up and eat iCloud space silently."
+          "text": "Your backup has never been restored\nUnrestored backups are often corrupt, missing or in the wrong region."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — They pile up and eat iCloud space silently."
+          "text": "WHY IT'S A PROBLEM — Unrestored backups are often corrupt, missing or in the wrong region."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Wipe the Screenshots album once a week."
+          "text": "THE FIX — Run a monthly restore drill to a scratch environment."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 You keep every screenshot you ever took #iOS #macOS #itsupportguru Follow for daily tech intel.",
+      "caption": "🚩 Your backup has never been restored #cloud #Kubernetes #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261210-public-wifi-is-a-free-pass",
+      "id": "20261211-force-quitting-apps-saves-battery",
       "slot": 1,
-      "niche": "security",
-      "nicheLabel": "Cybersecurity & Privacy",
-      "accent": "#FF4D4D",
-      "emoji": "🔐",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "Public WiFi is a free pass",
+      "title": "Force-quitting apps saves battery",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Public WiFi is a free pass"
+          "text": "Force-quitting apps saves battery"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Public networks can be sniffed. Without a VPN, your login can ride on the same air as a stranger's."
+          "text": "THE TRUTH — Idle apps barely drain the battery. It's screen brightness and the one app hammering the CPU that actually cost you power."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: Public WiFi is a free pass Truth: Public networks can be sniffed. Without a VPN, your login can ride on the same air as a… #privacy #infosec #tech Follow for daily tech intel.",
+      "caption": "🛑 Myth: Force-quitting apps saves battery Truth: Idle apps barely drain the battery. It's screen brightness and the one app hammering the… #iPhone #iOS #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261210-what-reviewers-check-that-you-don-t",
+      "id": "20261211-what-happens-in-the-first-hour-of-a-breach",
       "slot": 2,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "What reviewers check that you don't",
+      "title": "What happens in the first hour of a breach",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "What reviewers check that you don't\nTGP — how many watts the GPU actually draws"
+          "text": "What happens in the first hour of a breach\nIsolate the machine from the network"
         },
         {
           "kind": "facts",
-          "text": "TGP — how many watts the GPU actually draws\nSustained performance, not peak benchmark numbers\nThermal throttling after 20 minutes of load\nScreen brightness in nits, not just resolution\nBattery health capacity, not just mAh"
+          "text": "Isolate the machine from the network\nRevoke sessions and reset credentials\nCheck for persistence — mailbox rules, new MFA\nPull logs to see what was actually accessed\nPatch the gap before reconnecting"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 What reviewers check that you don't — TGP — how many watts the GPU actually draws #tech #smartphone #itsupportguru Follow for daily tech intel.",
+      "caption": "🔓 What happens in the first hour of a breach — Isolate the machine from the network #cybersecurity #infosec #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261210-clean-a-laptop-without-breaking-it",
+      "id": "20261211-set-up-a-better-morning-phone-routine",
       "slot": 3,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Clean a laptop without breaking it",
+      "title": "Set up a better morning phone routine",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Clean a laptop without breaking it\nPower down and unplug first"
+          "text": "Set up a better morning phone routine\nPlug in at night — 80% is plenty"
         },
         {
           "kind": "step",
-          "text": "Power down and unplug first"
+          "text": "Plug in at night — 80% is plenty"
         },
         {
           "kind": "step",
-          "text": "Use compressed air in short bursts on vents"
+          "text": "Glance at the lock screen, don't dive in"
         },
         {
           "kind": "step",
-          "text": "Wipe the lid with microfiber and isopropyl"
+          "text": "Clear junk notifications once a day"
         },
         {
           "kind": "step",
-          "text": "Never spray liquid directly at ports or fans"
+          "text": "Enable battery saver on your commute"
         },
         {
           "kind": "step",
-          "text": "Do it quarterly — dust is the silent throttler."
+          "text": "Arrive with 90% and a clearer head."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "💻 Clean a laptop without breaking it #CPU #GPU #techtips Follow for daily tech intel.",
+      "caption": "📱 Set up a better morning phone routine #tech #smartphone #itsupportguru Follow for daily tech intel.",
+      "status": "pending"
+    },
+    {
+      "id": "20261211-gadget-focus-these-were-the-most-downloaded-iphone-and-ipad-apps-and-",
+      "slot": 4,
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
+      "format": "carousel",
+      "kind": "gadget-focus",
+      "title": "These were the most downloaded iPhone and iPad apps…",
+      "source": "GSMArena",
+      "link": "https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php",
+      "slides": [
+        {
+          "kind": "hook",
+          "text": "2026\nThese were the most downloaded iPhone and iPad apps and games in 2026"
+        },
+        {
+          "kind": "brief",
+          "text": "Last week, Apple announced the winners of its 2026 App Store Awards, and now the company has shared which apps and games were…\nStarting with the top free iPhone apps, ChatGPT is once again in first place, just like in 2025.\nThe rest of the top 10 is comprised of Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.\nGemini made the biggest climb, jumping from tenth place last year to second, so the top two spots now belong to AI chatbots."
+        },
+        {
+          "kind": "cta",
+          "text": "Save this story — you'll want it later."
+        }
+      ],
+      "caption": "📱 These were the most downloaded iPhone and iPad apps… (GSMArena) https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php #Android #tech #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     }
   ],

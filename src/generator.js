@@ -29,7 +29,7 @@ function phraseCut(s, n) {
   let cut = v.slice(0, n);
   const sp = cut.lastIndexOf(" ");
   if (sp > n * 0.5) cut = cut.slice(0, sp);
-  return cut.replace(/[,\-–—:]+$/, "").trimEnd().replace(/\s+(and|or|the|a|an|to|of|in|on)$/i, "").trimEnd();
+  return cut.replace(/[,\-–—:]+$/, "").trimEnd().replace(/\s+(and|or|the|a|an|to|of|in|on)$/i, "").replace(/[,\-–—:]+$/, "").trimEnd();
 }
 
 function buildDeck(topic, index) {

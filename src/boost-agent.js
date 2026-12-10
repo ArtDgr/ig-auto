@@ -89,8 +89,17 @@ const NICHE_BY_TAG = (() => {
 })();
 
 function nicheForBufferId(bufferId, text = "") {
-  // Hashtag fallback first: whichever niche's tag appears most in the caption
-  // wins. State matching is secondary because old entries only say "reel".
+  // State match FIRST (schedule state records the true niche per slot/reel).
+  // Hashtag voting came first historically and poisoned attribution: every
+  // reel caption carries #techsupport/#itsupportguru base tags, so ALL reels
+  // bucketed as it-support and hijacked the niche weights (Dec 2026 audit).
+  const stateFirst = loadState();
+  for (const [date, day] of Object.entries(stateFirst)) {
+    if (day.reel && day.reel.bufferId === bufferId && day.reel.niche) return day.reel.niche;
+    for (const [slot, rec] of Object.entries(day)) {
+      if (rec && rec.bufferId === bufferId && rec.niche) return rec.niche;
+    }
+  }
   const counts = {};
   for (const tag of String(text || "").toLowerCase().match(/#[\w-]+/g) || []) {
     const n = NICHE_BY_TAG[tag.replace(/^#/, "")];
@@ -167,6 +176,10 @@ export async function reweight() {
   const buckets = {};
   for (const p of Object.values(perf.posts)) {
     if (!p.niche) continue;
+    // Cards only: reels get ~100x card distribution regardless of niche
+    // (discovery format vs follower format). Learning card rotation from
+    // reel views would just chase the format effect, not topic demand.
+    if (p.type === "reel") continue;
     buckets[p.niche] = buckets[p.niche] || { sum: 0, n: 0 };
     buckets[p.niche].sum += p.score;
     buckets[p.niche].n++;

@@ -1,39 +1,39 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-10T20:03:04.789Z",
+  "generatedAt": "2026-12-10T20:21:47.810Z",
   "posts": [
     {
-      "id": "20261211-your-backup-has-never-been-restored",
+      "id": "20261211-you-clean-your-pc-with-booster-apps",
       "slot": 0,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "Your backup has never been restored",
+      "title": "You 'clean' your PC with booster apps",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Your backup has never been restored\nUnrestored backups are often corrupt, missing or in the wrong region."
+          "text": "You 'clean' your PC with booster apps\nThey delete the wrong things and claim to fix problems you don't have."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Unrestored backups are often corrupt, missing or in the wrong region."
+          "text": "WHY IT'S A PROBLEM — They delete the wrong things and claim to fix problems you don't have."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Run a monthly restore drill to a scratch environment."
+          "text": "THE FIX — Use Settings > Storage and Disk Cleanup — nothing more."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 Your backup has never been restored #cloud #Kubernetes #tech Follow for daily tech intel.",
+      "caption": "🚩 You 'clean' your PC with booster apps #itsupport #sysadmin #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {

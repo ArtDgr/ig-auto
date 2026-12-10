@@ -1,40 +1,40 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-10T20:02:53.414Z",
+  "generatedAt": "2026-12-10T20:21:36.948Z",
   "posts": [
     {
-      "id": "20261211-you-charge-overnight-to-100-every-night",
+      "id": "20261211-you-paste-client-data-into-public-ai-chats",
       "slot": 0,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "ai",
+      "nicheLabel": "AI & Machine Learning",
+      "accent": "#FF5C7A",
+      "emoji": "🤖",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "hook": "Charging overnight to 100% every night",
-      "title": "You charge overnight to 100% every night",
+      "hook": "Pasting client data into public AI chats",
+      "title": "You paste client data into public AI chats",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Charging overnight to 100% every night\nLithium batteries age fastest at the extremes."
+          "text": "Pasting client data into public AI\nPrompts can be logged, stored, or used for training."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Lithium batteries age fastest at the extremes."
+          "text": "WHY IT'S A PROBLEM — Prompts can be logged, stored, or used for training."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Charge to 80% for daily use and keep the phone off 100% at night."
+          "text": "THE FIX — Use enterprise or local instances for anything sensitive."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYou charge overnight to 100% every night\n\nWhy it's a problem: Lithium batteries age fastest at the extremes.\nThe fix: Charge to 80% for daily use and keep the phone off 100% at night.\n\nSave this before it becomes a repair bill. What's your fix for this one? Drop it in the comments.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#batterytips #gadgets #smartphone #theitsupportguru #techtips",
+      "caption": "🚩 DAILY RED FLAG\n\nYou paste client data into public AI chats\n\nWhy it's a problem: Prompts can be logged, stored, or used for training.\nThe fix: Use enterprise or local instances for anything sensitive.\n\nSave this before it becomes a repair bill. Tag the coworker who needs this one.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#aitools #ai #artificialintelligence #theitsupportguru #techtips",
       "status": "pending"
     },
     {
@@ -69,34 +69,34 @@
       "status": "pending"
     },
     {
-      "id": "20261211-how-to-actually-verify-ai-output",
+      "id": "20261211-the-hidden-windows-tools-nobody-uses",
       "slot": 2,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "hook": "How to actually verify AI output",
-      "title": "How to actually verify AI output",
+      "hook": "The hidden Windows tools nobody uses",
+      "title": "The hidden Windows tools nobody uses",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "How to actually verify AI output\nAsk for a source for every key claim"
+          "text": "The hidden Windows tools nobody uses\n`sfc /scannow` repairs corrupted system files"
         },
         {
           "kind": "facts",
-          "text": "Ask for a source for every key claim\nIndependently check the top two sources\nWatch for plausible-but-wrong dates and names\nTreat AI as a lead, never the verdict\nWhen in doubt, mark it unverified"
+          "text": "`sfc /scannow` repairs corrupted system files\n`DISM /Online /Cleanup-Image /RestoreHealth` fixes the store\n`msinfo32` exports a full hardware report\n`resmon` shows what's actually maxing your disk\n`gpresult` reveals every applied policy at once"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "How to actually verify AI output 🔓\n\nInsider knowledge, free.\n\n• Ask for a source for every key claim\n• Independently check the top two sources\n• Watch for plausible-but-wrong dates and names\n• Treat AI as a lead, never the verdict\n\nSave this — it'll be your shortcut later. Save this for the next ticket.\n\n@theitsupportguru — insider IT secrets, free. Every weekday.\n\n#aitools #ai #artificialintelligence #theitsupportguru #itsupportguru",
+      "caption": "The hidden Windows tools nobody uses 🔓\n\nInsider knowledge, free.\n\n• `sfc /scannow` repairs corrupted system files\n• `DISM /Online /Cleanup-Image /RestoreHealth` fixes the store\n• `msinfo32` exports a full hardware report\n• `resmon` shows what's actually maxing your disk\n\nSave this — it'll be your shortcut later. Share this with the colleague who keeps asking.\n\n@theitsupportguru — insider IT secrets, free. Every weekday.\n\n#windows11 #itsupport #techsupport #theitsupportguru #itsupportguru",
       "status": "pending"
     },
     {

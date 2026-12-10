@@ -437,5 +437,34 @@
       "dueAt": "2026-12-05T04:00:00.000Z",
       "niche": "apple"
     }
+  },
+  "2026-12-11": {
+    "1": {
+      "postId": "20261211-macs-can-t-get-viruses",
+      "bufferId": "6b1b0586affe20aa213d03be",
+      "dueAt": "2026-12-11T08:46:00.000Z",
+      "niche": "apple",
+      "title": "Macs can't get viruses"
+    },
+    "2": {
+      "postId": "20261211-how-to-actually-verify-ai-output",
+      "bufferId": "6b1b05884095f34b459528a0",
+      "dueAt": "2026-12-11T01:14:00.000Z",
+      "niche": "ai",
+      "title": "How to actually verify AI output"
+    },
+    "4": {
+      "postId": "20261211-gadget-focus-these-were-the-most-downloaded-iphone-and-ipad-apps-and-",
+      "bufferId": "6b1b058a244e24c9f7807926",
+      "dueAt": "2026-12-11T07:44:00.000Z",
+      "niche": "gadgets",
+      "title": "These were the most downloaded iPhone and iPad apps…"
+    },
+    "reel": {
+      "file": "20261211-homeview-27-3-adds-ai-apps-soundscapes-and-door-lock-fix.mp4",
+      "bufferId": "6b1b058d3c070797c73b2819",
+      "dueAt": "2026-12-11T04:00:00.000Z",
+      "niche": "apple"
+    }
   }
 }

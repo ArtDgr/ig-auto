@@ -161,3 +161,54 @@ Merge protocol: small PRs/branch commits per item; note files touched in
    is missing entirely: Settings → **Account type and tools** → switch to a
    Professional/Creator account first, then repeat.
 4. Turn **"Display category on profile"** ON if the toggle appears.
+
+---
+
+## 11. Audit v2 (Dec 11, data restored)
+
+First honest read of Buffer metrics (149 posts) + 2026 ranking research:
+
+- **Cards register literal zero** (110 cards, 6 total views, Reach=0 in raw
+  Buffer metrics) while reels average 59.5 views. Caveat: Buffer may not
+  surface image-post reach at all — **verify in IG Insights before writing
+  cards off**. Either way reels are the only proven discovery surface today.
+- **Reel retention was catastrophic:** Dec 8 reel avg. watch **4.82s** on a
+  ~25s reel. Hook frames were bare stats/years (now fixed) — retention is
+  THE metric to judge the new hooks by. Nov reels averaged 117 views
+  (max 203); Dec collapsed to 19 avg — watch whether new hooks restore it.
+- **Severe repetition:** top title rendered **13×** in 3 months
+  ("you've never checked iPhone battery health"), next 10×, 8×, 8×, 8×.
+  Fixed: 21-day repeat guard in `generateIgPlan` (title slugs of the last
+  21 days of committed renders are excluded, re-pick on clash).
+- **Reel scripts read truncated fragments** ("…running Anthr…") to TTS.
+  Fixed: body points use word-boundary `phraseCut` (no ellipsis), hooks
+  never end on dangling conjunctions ("…Soundscapes, and").
+- **2026 signals (Meta/transparency + audits):** Reels ranker predicts
+  <3s exits, watch-vs-same-length (>95th percentile), **reshares/sends**,
+  audio use. Mosseri's top-3: watch time, likes/reach, **sends/reach**.
+  Carousels rank in Feed on full swipe-through + sends; they lead saves.
+  Hashtags/hour/frequency each move views ≤9% (keep 5 relevant, stop
+  obsessing). Collab posts measured 1.52× views. Trial reels (hook A/B to
+  non-followers) need ≥200 followers on a professional account.
+- **Reel CTA flipped to sends-first:** "Send this to someone who needs
+  this fix." (was save-first). Carousels keep save-first CTAs (their job).
+- **Facts-slide legibility:** busy photos fought list text → dark scrim
+  panel added behind facts/brief/step/body slides in `ig-render.js`.
+
+### Format-mix experiment (staged, data-gated)
+Benchmark mix for small accounts ≈ 60–70% reels (discovery) + carousels
+(retention/saves). Ours is inverted (2 cards : 1 reel). **Stage 1 (now):**
+judge new reel hooks on avg. watch time for 2 weeks. **Stage 2:** if
+avg watch ≥10s, add a **second daily reel** (fix-first topics) and drop to
+1 card/day on alternating days; compare sends/reach + follows before/after.
+Prereqs to check in-app: trial-reel eligibility (≥200 followers, pro
+account) for hook A/Bs; one Collab post with a micro IT creator.
+
+### Manual-app verification queue (no API exists for these)
+1. Name = `IT Support Guru | Tech Tips` on **@theitsupportguru**
+   (switcher check first — NOT personal @artdodger79), field = **Name**
+   (display/searchable), not Username. Tap **Done/✓**, then view profile
+   to confirm it stuck.
+2. Category = IT Services (fallback Education), display-ON.
+3. IG Insights: confirm whether cards truly get 0 reach (vs Buffer
+   under-reporting) + follower count / trial-reel eligibility.

@@ -29,7 +29,7 @@ function phraseCut(s, n) {
   let cut = v.slice(0, n);
   const sp = cut.lastIndexOf(" ");
   if (sp > n * 0.5) cut = cut.slice(0, sp);
-  return cut.replace(/[,\-–—:]+$/, "").trimEnd();
+  return cut.replace(/[,\-–—:]+$/, "").trimEnd().replace(/\s+(and|or|the|a|an|to|of|in|on)$/i, "").trimEnd();
 }
 
 function buildDeck(topic, index) {
@@ -201,7 +201,7 @@ function buildReelDeck(topic) {
   // Daily IT Fix: 3-5s hook (a punchy stat/question), 10-15s of the real story
   // as quick fix-framed facts, then a 5s save/share CTA. Short, punchy, useful.
   const bodyPoints = longForm
-    ? longForm.map((s) => shorten(s, 80)).filter((s) => !isRetailPromo(s)).slice(0, 3)
+    ? longForm.map((s) => phraseCut(s, 80)).filter((s) => !isRetailPromo(s)).slice(0, 3) // phraseCut: word-boundary, no trailing \u2026 fragment for TTS
     : [
         `Here is the short version: ${shorten(raw, 72)}.`,
         "Why it matters to you: this changes what your phone, laptop, or accounts do next.",
@@ -210,7 +210,7 @@ function buildReelDeck(topic) {
   const slides = [{ text: hk.big, kind: "hook" }];
   if (hk.line) slides.push({ text: hk.line, kind: "body" });
   bodyPoints.forEach((b) => slides.push({ text: b, kind: "body" }));
-  slides.push({ text: `Save this fix. Follow ${handle} — a 60-second IT fix every weekday.`, kind: "cta" });
+  slides.push({ text: `Send this to someone who needs this fix. Follow ${handle} — a 60-second IT fix every weekday.`, kind: "cta" }); // sends/reach is a top-3 2026 reel signal; saves follow via Explore
   return {
     id: slug(raw),
     niche: topic.nicheId || "",
@@ -230,7 +230,7 @@ function reelCaption(deck) {
   const base = (ig.baseHashtags || []).map((t) => t);
   const niche = (ig.nicheHashtags && ig.nicheHashtags[deck.niche]) || [];
   const tags = [...new Set([...base, ...niche]).values()].slice(0, ig.hashtagLimit || 15).join(" ");
-  return `${hook}.\n\nSave this fix for later.\n\n${ig.handle} — a 60-second tech fix every weekday.\n\n${tags}`;
+  return `${hook}.\n\nSend this fix to someone who needs it.\n\n${ig.handle} — a 60-second tech fix every weekday.\n\n${tags}`;
 }
 
 export function generateReel() {

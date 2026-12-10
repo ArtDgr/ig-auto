@@ -208,7 +208,7 @@ function phraseCut(s, n) {
   let cut = v.slice(0, n);
   const sp = cut.lastIndexOf(" ");
   if (sp > n * 0.5) cut = cut.slice(0, sp);
-  return cut.replace(/[,\-–—]+$/, "").trimEnd();
+  return cut.replace(/[,\-–—]+$/, "").trimEnd().replace(/\s+(and|or|the|a|an|to|of|in|on)$/i, "").trimEnd();
 }
 
 // Strip the trailing clauses ("after X", "as Y", "in Z", "for W") that make a
@@ -831,13 +831,26 @@ export function generateIgPlan() {
   ];
 
   const posts = [];
+  // Repeat guard: the hook library is small and the same title rendered 13x
+  // in 3 months ("you-ve-never-checked-iphone-battery-health"). Exclude any
+  // title slug already rendered in the previous 21 days (dirs are committed).
+  const recentSlugs = new Set();
+  try {
+    const cutoff = new Date(fileDate() + "T00:00:00").getTime() - 21 * 86400000;
+    for (const d of fs.readdirSync(config.instagram.postDir)) {
+      const m = d.match(/^(\d{8})-(.*)$/);
+      if (!m) continue;
+      const t = new Date(`${m[1].slice(0, 4)}-${m[1].slice(4, 6)}-${m[1].slice(6, 8)}T00:00:00`).getTime();
+      if (!isNaN(t) && t >= cutoff && t < new Date(fileDate() + "T00:00:00").getTime()) recentSlugs.add(m[2]);
+    }
+  } catch {}
   const DEDUP_STOP = new Set("with your that this from have will more than about into over under when what".split(" "));
   const keyWords = (t) => new Set(String(t || "").toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length > 3 && !DEDUP_STOP.has(w)));
   for (let slot = 0; slot < 4; slot++) {
     let post = buildPillarPost(dayNicheOrder[slot], pillars[slot], rnd, slot);
     // Same-day topic dedup: two battery-charging posts in one day cannibalise
     // each other (shipped 2026-12-10). Re-pick with a rotated niche on clash.
-    for (let attempt = 0; attempt < 3 && posts.some((p) => [...keyWords(post.title)].some((w) => keyWords(p.title).has(w))); attempt++) {
+    for (let attempt = 0; attempt < 3 && (recentSlugs.has(slug(post.title)) || posts.some((p) => [...keyWords(post.title)].some((w) => keyWords(p.title).has(w)))); attempt++) {
       const alt = dayNicheOrder[(slot + 1 + attempt) % dayNicheOrder.length] || dayNicheOrder[slot];
       post = buildPillarPost(alt, pillars[slot], rnd, slot);
     }

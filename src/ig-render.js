@@ -287,6 +287,9 @@ export function cardHtml(post, slide, index, total) {
   .top .handle { font-size: 27px; letter-spacing: 1px; color: #A9B1C2; font-weight: 600; }
   .stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 30px 8px 20px; position: relative; z-index: 1; }
   body.poster .stage { justify-content: flex-end; padding-bottom: 4px; }
+  /* Reading slides over busy photos: soft dark panel so list text stays
+     legible without muddying the whole frame (facts slides were the worst). */
+  .stage.scrim::before { content: ""; position: absolute; inset: -6% -3%; background: rgba(3,5,9,.58); border-radius: 30px; z-index: -1; }
   .swipe { position: absolute; right: 54px; bottom: 118px; z-index: 2; background: ${accent}; color: #05070B; font-size: 27px; font-weight: 900; letter-spacing: 2px; padding: 14px 28px; border-radius: 999px; box-shadow: 0 10px 26px rgba(0,0,0,.45); }
   .title-wrap { text-align: left; max-width: 900px; }
   .kicker { display: inline-block; font-size: 27px; letter-spacing: 4px; padding: 13px 28px; border-radius: 999px; background: ${accent}; color: ${isRedFlag ? "#FFFFFF" : "#05070B"}; text-transform: uppercase; font-weight: 900; margin-bottom: 30px; }
@@ -350,7 +353,7 @@ export function cardHtml(post, slide, index, total) {
     <div class="brand"><span class="dot"></span>${brand}</div>
     <div class="handle">${esc(handle)}</div>
   </div>
-  <div class="stage">${content}</div>
+  <div class="stage${["facts", "brief", "step", "body"].includes(kind) ? " scrim" : ""}">${content}</div>
   ${total > 1 && index === 1 && kind !== "cta" ? `<div class="swipe">SWIPE \u2192</div>` : ""}
   <div class="bottom">
     <div class="niche">${esc(post.nicheLabel || "")} \u2022 fixes in 60s</div>

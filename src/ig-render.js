@@ -176,12 +176,16 @@ export function cardHtml(post, slide, index, total) {
   const accent = post.kind === "redflag"
     ? BRAND_RED
     : (topic && topic.accent) || theme.accent || ELECTRIC_BLUE;
-  const bodyTag = theme.cls ? ` class="${theme.cls}"` : "";
+  // WOW rework: hook/title slides get a magazine-poster layout (content
+  // anchored low over the photo); body slides stay centred for reading.
+  const poster = slide.kind === "hook" || slide.kind === "title";
+  const bodyTag = ` class="${theme.cls || ""}${poster ? " poster" : ""}"`;
   const bodySel = theme.cls ? `body.${theme.cls}` : "body";
   const motifSvg = topic ? topic.svg(accent) : "";
   const isRedFlag = post.kind === "redflag";
   const photoUrl = photoForPost(post, hayTitle);
-  const photoBg = photoUrl ? `linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.72)), url('${photoUrl}') center/cover no-repeat` : null;
+  // Bottom-weighted scrim: photo stays vivid up top, text zone stays legible.
+  const photoBg = photoUrl ? `linear-gradient(180deg, rgba(0,0,0,0.52) 0%, rgba(0,0,0,0.26) 38%, rgba(0,0,0,0.62) 68%, rgba(0,0,0,0.88) 100%), url('${photoUrl}') center/cover no-repeat` : null;
   const bg = photoBg || (isRedFlag
     ? `radial-gradient(1000px 700px at 85% -10%, rgba(255,59,48,.24), transparent 62%),
       radial-gradient(820px 620px at -12% 112%, rgba(255,59,48,.12), transparent 60%),
@@ -243,7 +247,10 @@ export function cardHtml(post, slide, index, total) {
     font-family: "Bahnschrift", "Arial Narrow", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     color: #FFFFFF;
     background: ${bg};
-    border: 26px solid ${accent};
+    /* One brand border (electric blue; red only for Daily Red Flag) so the
+       grid reads as one recognizable account at thumbnail size. Topic accent
+       survives in kicker/rules/pills only. */
+    border: 26px solid ${isRedFlag ? BRAND_RED : ELECTRIC_BLUE};
     display: flex; flex-direction: column;
     padding: 46px 54px 42px;
     position: relative;
@@ -253,8 +260,10 @@ export function cardHtml(post, slide, index, total) {
     border: 4px solid rgba(255,255,255,.14); z-index: 3;
   }
   .motif { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
-  .motif svg { position: absolute; right: -40px; top: 50%; transform: translateY(-50%); width: 780px; height: 780px; opacity: .34; filter: drop-shadow(0 12px 30px ${accent}22); }
-  .motif svg.motif-2 { right: auto; left: -120px; bottom: -140px; top: auto; width: 500px; height: 500px; opacity: .22; filter: drop-shadow(0 10px 24px ${accent}1a); }
+  /* Motifs are now quiet corner watermarks — the photo is the visual, the
+     giant centred outline used to fight the headline for attention. */
+  .motif svg { position: absolute; right: -150px; top: -60px; width: 520px; height: 520px; opacity: .12; filter: drop-shadow(0 12px 30px ${accent}22); }
+  .motif svg.motif-2 { right: auto; left: -160px; bottom: -180px; top: auto; width: 380px; height: 380px; opacity: .07; filter: drop-shadow(0 10px 24px ${accent}1a); }
   .motif::before, .motif::after { content: ""; position: absolute; border-radius: 50%; }
   .motif::before { width: 560px; height: 560px; right: -200px; top: -190px; border: 88px solid ${accent}12; }
   .motif::after { width: 460px; height: 460px; left: -190px; bottom: -150px; border: 64px solid ${accent}0d; }
@@ -277,8 +286,10 @@ export function cardHtml(post, slide, index, total) {
   .top .brand { display: flex; align-items: center; font-weight: 900; color: #FFFFFF; text-transform: uppercase; letter-spacing: 2px; }
   .top .handle { font-size: 27px; letter-spacing: 1px; color: #A9B1C2; font-weight: 600; }
   .stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 30px 8px 20px; position: relative; z-index: 1; }
+  body.poster .stage { justify-content: flex-end; padding-bottom: 4px; }
+  .swipe { position: absolute; right: 54px; bottom: 118px; z-index: 2; background: ${accent}; color: #05070B; font-size: 27px; font-weight: 900; letter-spacing: 2px; padding: 14px 28px; border-radius: 999px; box-shadow: 0 10px 26px rgba(0,0,0,.45); }
   .title-wrap { text-align: left; max-width: 900px; }
-  .kicker { font-size: 30px; letter-spacing: 8px; color: ${accent}; text-transform: uppercase; font-weight: 900; margin-bottom: 26px; }
+  .kicker { display: inline-block; font-size: 27px; letter-spacing: 4px; padding: 13px 28px; border-radius: 999px; background: ${accent}; color: ${isRedFlag ? "#FFFFFF" : "#05070B"}; text-transform: uppercase; font-weight: 900; margin-bottom: 30px; }
   h1 { font-size: 86px; line-height: 1.04; font-weight: 900; letter-spacing: -1px; color: #FFFFFF; text-transform: uppercase; }
   .hook-wrap { text-align: left; max-width: 920px; }
   .hook-big { font-weight: 900; letter-spacing: -1px; color: #FFFFFF; line-height: 1.0; margin-bottom: 34px; word-break: keep-all; text-transform: uppercase; }
@@ -340,8 +351,9 @@ export function cardHtml(post, slide, index, total) {
     <div class="handle">${esc(handle)}</div>
   </div>
   <div class="stage">${content}</div>
+  ${total > 1 && index === 1 && kind !== "cta" ? `<div class="swipe">SWIPE \u2192</div>` : ""}
   <div class="bottom">
-    <div class="niche">${esc(post.nicheLabel || "")} • daily tech fixes</div>
+    <div class="niche">${esc(post.nicheLabel || "")} \u2022 fixes in 60s</div>
     <div class="count">${index} <span>/</span> ${total}</div>
   </div>
 </body></html>`;

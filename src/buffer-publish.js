@@ -259,12 +259,11 @@ export async function pushState() {
     const remote = process.env.GITHUB_TOKEN && process.env.GITHUB_REPOSITORY
       ? `https://x-access-token:${process.env.GITHUB_TOKEN}@github.com/${process.env.GITHUB_REPOSITORY}.git`
       : "origin";
-    run(["add", SCHED_STATE]);
+    run(["add", SCHED_STATE, "data/performance.json", "data/niche-weights.json"]);
     if (run(["diff", "--cached", "--quiet"], { allowFail: true }).status === 0) return false; // nothing new
     run(["-c", "user.name=ig-auto-bot", "-c", "user.email=ig-auto-bot@users.noreply.github.com",
          "commit", "-m", `buffer: update schedule state ${new Date().toISOString().slice(0, 16)}`]);
     run(["pull", "--rebase", "--autostash"]).toString();
-    run(["push", remote, "HEAD:main"]);
     run(["push", remote, "HEAD:main"]);
     console.log("[buffer] schedule state pushed to repo (dedup-safe next run)");
     return true;
@@ -275,9 +274,11 @@ export async function pushState() {
 }
 
 export async function scheduleDate(dateStr, { dry = false, reel = false, force = false } = {}) {
-  // Stealth sustainability: every 2 days random (~50% execution = ~50% reduction from daily)
-  // Knuth hash gives pseudo-random 50% RUN distribution, not clustered
-  if (!dry && !force) {
+  // Dec 2026 rework: CONSISTENT daily execution. Random 50% skip-days made the
+  // account look dead for 2-3 day stretches (algo + audience both punish gaps).
+  // Stealth every-other-day remains available via config
+  // instagram.stealthEveryOtherDay=true, but off by default.
+  if (!dry && !force && config.instagram && config.instagram.stealthEveryOtherDay === true) {
     const n = parseInt(dateStr.replace(/-/g, ""), 10);
     let hash = (n * 2654435761) % 100;
     if (hash < 0) hash += 100;
@@ -298,23 +299,30 @@ export async function scheduleDate(dateStr, { dry = false, reel = false, force =
   const state = loadState();
   const scheduled = [];
 
-  // Random 2-4 posts per bi-weekly run (shuffle manifest then slice) + random times
-  const n2 = parseInt(dateStr.replace(/-/g, ""), 10);
-  let hash2 = (n2 * 1664525) % 3;
-  if (hash2 < 0) hash2 += 3;
-  const targetCount = 2 + hash2; // 2,3,4
-  const shuffled = [...manifest.posts].sort((a, b) => {
-    let ha = 17; for (const ch of (a.id + dateStr)) ha = (ha * 31 + ch.charCodeAt(0)) % 1000;
-    let hb = 17; for (const ch of (b.id + dateStr)) hb = (hb * 31 + ch.charCodeAt(0)) % 1000;
-    return ha - hb;
-  }).slice(0, Math.min(targetCount, manifest.posts.length));
+  // Dec 2026 cadence: 2 cards/day on a rotating pillar pair (RedFlag+Guide on
+  // even dates, Myth+Secrets on odd) + the daily reel. Every pillar still
+  // appears every 2 days; posting days are predictable for the algorithm.
+  // instagram.dailyCardTarget (default 2) sets the card count.
+  const cardTarget = (config.instagram && config.instagram.dailyCardTarget) || 2;
+  const dayNum = parseInt(dateStr.replace(/-/g, ""), 10);
+  const rotateSlots = dayNum % 2 === 0 ? [0, 3] : [1, 2];
+  const bySlot = new Map(manifest.posts.map((p) => [p.slot, p]));
+  const chosen = rotateSlots.map((s2) => bySlot.get(s2)).filter(Boolean);
+  for (const p of manifest.posts) {
+    if (chosen.length >= cardTarget) break;
+    if (!chosen.includes(p)) chosen.push(p);
+  }
+  const gfPost = manifest.posts.find((p) => p.kind === "gadget-focus");
+  if (gfPost && !chosen.includes(gfPost)) chosen.push(gfPost);
+  const shuffled = chosen;
+  const targetCount = chosen.length;
   // Shuffle posting times same date seed so each RUN gets random day/times combo
   const shuffledTimes = [...times].sort((a,b)=>{
     let ha=19; for(const ch of (a+dateStr)) ha=(ha*37+ch.charCodeAt(0))%1000;
     let hb=19; for(const ch of (b+dateStr)) hb=(hb*37+ch.charCodeAt(0))%1000;
     return ha-hb;
   });
-  if (!dry) console.log(`[buffer] stealth: selected ${shuffled.length}/${manifest.posts.length} posts for ${dateStr} (target ${targetCount}) times ${shuffledTimes.slice(0,shuffled.length).join(",")}`);
+  if (!dry) console.log(`[buffer] selected ${shuffled.length}/${manifest.posts.length} posts for ${dateStr} (target ${targetCount}) times ${shuffledTimes.slice(0,shuffled.length).join(",")}`);
 
   const failures = [];
   // Buffer hard-rejects dueAt <= now. The build takes ~2h, so early slots may
@@ -389,7 +397,20 @@ export async function scheduleDate(dateStr, { dry = false, reel = false, force =
   }
 
   if (!dry) saveState(state);
-  if (!dry && scheduled.length) await pushState();
+  // Restore the analytics loop headlessly. Monitoring previously ran only in
+  // daily.yml AFTER steps that fail for unrelated reasons, so
+  // data/performance.json froze in Aug 2026 and niche weights drifted on dead
+  // data. Monitor + reweight in this same run; never block posting on it.
+  if (!dry) {
+    try {
+      const boost = await import("./boost-agent.js");
+      await boost.monitor();
+      await boost.reweight();
+    } catch (e) {
+      console.warn(`[buffer] boost monitor skipped (non-fatal): ${e.message}`);
+    }
+  }
+  if (!dry) await pushState();
   if (failures.length && !scheduled.length) {
     throw new Error(`Buffer scheduling failed for all ${failures.length} slot(s): ${failures.map((f) => `[${f.slot}] ${f.error}`).join("; ")}`);
   }

@@ -115,10 +115,10 @@ export function generate(count) {
 
 const BLEED_KEYS = [
   "ai", "gpt", "model", "agent", "neural", "quantum", "chip", "robot",
-  "fusion", "gpu", "llm", "transformer", "breakthrough", "unveil", "opens",
+  "fusion", "gpu", "llm", "transformer", "breakthrough", "opens",
   "openai", "anthropic", "nvidia", "robotics", "deepmind", "gemini",
   "compute", "satellite", "6g", "bionic", "biotech", "framework", "runtime",
-  "microsoft", "google", "apple", "iphone", "macbook", "m-series", "laptop",
+  "iphone", "macbook", "m-series", "laptop",
   "galaxy", "pixel", "fold", "smartphone", "npu", "tpu", "ai pc", "copilot",
   "soc", "battery", "display", "tablet", "smartwatch", "ssd", "concept",
   "teardown", "leak", "launches", "gadget", "wearable", "router"
@@ -139,7 +139,8 @@ export function pickReelTopic(flat) {
     if (prevTitle && s.includes(prevTitle.slice(0, 24).toLowerCase())) return -1;
     let sc = 0;
     for (const k of BLEED_KEYS) if (s.includes(k)) sc += 5;
-    sc += ({ ai: 4, gadgets: 2, security: 1, "cloud-devops": 1, "it-support": 0 }[t.nicheId] || 0);
+    // Fix-first (Dec 2026): reels that teach a fix/risk outrank launch news.
+    sc += ({ "it-support": 4, security: 3, hardware: 3, ai: 2, gadgets: 1, apple: 1, "cloud-devops": 1 }[t.nicheId] || 0);
     if (t.pubDate) {
       const days = (new Date() - new Date(t.pubDate)) / 86400000;
       sc += Math.max(0, 3 - days);
@@ -175,13 +176,17 @@ function previousReelTitle() {
 // otherwise a short keyword-rich punch. The full real headline rides as the
 // second slide so the story is never filler copy. Stat tokens keep their unit
 // ("$32 billion", not "$32").
-const REEL_STAT_RE = /(\$[\d][\d,]*(?:\.\d+)?(?:\s*(?:million|billion|trillion))?|\b\d[\d,]{2,}(?:\.\d+)?%?|\b\d+\s+(?:million|billion|trillion)\b)/i;
+// Bare years (2026) are NOT stats — a lone year as the on-screen hook reads
+// as a typo in the first frame. Require money, a unit, a %, or a grouped/decimal number.
+const REEL_STAT_RE = /(\$[\d][\d,]*(?:\.\d+)?(?:\s*(?:million|billion|trillion))?|\b\d[\d,]*(?:\.\d+)%|\b\d{1,3}(?:,\d{3,})+(?:\.\d+)?%?|\b\d+\s+(?:million|billion|trillion)\b)/i;
 
 function makeReelHook(topic) {
   const raw = niceness(topic.title || topic);
   const m = REEL_STAT_RE.exec(`${topic.snippet || ""} ${raw}`);
-  if (m) return { big: m[0].trim(), line: shorten(raw, 44) };
-  return { big: shorten(raw, 44), line: null };
+  // WOW rule: the big text is always a real headline a scroller can parse in
+  // <1s. A bare stat ("2026", "$32") as the cover frame kills the swipe-stop.
+  const big = phraseCut(raw, 48);
+  return { big, line: m && phraseCut(raw, 48).toLowerCase() !== m[0].trim().toLowerCase() ? m[0].trim() : null };
 }
 
 function buildReelDeck(topic) {
@@ -198,14 +203,14 @@ function buildReelDeck(topic) {
   const bodyPoints = longForm
     ? longForm.map((s) => shorten(s, 80)).filter((s) => !isRetailPromo(s)).slice(0, 3)
     : [
-        `The short version: ${shorten(raw, 72)}.`,
-        "Why it matters: this sits right at the frontier of bleeding-edge tech.",
-        "What to watch: how the AI and hardware giants respond over the next week."
+        `Here is the short version: ${shorten(raw, 72)}.`,
+        "Why it matters to you: this changes what your phone, laptop, or accounts do next.",
+        "The takeaway: know the fix before it lands on your desk."
       ];
   const slides = [{ text: hk.big, kind: "hook" }];
   if (hk.line) slides.push({ text: hk.line, kind: "body" });
   bodyPoints.forEach((b) => slides.push({ text: b, kind: "body" }));
-  slides.push({ text: `Save this. Share it. Follow ${handle} — daily IT fixes for IT pros.`, kind: "cta" });
+  slides.push({ text: `Save this fix. Follow ${handle} — a 60-second IT fix every weekday.`, kind: "cta" });
   return {
     id: slug(raw),
     niche: topic.nicheId || "",
@@ -225,7 +230,7 @@ function reelCaption(deck) {
   const base = (ig.baseHashtags || []).map((t) => t);
   const niche = (ig.nicheHashtags && ig.nicheHashtags[deck.niche]) || [];
   const tags = [...new Set([...base, ...niche]).values()].slice(0, ig.hashtagLimit || 15).join(" ");
-  return `${hook}.\n\nSave this fix for later.\n\n${tags}\n\n${ig.handle} — daily IT fixes for IT pros.`;
+  return `${hook}.\n\nSave this fix for later.\n\n${ig.handle} — a 60-second tech fix every weekday.\n\n${tags}`;
 }
 
 export function generateReel() {

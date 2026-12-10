@@ -1,3 +1,5 @@
+> **Superseded (Dec 2026):** see `IG-REWORK.md` — positioning, cadence (daily 2 cards + reel, not 5/day), hashtag cap (5), hooks and visuals were reworked there. This doc remains as audience/voice background.
+
 # Growth Strategy — @theitsupportguru
 
 Audience-first growth runbook for the faceless Instagram channel. The account already

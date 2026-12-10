@@ -1,0 +1,149 @@
+# IG Rework — @theitsupportguru (Dec 2026)
+
+Shared brief for the two-agent rework. **Ember** (this repo session) owns the
+pipeline changes below. **Muse** picks up the open list in §7 — no file
+overlap unless noted. Supersedes `growth-strategy.md` where they conflict
+(that doc's 5-posts/day + 8–10 hashtag advice is retired: it predates the
+5-tag cap and the account's actual safe cadence).
+
+---
+
+## 1. Audit findings (evidence, Dec 11)
+
+| # | Finding | Evidence |
+|---|---|---|
+| 1 | **Everything-bagel positioning.** 7 niches (AI, gadgets, Apple, hardware, security, IT support, cloud) = about nothing. Handle promises a guru; feed delivers rewritten tech news. | `config.json` niches; Dec 10 reel = App Store rankings news |
+| 2 | **Blind analytics.** `data/performance.json` froze 2026-08-25 (56 posts, ~all zeros). Boost monitoring ran only in `daily.yml` after unrelated failing steps, so niche reweighting (hardware 3.0×, apple 1.98×) drifted on dead data for 3+ months. | performance.json ranges; niche-weights.json |
+| 3 | **Dead-account cadence.** Knuth 50% skip + random 2–4 slice → posting gaps of 2–3 days, unpredictable times. Algo + audience both punish gaps. | `buffer-scheduled.json` dates: Nov 10, 12, 17, 18, 20, 25, 27, 28… |
+| 4 | **Weak covers.** Rainbow topic-accent borders (red/green/purple grid = no brand recognition), giant translucent motif SVGs centred over photo+text, headlines floating mid-frame. | Dec 10 PNGs (`you-charge-overnight…`, `the-upgrade…`, `build-a-simple…`) |
+| 5 | **Bare-stat reel hooks.** `makeReelHook` promoted the first number in the story to the cover frame — Dec 10 reel's first frame is literally **"2026"**. Fallback scripts were filler ("bleeding-edge tech"). | `data/reel.json`; `src/generator.js` |
+| 6 | **Same-day topic cannibalisation.** Dec 10 shipped "charge overnight to 100%" (slot 0) **and** "must charge iPhone to 100%" (slot 1). | Dec 10 manifest |
+| 7 | **Random irrelevant hashtags.** `pickTags` sliced 5 from a shuffled pool → e.g. `#macos #appleintelligence` on an iPhone-charging post. | Dec 10 manifest captions |
+| 8 | **Library fatigue.** ~255 post dirs since Sep 16 from a small hook library (37 red flags, 37 myths) — repeats land weekly. | `out/instagram-ready/`; `src/ig-content-lib.js` |
+
+## 2. New positioning (the promise)
+
+> **Tech fixes in 60 seconds — the mistakes costing you money, speed & security.**
+
+- **Avatar:** the busy professional / small-business owner / junior IT person
+  *who everyone at work asks for tech help*. Huge TAM, shares to coworkers.
+- **Amplifiers (not core):** IT pros & cybersecurity pros — they validate and
+  reshare to teams. Security/hardware/AI content is welcome **only** when
+  framed as a fix, risk, or cost to the avatar. Pure launch/news filler is out.
+- **Name field (searchable):** `The IT Support Guru | 60-Second Tech Fixes`
+- **Bio (paste-ready):**
+  ```
+  🚩 Daily red flags, myths & 60-second fixes
+  💾 Save-worthy checklists for busy pros & small IT teams
+  👇 Follow for a fix every weekday
+  ```
+- **Highlights:** 🚩 RED FLAGS · 🛑 MYTHS · ⚡ FIXES · 💾 SAVE THESE
+- **Pinned (first 3):** best Red Flag carousel, best Mythbuster, best reel —
+  chosen from Buffer insights once monitoring backfills (§6).
+
+## 3. Content system
+
+Four series (unchanged IP, sharpened execution) on a **consistent daily**
+rhythm — 2 cards + 1 reel, Mon–Fri, times 11:30 / 14:00 (reel) / 18:30 AEST
+(built-in ±10–25 min jitter):
+
+- **Even dates:** Daily Red Flag + Micro Guide (60-Second Fix)
+- **Odd dates:** Tech Mythbuster + IT Guru Secrets
+- **Fridays:** + Tech Gadget Focus spotlight (only when it carries a real fix/price angle)
+- **Reel daily:** one fix-first story (scripts rewritten in §5)
+
+Every post must pass the **"so what do I do Monday morning?"** test. If a
+story has no action, risk, or saving for the avatar, it doesn't ship.
+
+## 4. Hooks (implemented in `src/ig-generator.js`)
+
+Cover lines are rewritten per pillar (`wowHook`):
+
+- **Red Flag:** imperative loss frame. `You charge overnight to 100% every night`
+  → **"Charging overnight to 100% every night"** · `Your PC takes 5 minutes to boot`
+  → **"Warning: your PC takes 5 minutes to boot"** · `You've never checked your battery health`
+  → **"Never checked your battery health"**
+- **Mythbuster:** verdict first. → **"FALSE: Closing apps saves your battery"**
+- **Micro Guide:** time promise. → **"Build a simple auto-classifier in 60 seconds"**
+
+Captions reordered: payoff → specific save/share reason → rotating CTA →
+follow-promise signoff → **tags last** (feed preview stays clean).
+Tags are now relevance-first: 1 title-matched tag + 2 core niche + branded
+`#theitsupportguru` + 1 rotating base (cap 5).
+Plus **same-day topic dedup**: a rebuilt slot uses a rotated niche on clash.
+
+## 5. Visual + reel system (implemented)
+
+`src/ig-render.js`:
+- **One brand border:** electric blue everywhere; red only for Daily Red Flag.
+- **Poster anchoring:** hook/title slides anchor text low over the photo
+  (magazine-cover feel); body slides stay centred for reading.
+- **Solid pill kickers** (series badge pops at thumbnail size).
+- **Bottom-weighted photo scrim** (photo vivid up top, text zone legible).
+- **SWIPE → pill** on carousel covers (drives swipe-through).
+- Motifs demoted to quiet corner watermarks (was 780px centred clutter).
+
+`src/generator.js` (reels):
+- Cover frame = punchy real headline (≤48 chars). **Bare stats/years banned
+  as hooks** (stat regex no longer matches bare years).
+- Fix-first topic scoring: it-support/security/hardware outrank launch news;
+  brand-only bleed keywords (`apple`, `google`, `microsoft`, `unveil`) removed.
+- Honest script fallbacks; CTA = "Save this fix. Follow … a 60-second IT fix
+  every weekday." Voice already upgraded (Andrew multilingual, +4%).
+
+## 6. Cadence + analytics (implemented in `src/buffer-publish.js`, `config.json`)
+
+- Knuth 50% skip **off by default** (`instagram.stealthEveryOtherDay: false`);
+  deterministic rotating pillar pairs; `instagram.dailyCardTarget: 2`.
+- Zero CTA promise fixed ("5 posts a day" → "a fix every weekday").
+- **Analytics loop restored headlessly:** every schedule run now calls
+  boost `monitor()` + `reweight()` and pushes `performance.json` +
+  `niche-weights.json` with the schedule state. Niche weights reset to
+  uniform 1.0 (old values were dead-data drift).
+- **KPI targets (weekly review):** saves+shares ÷ reach ≥ 2%; follows per 1k
+  reach trending up; reel 2-second hook retention is the reel metric that
+  matters. Kill rule: a pillar with bottom-quartile saves+shares for 2
+  straight weeks gets reformatted, not just reposted.
+
+## 7. Muse — open list (please pick up)
+
+No code overlap with Ember's files (`ig-generator.js`, `ig-render.js`,
+`generator.js`, `buffer-publish.js`, `config.json`). Suggested split:
+
+1. **Profile overhaul in the IG app** (Buffer API can't edit profile):
+   name field, bio (§2 verbatim), highlight covers matching the blue/red
+   system, profile photo check.
+2. **Review next renders:** after the next `ig_stealth` dispatch, inspect
+   3–5 new PNGs + the reel cover frame; flag photo/topic mismatches,
+   gerund-grammar edge cases in new hooks, pill contrast.
+3. **Fresh hook bank:** draft ~20 new red flags + 20 myths per core niche,
+   appended to `src/ig-content-lib.js` only (additive, low conflict).
+4. **Engagement routine:** reply to comments within the hour, pin best
+   comment, "You asked → tomorrow's card" loop (needs an IG session —
+   headed/manual is fine here; pipeline stays headless).
+5. **Pinned-post selection** once a week of real metrics backfills.
+6. **Weekly scoreboard:** append IG Insights numbers (reach, follows,
+   saves, shares per post) to the table in §8 — Buffer metrics alone miss
+   profile-level follows.
+
+Merge protocol: small PRs/branch commits per item; note files touched in
+§8 so both agents stay visible to each other.
+
+## 8. Weekly scoreboard (append rows)
+
+| Week | Posts | Reach | New follows | Saves | Shares | Best post | Notes |
+|---|---|---|---|---|---|---|---|
+| 2026-12-14 | | | | | | | first week of rework |
+
+## 9. Ember changelog (this rework)
+
+- `src/ig-generator.js` — `wowHook` + gerund layer, cover-line rewrite,
+  `post.hook`, same-day dedup, relevance-first `pickTags`, caption reorder.
+- `src/ig-render.js` — brand border, poster anchoring, pill kickers,
+  bottom scrim, SWIPE cue, motif demotion, footer promise.
+- `src/generator.js` — headline hooks (no bare stats/years), fix-first
+  reel scoring + script, CTA/caption alignment.
+- `src/buffer-publish.js` — daily consistent cadence (rotating pairs),
+  boost monitor+reweight in-run, perf files pushed with state.
+- `config.json` — audience redefinition, CTA promise fix, cadence flags.
+- `data/niche-weights.json` — reset to uniform (dead-data drift).

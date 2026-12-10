@@ -483,14 +483,36 @@ function newsCard(topic) {
 }
 
 // ---- captions ----
-function pickTags(nicheId, rnd) {
+const TITLE_TAGS = [
+  [/battery|charge|charging/i, "batterytips"],
+  [/router|wifi|wi-fi|network|signal/i, "homenetwork"],
+  [/iphone|ios|ipad/i, "iphonetips"],
+  [/password|2fa|passkey|phish/i, "cybersecurity"],
+  [/windows|boot|update/i, "windows11"],
+  [/\bai\b|gpt|agent|copilot|llm/i, "aitools"],
+  [/laptop|gpu|cpu|graphics/i, "pctips"],
+  [/backup|restore/i, "databackup"],
+  [/email|inbox|outlook/i, "emailtips"],
+  [/security|breach|malware|hack|virus/i, "infosec"]
+];
+function pickTags(nicheId, rnd, title = "") {
   const n = NICHES[nicheId];
   const ig = config.instagram || {};
-  const base = (ig.baseHashtags || []).map((t) => t.replace(/^#/, ""));
-  const nicheTags = (ig.nicheHashtags && ig.nicheHashtags[nicheId]) || n.tags;
-  const nicheMap = nicheTags.map((t) => t.replace(/^#/, ""));
-  const tags = [...pickRange(nicheMap, 8, rnd), ...pickRange(base, 4, rnd)];
-  return [...new Set(tags)].slice(0, ig.hashtagLimit || 12);
+  const limit = ig.hashtagLimit || 5;
+  const nicheTags = ((ig.nicheHashtags && ig.nicheHashtags[nicheId]) || n.tags || []).map((t) => t.replace(/^#/, "").toLowerCase());
+  const base = (ig.baseHashtags || []).map((t) => t.replace(/^#/, "").toLowerCase());
+  const out = [];
+  const push = (t) => { if (t && !out.includes(t)) out.push(t); };
+  // Step 1 - Title-relevant tag first: search intent beats broad niche reach.
+  for (const [re, tag] of TITLE_TAGS) if (re.test(title)) { push(tag); break; }
+  // Step 2 - Two core niche tags.
+  nicheTags.slice(0, 2).forEach(push);
+  // Step 3 - Branded tag keeps every post attributable in search.
+  push("theitsupportguru");
+  // Step 4 - One rotating base tag, then niche fill.
+  if (base.length) push(base[Math.floor(rnd() * base.length)]);
+  nicheTags.slice(2).forEach(push);
+  return out.slice(0, limit);
 }
 
 function captionPoints(post) {
@@ -506,7 +528,7 @@ function captionPoints(post) {
 function captionFor(post, rnd) {
   const n = NICHES[post.niche];
   const handle = config.instagram.handle;
-  const tags = pickTags(post.niche, rnd).map((t) => "#" + t).join(" ");
+  const tags = pickTags(post.niche, rnd, post.title).map((t) => "#" + t).join(" ");
   const emoji = n.emoji;
   const line = (s) => `\n\n${s}`;
   const cta = () => ctaRotation(post);
@@ -535,21 +557,21 @@ function captionFor(post, rnd) {
     const fix = post.slides.find((s) => /THE FIX/i.test(s.text || ""));
     const whyLine = body ? body.text.replace(/^WHY IT'S A PROBLEM\s*—\s*/i, "").trim() : "";
     const fixLine = fix ? fix.text.replace(/^THE FIX\s*—\s*/i, "").trim() : "";
-    return `🚩 DAILY RED FLAG\n\n${post.title}\n\nWhy it's a problem: ${whyLine}\nThe fix: ${fixLine}\n\nSave this before it becomes a repair bill →\n\n${tags}\n\n${handle} — daily tech fixes for IT pros.${line(cta())}`;
+    return `🚩 DAILY RED FLAG\n\n${post.title}\n\nWhy it's a problem: ${whyLine}\nThe fix: ${fixLine}\n\nSave this before it becomes a repair bill. ${cta()}\n\n${handle} — a 60-second tech fix every weekday.\n\n${tags}`;
   }
   if (post.kind === "myth") {
     const body = post.slides.find((s) => /THE TRUTH/i.test(s.text || ""));
     const truth = body ? body.text.replace(/^THE TRUTH\s*—\s*/i, "").trim() : "";
-    return `🛑 TECH MYTHBUSTER\n\nMyth: ${post.title}\nTruth: ${truth}\n\nShare this with the person who still believes it →\n\n${tags}\n\n${handle} — separating tech fact from fiction.${line(cta())}`;
+    return `🛑 TECH MYTHBUSTER\n\nMyth: ${post.title}\nTruth: ${truth}\n\nShare this with the person who still believes it. ${cta()}\n\n${handle} — tech myths, busted daily.\n\n${tags}`;
   }
   if (post.kind === "secrets") {
     const pts = captionPoints(post);
     const bullets = pts.length ? "\n\n" + pts.map((p) => "• " + p).join("\n") : "";
-    return `${post.title} 🔓\n\nInsider knowledge, free.${bullets}\n\nSave this — it'll be your shortcut later →\n\n${tags}\n\n${handle} — the IT secrets nobody else shares.${line(cta())}`;
+    return `${post.title} 🔓\n\nInsider knowledge, free.${bullets}\n\nSave this — it'll be your shortcut later. ${cta()}\n\n${handle} — insider IT secrets, free. Every weekday.\n\n${tags}`;
   }
   if (post.format === "carousel" && post.kind === "howto") {
     const list = stepLines(post).join("\n");
-    return `${post.title} ${emoji}\n\n${list}\n\nSave this for the next ticket →\n\n${tags}\n\n${handle} — daily tech intel for IT pros.${line(cta())}`;
+    return `${post.title} ${emoji}\n\n${list}\n\nSave this for the next ticket. ${cta()}\n\n${handle} — a 60-second fix every weekday.\n\n${tags}`;
   }
   if (post.format === "carousel") {
     const headline = post.title;
@@ -585,6 +607,41 @@ const FORMAT_CYCLE = [
 // The 5-pillar daily system. Every post carries a `pillar` key so the renderer
 // can apply the brand's visual identity (thick borders, black/white/electric
 // blue; red for Red Flag) and captions stay on-voice.
+// WOW hook layer (Dec 2026 rework): the cover line IS the post. Red flags get
+// imperative loss-framed headlines ("Charging overnight to 100% every night"),
+// myths get a FALSE: verdict, guides get a 60-second promise. Canonical
+// titles stay untouched for captions/search.
+const GERUND_IRREGULAR = { let: "letting", run: "running", stop: "stopping", buy: "buying", click: "clicking" };
+function gerund(w) {
+  const lw = String(w).toLowerCase().replace(/['"]/g, "");
+  if (GERUND_IRREGULAR[lw]) return GERUND_IRREGULAR[lw];
+  if (lw.endsWith("ie")) return lw.slice(0, -2) + "ying";
+  if (lw.endsWith("e") && lw.length > 2) return lw.slice(0, -1) + "ing";
+  return lw + "ing";
+}
+function wowHook(line, kind) {
+  const t = String(line || "").trim().replace(/\s+/g, " ");
+  if (!t) return t;
+  if (kind === "redflag") {
+    let m = t.match(/^you've\s+never\s+(\w+)(.*)$/i);
+    if (m) return `Never ${m[1]}${m[2]}`; // participle as-is: "Never checked your battery health"
+    m = t.match(/^you\s+(never\s+)?['"]?(\w+)/i);
+    if (m) {
+      const rest = t.slice(m[0].length).replace(/^['"]/, "");
+      const g = gerund(m[2]);
+      const verb = m[1] ? g : g[0].toUpperCase() + g.slice(1);
+      const out = `${m[1] ? "Never " : ""}${verb}${rest}`;
+      return out.length <= 54 ? out : t;
+    }
+    m = t.match(/^your\s+(.*)$/i);
+    if (m) return `Warning: your ${m[1]}`;
+    return t;
+  }
+  if (kind === "myth") return /^false:/i.test(t) ? t : `FALSE: ${t}`;
+  if (kind === "howto") return (/\b\d+\b|60 sec|minute/i.test(t) || t.length > 36) ? t : `${t} in 60 seconds`;
+  return t;
+}
+
 function buildPillarPost(nicheId, pillar, rnd, slot = 0) {
   const n = NICHES[nicheId] || {};
   const topics = topicsForNiche(nicheId);
@@ -643,6 +700,13 @@ function buildPillarPost(nicheId, pillar, rnd, slot = 0) {
     slides = tipCard(tip, nicheId);
   }
 
+  // WOW hook: rewrite the cover line (slide 1) per pillar for thumb-stop power.
+  if (slides && slides[0] && ["redflag", "myth", "howto"].includes(kind)) {
+    const lines = String(slides[0].text || "").split("\n");
+    lines[0] = wowHook(lines[0], kind);
+    slides[0] = { ...slides[0], text: lines.join("\n") };
+  }
+
   const formatOut = kind === "news" || kind === "howto" || kind === "secrets" ? "carousel" : "image";
   const post = {
     id: `${dateKeyShort()}${slug(title)}`,
@@ -654,6 +718,7 @@ function buildPillarPost(nicheId, pillar, rnd, slot = 0) {
     format: formatOut,
     kind,
     pillar: PILLAR_KICKERS[kind] || null,
+    hook: wowHook(title, kind),
     title,
     source: _srcTopic ? sourceName(_srcTopic) : null,
     link: _srcTopic && _srcTopic.link ? _srcTopic.link : null,
@@ -765,9 +830,16 @@ export function generateIgPlan() {
   ];
 
   const posts = [];
+  const DEDUP_STOP = new Set("with your that this from have will more than about into over under when what".split(" "));
+  const keyWords = (t) => new Set(String(t || "").toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length > 3 && !DEDUP_STOP.has(w)));
   for (let slot = 0; slot < 4; slot++) {
-    const nicheId = dayNicheOrder[slot];
-    const post = buildPillarPost(nicheId, pillars[slot], rnd, slot);
+    let post = buildPillarPost(dayNicheOrder[slot], pillars[slot], rnd, slot);
+    // Same-day topic dedup: two battery-charging posts in one day cannibalise
+    // each other (shipped 2026-12-10). Re-pick with a rotated niche on clash.
+    for (let attempt = 0; attempt < 3 && posts.some((p) => [...keyWords(post.title)].some((w) => keyWords(p.title).has(w))); attempt++) {
+      const alt = dayNicheOrder[(slot + 1 + attempt) % dayNicheOrder.length] || dayNicheOrder[slot];
+      post = buildPillarPost(alt, pillars[slot], rnd, slot);
+    }
     posts.push(post);
   }
 

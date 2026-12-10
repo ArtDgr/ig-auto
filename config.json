@@ -535,6 +535,8 @@
     "postDir": "out/instagram-reels",
     "profileDir": "profiles/instagram",
     "postingTime": "14:00",
+    "secondDaily": true,
+    "secondPostingTime": "20:30",
     "api": {
       "enabled": false,
       "graphVersion": "v21.0",

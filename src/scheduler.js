@@ -102,6 +102,30 @@ async function xRenderStep() {
   }
 }
 
+async function renderReelScript(script, dir, label) {
+  if (!script || !script.deck) { console.warn(`[reel] no deck to render (${label})`); return false; }
+  const out = path.join(dir, `${script.date}-${script.deck.id}.mp4`);
+  if (!fs.existsSync(out)) {
+    try {
+      await renderDeck(script.deck, out);
+      console.log("[reel] rendered " + path.basename(out));
+    } catch (e) {
+      console.warn("[reel] render failed (non-blocking): " + e.message);
+      try { fs.writeFileSync(out + ".failed", String(e.message).slice(0,500)); } catch {}
+      return false;
+    }
+  } else {
+    console.log("[reel] already rendered " + path.basename(out));
+  }
+  try {
+    fs.writeFileSync(path.join(dir, `${script.date}-${script.deck.id}.txt`), script.caption, "utf8");
+    console.log("[reel] caption ready: " + path.basename(out).replace(/\.mp4$/, ".txt"));
+  } catch (e) {
+    console.warn("[reel] caption write failed: " + e.message);
+  }
+  return true;
+}
+
 async function reelStep() {
   const dir = path.join("out", "instagram-reels");
   fs.mkdirSync(dir, { recursive: true });
@@ -113,24 +137,19 @@ async function reelStep() {
     return;
   }
   if (!script || !script.deck) { console.warn("[reel] no deck to render"); return; }
-  const out = path.join(dir, `${script.date}-${script.deck.id}.mp4`);
-  if (!fs.existsSync(out)) {
+  const ok1 = await renderReelScript(script, dir, "reel 1");
+  // Second daily reel (Dec 2026 format-mix fix): reels are the discovery
+  // surface and benchmarks favour a reel-majority mix for small accounts.
+  // Distinct topic (excluded), own script file (data/reel2.json), own
+  // Buffer slot/state key. Config kill-switch: instagramReel.secondDaily=false.
+  const secondOn = !(config.instagramReel && config.instagramReel.secondDaily === false);
+  if (ok1 && secondOn) {
     try {
-      await renderDeck(script.deck, out);
-      console.log("[reel] rendered " + path.basename(out));
+      const script2 = generateReel({ excludeTitle: script.deck.title, file: "reel2.json" });
+      await renderReelScript(script2, dir, "reel 2");
     } catch (e) {
-      console.warn("[reel] render failed (non-blocking): " + e.message);
-      try { fs.writeFileSync(out + ".failed", String(e.message).slice(0,500)); } catch {}
-      return;
+      console.warn("[reel] second reel failed (non-blocking): " + e.message);
     }
-  } else {
-    console.log("[reel] already rendered " + path.basename(out));
-  }
-  try {
-    fs.writeFileSync(path.join(dir, `${script.date}-${script.deck.id}.txt`), script.caption, "utf8");
-    console.log("[reel] caption ready: " + path.basename(out).replace(/\.mp4$/, ".txt"));
-  } catch (e) {
-    console.warn("[reel] caption write failed: " + e.message);
   }
 }
 

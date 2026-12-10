@@ -427,41 +427,61 @@ export async function scheduleReel(dateStr, { dry = false, state: priorState } =
     return { scheduled: [] };
   }
   const ymd = dateStr.replace(/-/g, "");
-  const mp4s = fs.readdirSync(reelDir).filter((f) => f.startsWith(ymd + "-") && f.endsWith(".mp4")).sort();
-  if (!mp4s.length) {
+  const all = fs.readdirSync(reelDir).filter((f) => f.startsWith(ymd + "-") && f.endsWith(".mp4")).sort();
+  if (!all.length) {
     console.log(`[buffer] no reel for ${dateStr}, skipping reel`);
     return { scheduled: [] };
   }
-  const file = mp4s[0];
-  const capFile = path.join(reelDir, file.replace(/\.mp4$/, ".txt"));
-  const text = fs.existsSync(capFile) ? fs.readFileSync(capFile, "utf8").trim() : "";
-  const due = toIso(dateStr, (config.instagramReel && config.instagramReel.postingTime) || "15:00");
+  // Dec 2026: up to TWO daily reels (discovery surface). Slot 1 = postingTime,
+  // slot 2 = secondPostingTime, each with its own dedup state key. Kill-switch:
+  // instagramReel.secondDaily=false schedules only the first.
+  const cfg = config.instagramReel || {};
+  const maxReels = cfg.secondDaily === false ? 1 : 2;
+  const files = all.slice(0, maxReels);
+  const slotTimes = [cfg.postingTime || "14:00", cfg.secondPostingTime || "20:30"];
+  const slotKeys = ["reel", "reel2"];
   const state = priorState || loadState();
+  const scheduled = [];
+  let channelId = null;
 
-  if (state[dateStr] && state[dateStr].reel) {
-    console.log(`[buffer] already scheduled reel for ${dateStr} (buffer ${state[dateStr].reel.bufferId})`);
-    return { scheduled: [] };
+  for (let i = 0; i < files.length; i++) {
+    const file = files[i];
+    const key = slotKeys[i];
+    if (state[dateStr] && state[dateStr][key]) {
+      console.log(`[buffer] already scheduled ${key} for ${dateStr} (buffer ${state[dateStr][key].bufferId})`);
+      continue;
+    }
+    const capFile = path.join(reelDir, file.replace(/\.mp4$/, ".txt"));
+    const text = fs.existsSync(capFile) ? fs.readFileSync(capFile, "utf8").trim() : "";
+    let due = toIso(dateStr, slotTimes[i] || slotTimes[0]);
+    // Future-guard: a late re-run must never send a past dueAt (Buffer rejects).
+    if (!dry && new Date(due).getTime() <= Date.now() + 15 * 60 * 1000) {
+      due = toIso(nextDayStr(dateStr), slotTimes[i] || slotTimes[0]);
+    }
+    const videoUrl = `${repoBase()}/out/instagram-reels/${file}`;
+    if (dry) {
+      console.log(`[buffer] (dry) ${key} "${file}" @ ${due} (video ${videoUrl})`);
+      scheduled.push({ reel: file, due, videoUrl });
+      continue;
+    }
+    if (!channelId) channelId = await resolveChannelId();
+    try {
+      const mutation = createPostMutation({ text, channelId, dueAt: due, videoUrl, postType: "reel" });
+      const data = await gql(mutation);
+      const res = (data && data.createPost) || {};
+      const pid = res.post && res.post.id;
+      if (!pid) throw new Error(res.message || "no post id in response");
+      state[dateStr] = state[dateStr] || {};
+      state[dateStr][key] = { file, bufferId: pid, dueAt: due, niche: reelNiche(dateStr, key === "reel2" ? "reel2.json" : "reel.json") };
+      console.log(`[buffer] scheduled ${key} "${file}" -> ${pid} @ ${due}`);
+      scheduled.push({ reel: file, bufferId: pid, due });
+    } catch (e) {
+      // Per-reel recovery: one rejection never blocks the other reel/cards.
+      console.warn(`[buffer] ${key} "${file}" failed (continuing): ${e.message}`);
+    }
+    await sleep(1500);
   }
-
-  const videoUrl = `${repoBase()}/out/instagram-reels/${file}`;
-  const channelId = dry ? (config.buffer && config.buffer.channelId) || "CHANNEL_ID" : await resolveChannelId();
-  const mutation = createPostMutation({ text, channelId, dueAt: due, videoUrl, postType: "reel" });
-
-  if (dry) {
-    console.log(`[buffer] (dry) reel "${file}" @ ${due} (video ${videoUrl})`);
-    return { scheduled: [{ reel: file, due, videoUrl }] };
-  }
-
-  const data = await gql(mutation);
-  const res = data.createPost || {};
-  const pid = res.post && res.post.id;
-  if (!pid) {
-    throw new Error(`Buffer rejected reel ("${file}"): ${res.message || "no post id in response"}`);
-  }
-  state[dateStr] = state[dateStr] || {};
-  state[dateStr].reel = { file, bufferId: pid, dueAt: due, niche: reelNiche(dateStr) };
-  console.log(`[buffer] scheduled reel "${file}" -> ${pid} @ ${due}`);
-  return { scheduled: [{ reel: file, bufferId: pid, due }] };
+  return { scheduled };
 }
 
 // ---- TikTok headless cloud publishing (Buffer is primary, same as IG) ----
@@ -637,11 +657,11 @@ export async function scheduleX(dateStr, { dry = false, state: priorState } = {}
 
 // Reel niche comes from the reel script's deck (data/reel.json) so the boost
 // agent can attribute reel performance to a niche for rotation weighting.
-function reelNiche(dateStr) {
+function reelNiche(dateStr, scriptFile = "reel.json") {
   try {
     const ymd = dateStr.replace(/-/g, "");
-    if (fs.existsSync("data/reel.json")) {
-      const r = JSON.parse(fs.readFileSync("data/reel.json", "utf8"));
+    if (fs.existsSync(path.join("data", scriptFile))) {
+      const r = JSON.parse(fs.readFileSync(path.join("data", scriptFile), "utf8"));
       if (r && r.date && String(r.date).replace(/-/g, "") === ymd && r.deck && r.deck.niche) return r.deck.niche;
     }
   } catch {}

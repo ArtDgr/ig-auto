@@ -204,6 +204,16 @@ avg watch ≥10s, add a **second daily reel** (fix-first topics) and drop to
 Prereqs to check in-app: trial-reel eligibility (≥200 followers, pro
 account) for hook A/Bs; one Collab post with a micro IT creator.
 
+**Update (Dec 11, implemented at user direction ahead of the gate):**
+second daily reel is LIVE in the pipeline — `instagramReel.secondDaily:
+true`, second slot **20:30 AEST**, distinct topic per reel (exclusion in
+`pickReelTopic`), own script (`data/reel2.json`) + Buffer state key
+(`reel2`). Weekday volume is now **4 posts/day** (2 cards + 2 reels).
+Watch-outs: any reach suppression / recommendation warnings in Insights
+in week 1 → flip `secondDaily=false` (no code change needed). Judged on
+avg. watch time + sends/reach vs the single-reel baseline (Nov avg 117
+views/reel, Dec 8 avg watch 4.82s).
+
 ### Manual-app verification queue (no API exists for these)
 1. Name = `IT Support Guru | Tech Tips` on **@theitsupportguru**
    (switcher check first — NOT personal @artdodger79), field = **Name**

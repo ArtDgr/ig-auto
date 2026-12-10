@@ -49,7 +49,11 @@ export const NICHES = {
       { myth: "Closing apps saves your battery", truth: "Apps in the background mostly sit idle. It's screen brightness and the one rogue app hammering the CPU that drain your battery — not the tabs you closed." },
       { myth: "Antivirus alone keeps you safe", truth: "A good antivirus is one layer, not a shield. The biggest entry points are phishing, weak passwords and unpatched software — none of which your AV stops by itself." },
       { myth: "More RAM always makes your PC faster", truth: "Adding RAM only helps if you're actually running out of it. If Task Manager shows plenty free, the extra stick just collects dust." },
-      { myth: "You need a registry cleaner", truth: "Windows manages the registry fine on its own. 'Registry cleaners' fix problems you don't have and can break working installs." }
+      { myth: "You need a registry cleaner", truth: "Windows manages the registry fine on its own. 'Registry cleaners' fix problems you don't have and can break working installs." },
+      { myth: "Turning it off and on again is just a placebo", truth: "A restart clears memory, stuck drivers and hung services — half of 'mystery' faults die there. It's not magic, it's state reset, and it's still the highest-value first step in any ticket." },
+      { myth: "Windows Update breaks more than it fixes", truth: "Unpatched systems are how predictable breaches happen — most exploits hit flaws whose patches are already out. Update on a schedule you control, like weekend evenings. Don't skip updates entirely." },
+      { myth: "Stronger WiFi signal means faster internet", truth: "Signal bars show your connection to the router, not internet speed. Slow speeds are usually the ISP line or a congested band — test wired with a cable before blaming the router's position." },
+      { myth: "A static IP is always faster", truth: "For browsing and streaming, DHCP vs static makes no measurable difference. Static IPs earn their keep for port-forwards and servers — and they cause conflicts when two devices claim one address." }
     ],
     secrets: [
       { title: "5 Windows tools IT pros use that you don't", secrets: ["Event Viewer shows the real error behind every crash", "`powercfg /batteryreport` reveals true battery health", "MSConfig safe boot isolates driver problems", "Reliability Monitor charts every blue screen in history", "The built-in Steps Recorder captures exact repro steps"] },
@@ -61,7 +65,10 @@ export const NICHES = {
       { flag: "You 'clean' your PC with booster apps", why: "They delete the wrong things and claim to fix problems you don't have.", fix: "Use Settings > Storage and Disk Cleanup — nothing more." },
       { flag: "You never restart your PC", why: "Caches, stuck sessions and pending updates pile up until something breaks.", fix: "One restart a week clears state and flushes memory." },
       { flag: "You ignore the Windows Update restart prompt", why: "Patching is security — every missed update is an open door.", fix: "Schedule updates for the weekend and let it finish." },
-      { flag: "Your system drive is under 15% free space", why: "A full drive crawls no matter how new the PC is.", fix: "Settings > Storage > Temporary files — clear it, then empty the Recycle Bin." }
+      { flag: "Your system drive is under 15% free space", why: "A full drive crawls no matter how new the PC is.", fix: "Settings > Storage > Temporary files — clear it, then empty the Recycle Bin." },
+      { flag: "You ignore browser update prompts", why: "The browser is the app you expose to the internet most — its patches close actively exploited holes.", fix: "Restart the browser when prompted. Twenty seconds, and the tab-hoarding excuse dies." },
+      { flag: "You plug in unknown USB drives", why: "One 'lost' USB stick can walk malware straight past your firewall and antivirus.", fix: "Never plug in found media. Scan it on a junk machine first — or bin it." },
+      { flag: "Your work laptop sleeps when you walk away", why: "An unlocked machine in a café or open office is open access to mail, files and signed-in sessions.", fix: "Win+L on Windows, Ctrl+Cmd+Q on Mac — every single time you stand up. One second." }
     ]
   },
   "cloud-devops": {
@@ -259,7 +266,9 @@ export const NICHES = {
       { myth: "A strong password is enough", truth: "Even great passwords get stolen in breaches. 2FA is what actually stops the attacker from using them." },
       { myth: "Antivirus means you can't get hacked", truth: "AV catches known malware, not the social engineering that steals most accounts and sessions. The weakest link is always the human." },
       { myth: "Only important people get targeted", truth: "Most attacks are automated — they spray everyone and take whoever falls for it. Being 'not important' is not a defense." },
-      { myth: "Public WiFi is a free pass", truth: "Public networks can be sniffed. Without a VPN, your login can ride on the same air as a stranger's." }
+      { myth: "Public WiFi is a free pass", truth: "Public networks can be sniffed. Without a VPN, your login can ride on the same air as a stranger's." },
+      { myth: "Hackers only attack big companies", truth: "Attacks are automated and indiscriminate — small businesses and home accounts get sprayed constantly because they're easy wins, not because they're valuable." },
+      { myth: "Deleting a file removes it forever", truth: "Delete usually just drops the pointer — recovery tools can pull 'deleted' photos and documents straight back. Empty the trash, and encrypt the drive so nothing survives." }
     ],
     secrets: [
       { title: "5 security habits IT pros actually run", secrets: ["Password manager + unique password per site", "Authenticator app instead of SMS codes", "Lock screen on every device, every time", "Updates installed within days of release", "Backups tested by restore, not by 'it said success'"] },
@@ -271,7 +280,10 @@ export const NICHES = {
       { flag: "You click links in unexpected emails", why: "Display names lie — the address and URL are what matter.", fix: "Hover links, check the sender address, verify through the real site." },
       { flag: "You still use SMS for 2FA", why: "SIM-swap attacks can hijack your codes.", fix: "Move to an authenticator app or a hardware key." },
       { flag: "Your router hasn't been updated in years", why: "Unpatched router firmware is a silent back door.", fix: "Check firmware once a quarter — security patches hide there." },
-      { flag: "Your screen is unlocked when you step away", why: "An unlocked device is the most common data loss on the planet.", fix: "Windows key + L every single time. One second, no exceptions." }
+      { flag: "Your screen is unlocked when you step away", why: "An unlocked device is the most common data loss on the planet.", fix: "Windows key + L every single time. One second, no exceptions." },
+      { flag: "You reuse the same email for everything", why: "One breached shopping site and attackers can map every account that matters to you — password resets all start with email.", fix: "One email for banking and government, a different one for shopping and newsletters. Takes ten minutes." },
+      { flag: "You scroll past permission prompts and tap Allow", why: "Apps ask for contacts, microphone and location they don't need — and what they collect gets sold or leaked.", fix: "Deny by default. Allow only what the feature directly in front of you actually needs." },
+      { flag: "Your lock screen shows message previews", why: "Anyone near your phone reads your codes, banking alerts and private chats without ever unlocking it.", fix: "Settings > Notifications > Show previews: Never, or When Unlocked only." }
     ]
   },
   apple: {

@@ -124,7 +124,7 @@ const BLEED_KEYS = [
   "teardown", "leak", "launches", "gadget", "wearable", "router"
 ];
 
-export function pickReelTopic(flat) {
+export function pickReelTopic(flat, exclTitles = []) {
   if (!flat.length) return null;
   // Never re-run the previous build day's reel topic — a repeat reel reads as
   // a broken loop. Look up yesterday's reel deck title from data/reel.json when
@@ -134,6 +134,12 @@ export function pickReelTopic(flat) {
     (t) => !isRetailPromo((t.title || "") + " " + (t.snippet || ""))
   );
   if (clean.length) flat = clean;
+  // Second-reel support: never pick the same topic twice in one day.
+  const excl = (Array.isArray(exclTitles) ? exclTitles : [exclTitles]).filter(Boolean).map((t) => String(t).toLowerCase().slice(0, 24));
+  if (excl.length) {
+    const kept = flat.filter((t) => !excl.some((x) => String(t.title || "").toLowerCase().includes(x)));
+    if (kept.length) flat = kept;
+  }
   const score = (t) => {
     const s = (t.title + " " + (t.snippet || "") + " " + (t.nicheId || "")).toLowerCase();
     if (prevTitle && s.includes(prevTitle.slice(0, 24).toLowerCase())) return -1;
@@ -233,18 +239,18 @@ function reelCaption(deck) {
   return `${hook}.\n\nSend this fix to someone who needs it.\n\n${ig.handle} — a 60-second tech fix every weekday.\n\n${tags}`;
 }
 
-export function generateReel() {
+export function generateReel(opts = {}) {
   const data = loadTopics();
   const flat = Array.isArray(data)
     ? data.flatMap((g) => (g.items || []).map((it) => ({ ...it, nicheId: g.nicheId })))
     : [];
-  const topic = pickReelTopic(flat) || { title: "The new class of AI agents just got fast", nicheId: "ai" };
+  const topic = pickReelTopic(flat, opts.excludeTitle ? [opts.excludeTitle] : []) || { title: "The new class of AI agents just got fast", nicheId: "ai" };
   const deck = buildReelDeck(topic);
   const d = new Date();
   const dayKey = new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10).replace(/-/g, "");
   const script = { date: dayKey, deck, caption: reelCaption(deck) };
   fs.mkdirSync("data", { recursive: true });
-  fs.writeFileSync(path.join("data", "reel.json"), JSON.stringify(script, null, 2));
+  fs.writeFileSync(path.join("data", opts.file || "reel.json"), JSON.stringify(script, null, 2));
   return script;
 }
 

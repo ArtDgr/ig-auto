@@ -1,137 +1,137 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T04:16:59.497Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T08:31:27.330Z",
   "posts": [
     {
-      "id": "20261209-you-let-an-ai-agent-spend-or-delete",
+      "id": "20261210-you-charge-overnight-to-100-every-night",
       "slot": 0,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You let an AI agent spend or delete",
+      "title": "You charge overnight to 100% every night",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You let an AI agent spend or delete\nAutonomous agents with no guardrails make costly mistakes."
+          "text": "You charge overnight to 100% every night\nLithium batteries age fastest at the extremes."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Autonomous agents with no guardrails make costly mistakes."
+          "text": "WHY IT'S A PROBLEM — Lithium batteries age fastest at the extremes."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Hard limits on spend, scope and accounts before autonomy."
+          "text": "THE FIX — Charge to 80% for daily use and keep the phone off 100% at night."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYou let an AI agent spend or delete\n\nWhy it's a problem: Autonomous agents with no guardrails make costly mistakes.\nThe fix: Hard limits on spend, scope and accounts before autonomy.\n\nSave this before it becomes a repair bill →\n\n#aitools #artificialintelligence #aitips #ai #copilot\n\n@theitsupportguru — daily tech fixes for IT pros.\n\nSave this for the next ticket.",
+      "caption": "🚩 DAILY RED FLAG\n\nYou charge overnight to 100% every night\n\nWhy it's a problem: Lithium batteries age fastest at the extremes.\nThe fix: Charge to 80% for daily use and keep the phone off 100% at night.\n\nSave this before it becomes a repair bill →\n\n#iphone #gadgets #smartphone #batterytips #gadgetreviews\n\n@theitsupportguru — daily tech fixes for IT pros.\n\nWhat's your fix for this one? Drop it in the comments.",
       "status": "pending"
     },
     {
-      "id": "20261209-a-4k-screen-is-always-better",
+      "id": "20261210-you-must-charge-your-iphone-to-100",
       "slot": 1,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "A 4K screen is always better",
+      "title": "You must charge your iPhone to 100%",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "A 4K screen is always better"
+          "text": "You must charge your iPhone to 100%"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Brightness (nits), refresh rate and color gamut matter more. A bright 120Hz panel you can see beats a dim 4K one you strain to read."
+          "text": "THE TRUTH — Lithium batteries age fastest at the extremes. Charging to 80% for daily use keeps meaningful capacity for years instead of months."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: A 4K screen is always better\nTruth: Brightness (nits), refresh rate and color gamut matter more. A bright 120Hz panel you can see beats a dim 4K one you strain to read.\n\nShare this with the person who still believes it →\n\n#laptop #ram #ssd #hardware #pcgaming\n\n@theitsupportguru — separating tech fact from fiction.\n\nSave time, save money, save your devices. Follow for 5 posts a day.",
+      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: You must charge your iPhone to 100%\nTruth: Lithium batteries age fastest at the extremes. Charging to 80% for daily use keeps meaningful capacity for years instead of months.\n\nShare this with the person who still believes it →\n\n#appletips #macos #ios #appleintelligence #iphone\n\n@theitsupportguru — separating tech fact from fiction.\n\nTag the coworker who needs this one.",
       "status": "pending"
     },
     {
-      "id": "20261209-what-reviewers-check-that-you-don-t",
+      "id": "20261210-the-upgrade-that-changes-everything",
       "slot": 2,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "hardware",
+      "nicheLabel": "Laptops & PC Hardware",
+      "accent": "#8FE3B0",
+      "emoji": "💻",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "What reviewers check that you don't",
+      "title": "The upgrade that changes everything",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "What reviewers check that you don't\nTGP — how many watts the GPU actually draws"
+          "text": "The upgrade that changes everything\nSSD over HDD is the single biggest speed gain"
         },
         {
           "kind": "facts",
-          "text": "TGP — how many watts the GPU actually draws\nSustained performance, not peak benchmark numbers\nThermal throttling after 20 minutes of load\nScreen brightness in nits, not just resolution\nBattery health capacity, not just mAh"
+          "text": "SSD over HDD is the single biggest speed gain\nRAM matters when tabs pile up — check Task Manager first\nA laptop stand unlocks bottom airflow\nClean vents quarterly — dust is the silent throttler\n`powercfg /batteryreport` shows true battery health"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "What reviewers check that you don't 🔓\n\nInsider knowledge, free.\n\n• TGP — how many watts the GPU actually draws\n• Sustained performance, not peak benchmark numbers\n• Thermal throttling after 20 minutes of load\n• Screen brightness in nits, not just resolution\n\nSave this — it'll be your shortcut later →\n\n#samsung #android #gadgetreviews #batterytips #tech\n\n@theitsupportguru — the IT secrets nobody else shares.\n\nSave time, save money, save your devices. Follow for 5 posts a day.",
+      "caption": "The upgrade that changes everything 🔓\n\nInsider knowledge, free.\n\n• SSD over HDD is the single biggest speed gain\n• RAM matters when tabs pile up — check Task Manager first\n• A laptop stand unlocks bottom airflow\n• Clean vents quarterly — dust is the silent throttler\n\nSave this — it'll be your shortcut later →\n\n#laptop #benchmark #pcgaming #pc #laptops\n\n@theitsupportguru — the IT secrets nobody else shares.\n\nSave this for the next ticket.",
       "status": "pending"
     },
     {
-      "id": "20261209-respond-to-a-suspected-breach",
+      "id": "20261210-build-a-simple-auto-classifier",
       "slot": 3,
-      "niche": "security",
-      "nicheLabel": "Cybersecurity & Privacy",
-      "accent": "#FF4D4D",
-      "emoji": "🔐",
+      "niche": "ai",
+      "nicheLabel": "AI & Machine Learning",
+      "accent": "#FF5C7A",
+      "emoji": "🤖",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Respond to a suspected breach",
+      "title": "Build a simple auto-classifier",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Respond to a suspected breach\nIsolate the affected machine from the network"
+          "text": "Build a simple auto-classifier\nCollect 10-20 examples per category"
         },
         {
           "kind": "step",
-          "text": "Isolate the affected machine from the network"
+          "text": "Collect 10-20 examples per category"
         },
         {
           "kind": "step",
-          "text": "Revoke the account's sessions and reset credentials"
+          "text": "Prompt: 'Classify each item into X, Y, or Z'"
         },
         {
           "kind": "step",
-          "text": "Check for persistence: mailbox rules, new MFA, scheduled tasks"
+          "text": "Test on items you've never shown it"
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "Respond to a suspected breach 🔐\n\n1. Isolate the affected machine from the network\n2. Revoke the account's sessions and reset credentials\n3. Check for persistence: mailbox rules, new MFA, scheduled tasks\n\nSave this for the next ticket →\n\n#phishing #infosec #2fa #datasecurity #secops\n\n@theitsupportguru — daily tech intel for IT pros.\n\nTag the coworker who needs this one.",
+      "caption": "Build a simple auto-classifier 🤖\n\n1. Collect 10-20 examples per category\n2. Prompt: 'Classify each item into X, Y, or Z'\n3. Test on items you've never shown it\n\nSave this for the next ticket →\n\n#machinelearning #futuretech #artificialintelligence #aitech #ai\n\n@theitsupportguru — daily tech intel for IT pros.\n\nSave time, save money, save your devices. Follow for 5 posts a day.",
       "status": "pending"
     }
   ]

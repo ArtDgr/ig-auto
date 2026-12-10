@@ -1,0 +1,15 @@
+{
+  "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+  "fetched": "2026-12-10T08:29:15.079Z",
+  "paragraphs": [
+    "Your website may load quickly on your laptop, but what do your visitors experience? A different device or browser, a slower connection, or a visitor on another continent can produce a very different result. Real User Monitoring (RUM) tools such as Cloudflare RUM answer that question with performance measurements taken from real visits.",
+    "To make it easier to measure performance in these regions, while leaving the choice with each visitor, we are bringing Cloudflare RUM to Zaraz, our tag manager with a built-in consent management platform (CMP). You choose the regions where Zaraz asks for consent, and in those regions RUM runs only for visitors who agree. It uses the same consent flow as the rest of your Zaraz tools and can even integrate with third-party CMPs, with no custom code to load the RUM beacon.",
+    "Turning it on takes a few clicks in the Zaraz dashboard, and it costs nothing to start: Cloudflare RUM is free, and every Cloudflare account gets one million Zaraz events a month, meaning most Cloudflare users will be able to start using the feature free of charge.",
+    "Cloudflare RUM collects browser performance measurements, including the Core Web Vitals: Largest Contentful Paint (LCP) for loading performance, Interaction to Next Paint (INP) for responsiveness, and Cumulative Layout Shift (CLS) for unexpected layout shifts.",
+    "Each metric can reveal a different aspect of how the same website performs across markets: localized images can affect LCP, regional integrations can affect INP, and translated content or different fonts can affect CLS. Measurements from actual visits complement controlled tests by showing how these variations affect visitors and helping you evaluate whether changes improve their experience.",
+    "Previously, loading RUM through Zaraz meant using a Custom HTML component and maintaining the beacon-loading code yourself. The new Cloudflare RUM managed component replaces that custom loading code with a dedicated entry in the tool catalog, alongside tools such as Google Analytics and Amplitude.",
+    "This adds an optional way to set up and manage RUM, without changing what it measures. The RUM beacon still runs in the visitor’s browser, where it can access browser performance measurements. You can use Zaraz to load the beacon client-side. It does not move that measurement to the server. Measurements will be visible in the same RUM dashboard as before.",
+    "Existing RUM users do not need to change their settings or move to Zaraz. However, by managing RUM through Zaraz, you can take advantage of additional features, including Zaraz consent management."
+  ],
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HXQH2TYNX315Z5PGENE0.png"
+}

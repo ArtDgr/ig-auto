@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T04:17:11.163Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T08:31:38.180Z",
   "posts": [
     {
-      "id": "20261209-you-ve-never-run-a-battery-report",
+      "id": "20261210-you-keep-every-screenshot-you-ever-took",
       "slot": 0,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You've never run a battery report",
+      "title": "You keep every screenshot you ever took",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You've never run a battery report\nLaptop batteries degrade silently."
+          "text": "You keep every screenshot you ever took\nThey pile up and eat iCloud space silently."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Laptop batteries degrade silently."
+          "text": "WHY IT'S A PROBLEM — They pile up and eat iCloud space silently."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Run `powercfg /batteryreport` before you trust a 'like new' listing."
+          "text": "THE FIX — Wipe the Screenshots album once a week."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 You've never run a battery report #PC #hardware #techtips Follow for daily tech intel.",
+      "caption": "🚩 You keep every screenshot you ever took #iOS #macOS #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261209-antivirus-alone-keeps-you-safe",
+      "id": "20261210-public-wifi-is-a-free-pass",
       "slot": 1,
-      "niche": "it-support",
-      "nicheLabel": "IT Support & Troubleshooting",
-      "accent": "#00E5FF",
-      "emoji": "🛠️",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "Antivirus alone keeps you safe",
+      "title": "Public WiFi is a free pass",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Antivirus alone keeps you safe"
+          "text": "Public WiFi is a free pass"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — A good antivirus is one layer, not a shield. The biggest entry points are phishing, weak passwords and unpatched software — none of which your AV stops by itself."
+          "text": "THE TRUTH — Public networks can be sniffed. Without a VPN, your login can ride on the same air as a stranger's."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: Antivirus alone keeps you safe Truth: A good antivirus is one layer, not a shield. The biggest entry points are phishing, weak… #Windows11 #sysadmin #itsupportguru Follow for daily tech intel.",
+      "caption": "🛑 Myth: Public WiFi is a free pass Truth: Public networks can be sniffed. Without a VPN, your login can ride on the same air as a… #privacy #infosec #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261209-what-reviewers-check-that-you-don-t",
+      "id": "20261210-what-reviewers-check-that-you-don-t",
       "slot": 2,
       "niche": "gadgets",
       "nicheLabel": "Smartphones & Gadgets",
@@ -93,53 +93,53 @@
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 What reviewers check that you don't — TGP — how many watts the GPU actually draws #gadgets #Android #tech Follow for daily tech intel.",
+      "caption": "🔓 What reviewers check that you don't — TGP — how many watts the GPU actually draws #tech #smartphone #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261209-set-up-a-github-actions-pipeline",
+      "id": "20261210-clean-a-laptop-without-breaking-it",
       "slot": 3,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "hardware",
+      "nicheLabel": "Laptops & PC Hardware",
+      "accent": "#8FE3B0",
+      "emoji": "💻",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Set up a GitHub Actions pipeline",
+      "title": "Clean a laptop without breaking it",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Set up a GitHub Actions pipeline\nAdd a workflow file in .github/workflows/"
+          "text": "Clean a laptop without breaking it\nPower down and unplug first"
         },
         {
           "kind": "step",
-          "text": "Add a workflow file in .github/workflows/"
+          "text": "Power down and unplug first"
         },
         {
           "kind": "step",
-          "text": "Use a simple job: checkout + run tests"
+          "text": "Use compressed air in short bursts on vents"
         },
         {
           "kind": "step",
-          "text": "Push — the pipeline runs automatically"
+          "text": "Wipe the lid with microfiber and isopropyl"
         },
         {
           "kind": "step",
-          "text": "Add a deploy job that SSHes to your VM"
+          "text": "Never spray liquid directly at ports or fans"
         },
         {
           "kind": "step",
-          "text": "Now every commit tests and ships, hands-free."
+          "text": "Do it quarterly — dust is the silent throttler."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "☁️ Set up a GitHub Actions pipeline #AWS #DevOps #itsupportguru Follow for daily tech intel.",
+      "caption": "💻 Clean a laptop without breaking it #CPU #GPU #techtips Follow for daily tech intel.",
       "status": "pending"
     }
   ],

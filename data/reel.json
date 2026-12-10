@@ -1,26 +1,30 @@
 {
-  "date": "20261209",
+  "date": "20261210",
   "deck": {
-    "id": "apple-is-considering-an-app-store-for-ai-agents",
-    "niche": "gadgets",
-    "href": "https://www.gsmarena.com/apple_is_considering_an_app_store_for_ai_agents-news-75805.php",
-    "title": "Apple is considering an App Store for AI agents",
+    "id": "chatgpt-gemini-beat-social-media-in-2026-s-free-iphone-app-r",
+    "niche": "apple",
+    "href": "https://appleinsider.com/articles/26/12/09/chatgpt-gemini-beat-social-media-in-2026s-free-iphone-app-rankings?utm_source=rss",
+    "title": "ChatGPT & Gemini beat social media in 2026's free iPhone app rankings",
     "pillar": "DAILY IT FIX",
     "slides": [
       {
-        "text": "Apple is considering an App Store for AI ag…",
+        "text": "2026",
         "kind": "hook"
       },
       {
-        "text": "A few weeks ago, Bloomberg's Mark Gurman reported that Apple is building its ow…",
+        "text": "ChatGPT & Gemini beat social media in 2026'…",
         "kind": "body"
       },
       {
-        "text": "Now, he is adding a new detail: the company has held internal discussions about…",
+        "text": "ChatGPT and Google Gemini beat every social media app in Apple's 2026 U.S.",
         "kind": "body"
       },
       {
-        "text": "In one scenario he outlines, downloading an iPhone app would automatically inst…",
+        "text": "free iPhone download rankings, giving AI assistants the top two spots.",
+        "kind": "body"
+      },
+      {
+        "text": "iOS App Store Apple released its annual App Store download rankings on December…",
         "kind": "body"
       },
       {
@@ -29,5 +33,5 @@
       }
     ]
   },
-  "caption": "Apple is considering an App Store for AI agents.\n\nSave this fix for later.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily\n\n@theitsupportguru — daily IT fixes for IT pros."
+  "caption": "ChatGPT & Gemini beat social media in 2026's free iPhone app rankings.\n\nSave this fix for later.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily\n\n@theitsupportguru — daily IT fixes for IT pros."
 }

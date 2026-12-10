@@ -187,7 +187,8 @@ function sourceFoot(topic) {
 // ~3x by IG's algorithm, so the CTA drives bookmark/share actions too.
 // Stat tokens keep their unit ("$32 billion", not "$32") so the slide never
 // reads "…for billion this year…".
-const STAT_RE = /(\$[\d][\d,]*(?:\.\d+)?(?:\s*(?:million|billion|trillion))?|\b\d[\d,]{2,}(?:\.\d+)?%?|\b\d+\s+(?:million|billion|trillion)\b)/i;
+// Bare years (2026) are not stats — they must never become a cover headline.
+const STAT_RE = /(\$[\d][\d,]*(?:\.\d+)?(?:\s*(?:million|billion|trillion))?|\b\d[\d,]*(?:\.\d+)%|\b\d{1,3}(?:,\d{3,})+(?:\.\d+)?%?|\b\d+\s+(?:million|billion|trillion)\b)/i;
 
 function findStatFact(facts) {
   for (const f of facts) {

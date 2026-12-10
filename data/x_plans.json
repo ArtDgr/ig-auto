@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-10T20:27:04.089Z",
+  "generatedAt": "2026-12-10T21:08:40.523Z",
   "posts": [
     {
       "id": "20261211-you-run-ai-generated-code-without-review",
@@ -37,7 +37,7 @@
       "status": "pending"
     },
     {
-      "id": "20261211-antivirus-means-you-can-t-get-hacked",
+      "id": "20261211-only-important-people-get-targeted",
       "slot": 1,
       "niche": "security",
       "nicheLabel": "Cybersecurity & Privacy",
@@ -46,24 +46,24 @@
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "Antivirus means you can't get hacked",
+      "title": "Only important people get targeted",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Antivirus means you can't get hacked"
+          "text": "Only important people get targeted"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — AV catches known malware, not the social engineering that steals most accounts and sessions. The weakest link is always the human."
+          "text": "THE TRUTH — Most attacks are automated — they spray everyone and take whoever falls for it. Being 'not important' is not a defense."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: Antivirus means you can't get hacked Truth: AV catches known malware, not the social engineering that steals most accounts and… #infosec #2FA #techtips Follow for daily tech intel.",
+      "caption": "🛑 Myth: Only important people get targeted Truth: Most attacks are automated — they spray everyone and take whoever falls for it. Being… #infosec #2FA #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {

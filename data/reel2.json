@@ -1,0 +1,33 @@
+{
+  "date": "20261211",
+  "deck": {
+    "id": "touchscreen-macbook-pro-guide-what-to-know-before-you-buy",
+    "niche": "apple",
+    "href": "https://www.macworld.com/article/2931833/touchscreen-macbook-pro-guide-design-processor-specs-release.html",
+    "title": "Touchscreen MacBook Pro guide: What to know before you buy",
+    "pillar": "DAILY IT FIX",
+    "slides": [
+      {
+        "text": "Touchscreen MacBook Pro guide: What to know",
+        "kind": "hook"
+      },
+      {
+        "text": "Macworld Apple’s first touchscreen MacBook Pro is now on sale.",
+        "kind": "body"
+      },
+      {
+        "text": "Officially called MacBook Pro with PROLED XDR Display, the new lineup went",
+        "kind": "body"
+      },
+      {
+        "text": "The biggest changes include Dynamic Island, a smaller and lighter enclosure",
+        "kind": "body"
+      },
+      {
+        "text": "Send this to someone who needs this fix. Follow @theitsupportguru — a 60-second IT fix every weekday.",
+        "kind": "cta"
+      }
+    ]
+  },
+  "caption": "Touchscreen MacBook Pro guide: What to know before you buy.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily"
+}

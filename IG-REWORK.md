@@ -30,7 +30,10 @@ overlap unless noted. Supersedes `growth-strategy.md` where they conflict
 - **Amplifiers (not core):** IT pros & cybersecurity pros — they validate and
   reshare to teams. Security/hardware/AI content is welcome **only** when
   framed as a fix, risk, or cost to the avatar. Pure launch/news filler is out.
-- **Name field (searchable):** `The IT Support Guru | 60-Second Tech Fixes`
+- **Name field (searchable):** `IT Support Guru | Tech Tips` (27 chars, within IG's 30-char limit)
+- **Category:** `IT Services` (fallback `Education` if unlisted) — display category ON.
+  ⚠️ Name + category are **app-only**: no Buffer/Graph API command exists for either.
+  Manual steps in §10. Everything else in this rework is headless.
 - **Bio (paste-ready):**
   ```
   🚩 Daily red flags, myths & 60-second fixes
@@ -147,3 +150,14 @@ Merge protocol: small PRs/branch commits per item; note files touched in
   boost monitor+reweight in-run, perf files pushed with state.
 - `config.json` — audience redefinition, CTA promise fix, cadence flags.
 - `data/niche-weights.json` — reset to uniform (dead-data drift).
+
+## 10. Manual app steps (name + category — no API exists)
+
+1. Open Instagram app → profile (@theitsupportguru) → **Edit profile**.
+2. **Name:** replace with `IT Support Guru | Tech Tips` → **Done** (✓ top-right).
+   (Desktop web also works for Name only: instagram.com → Edit profile → Name → Submit.)
+3. **Category:** on the same Edit profile screen tap **Category** → search
+   `IT Services` (pick `Education` if it isn't listed) → select it. If the row
+   is missing entirely: Settings → **Account type and tools** → switch to a
+   Professional/Creator account first, then repeat.
+4. Turn **"Display category on profile"** ON if the toggle appears.

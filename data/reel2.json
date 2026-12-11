@@ -1,26 +1,26 @@
 {
   "date": "20261211",
   "deck": {
-    "id": "touchscreen-macbook-pro-guide-what-to-know-before-you-buy",
+    "id": "homeview-27-3-adds-ai-apps-soundscapes-and-door-lock-fix",
     "niche": "apple",
-    "href": "https://www.macworld.com/article/2931833/touchscreen-macbook-pro-guide-design-processor-specs-release.html",
-    "title": "Touchscreen MacBook Pro guide: What to know before you buy",
+    "href": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/",
+    "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix",
     "pillar": "DAILY IT FIX",
     "slides": [
       {
-        "text": "Touchscreen MacBook Pro guide: What to know",
+        "text": "HomeView 27.3 Adds AI Apps, Soundscapes",
         "kind": "hook"
       },
       {
-        "text": "Macworld Apple’s first touchscreen MacBook Pro is now on sale.",
+        "text": "With the HomeView 27.3 software update, the home hub now supports running",
         "kind": "body"
       },
       {
-        "text": "Officially called MacBook Pro with PROLED XDR Display, the new lineup went",
+        "text": "If you have a HomeView and a connected iPhone running iOS 27.3, you'll see",
         "kind": "body"
       },
       {
-        "text": "The biggest changes include Dynamic Island, a smaller and lighter enclosure",
+        "text": "AI apps on HomeView use the same interface as CarPlay , so it's a voice-only",
         "kind": "body"
       },
       {
@@ -29,5 +29,5 @@
       }
     ]
   },
-  "caption": "Touchscreen MacBook Pro guide: What to know before you buy.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily"
+  "caption": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily"
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-10T21:16:46.803Z",
+  "generatedAt": "2026-12-11T09:53:43.550Z",
   "posts": [
     {
       "id": "20261211-you-run-ai-generated-code-without-review",
@@ -143,7 +143,7 @@
       "status": "pending"
     },
     {
-      "id": "20261211-gadget-focus-these-were-the-most-downloaded-iphone-and-ipad-apps-and-",
+      "id": "20261211-gadget-focus-how-to-watch-the-madame-blanc-mysteries-christmas-specia",
       "slot": 4,
       "niche": "gadgets",
       "nicheLabel": "Smartphones & Gadgets",
@@ -151,24 +151,24 @@
       "emoji": "📱",
       "format": "carousel",
       "kind": "gadget-focus",
-      "title": "These were the most downloaded iPhone and iPad apps…",
-      "source": "GSMArena",
-      "link": "https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php",
+      "title": "How to watch The Madame Blanc Mysteries Christmas…",
+      "source": "TechRadar",
+      "link": "https://www.techradar.com/how-to-watch-the-madame-blanc-mysteries-christmas-special",
       "slides": [
         {
           "kind": "hook",
-          "text": "2026\nThese were the most downloaded iPhone and iPad apps and games in 2026"
+          "text": "How to watch The Madame Blanc Mysteries\nHow to watch The Madame Blanc Mysteries Christmas Special on Channel 5"
         },
         {
           "kind": "brief",
-          "text": "Last week, Apple announced the winners of its 2026 App Store Awards, and now the company has shared which apps and games were…\nStarting with the top free iPhone apps, ChatGPT is once again in first place, just like in 2025.\nThe rest of the top 10 is comprised of Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.\nGemini made the biggest climb, jumping from tenth place last year to second, so the top two spots now belong to AI chatbots."
+          "text": "Jean White is back for more mystery solving in this cosy crime drama.\nHere, we explain how to watch The Madame Blanc Mysteries season 5 for FREE in the UK and if you're out of the country."
         },
         {
           "kind": "cta",
           "text": "Save this story — you'll want it later."
         }
       ],
-      "caption": "📱 These were the most downloaded iPhone and iPad apps… (GSMArena) https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php #Android #tech #itsupportguru Follow for daily tech intel.",
+      "caption": "📱 How to watch The Madame Blanc Mysteries Christmas… (TechRadar) https://www.techradar.com/how-to-watch-the-madame-blanc-mysteries-christmas-special #Android #tech #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     }
   ],

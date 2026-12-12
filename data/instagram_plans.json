@@ -1,170 +1,141 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T09:53:29.415Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T10:19:22.584Z",
   "posts": [
     {
-      "id": "20261211-your-phone-hits-0-by-3pm",
+      "id": "20261212-you-click-click-click-in-the-console-instead-of-iac",
       "slot": 0,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "hook": "Warning: your phone hits 0% by 3pm",
-      "title": "Your phone hits 0% by 3pm",
+      "hook": "Clicking-click-click in the console instead of IaC",
+      "title": "You click-click-click in the console instead of IaC",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Warning: your phone hits 0% by 3pm\nThat's a worn battery or a background app hogging power."
+          "text": "Clicking-click-click in the console\nManual clicks are invisible, unreviewable and can't be rolled back."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — That's a worn battery or a background app hogging power."
+          "text": "WHY IT'S A PROBLEM — Manual clicks are invisible, unreviewable and can't be rolled back."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Check battery health and Settings > Battery for the biggest drainer."
+          "text": "THE FIX — Write Terraform or CloudFormation — infra as code."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYour phone hits 0% by 3pm\n\nWhy it's a problem: That's a worn battery or a background app hogging power.\nThe fix: Check battery health and Settings > Battery for the biggest drainer.\n\nSave this before it becomes a repair bill. Tag the coworker who needs this one.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#gadgets #smartphone #theitsupportguru #helpdesk #tech",
+      "caption": "🚩 DAILY RED FLAG\n\nYou click-click-click in the console instead of IaC\n\nWhy it's a problem: Manual clicks are invisible, unreviewable and can't be rolled back.\nThe fix: Write Terraform or CloudFormation — infra as code.\n\nSave this before it becomes a repair bill. Bookmark this — you'll need it at 2am.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#cloud #devops #theitsupportguru #techtips #cloudcomputing",
       "status": "pending"
     },
     {
-      "id": "20261211-macs-can-t-get-viruses",
+      "id": "20261212-autoscaling-handles-everything",
       "slot": 1,
-      "niche": "apple",
-      "nicheLabel": "Apple & macOS",
-      "accent": "#C7E1FF",
-      "emoji": "🍎",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "hook": "FALSE: Macs can't get viruses",
-      "title": "Macs can't get viruses",
+      "hook": "FALSE: Autoscaling handles everything",
+      "title": "Autoscaling handles everything",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "FALSE: Macs can't get viruses"
+          "text": "FALSE: Autoscaling handles everything"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — macOS has malware too — it's just less common. Phishing and social engineering hit Mac users just as hard; good habits matter on every OS."
+          "text": "THE TRUTH — Autoscaling without a hard cap can scale straight into a surprise bill. Set a max instance count and a scale-down schedule first."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Macs can't get viruses\nTruth: macOS has malware too — it's just less common. Phishing and social engineering hit Mac users just as hard; good habits matter on every OS.\n\nShare this with the person who still believes it. What's your fix for this one? Drop it in the comments.\n\n@theitsupportguru — tech myths, busted daily.\n\n#infosec #apple #iphone #theitsupportguru #techtips",
+      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Autoscaling handles everything\nTruth: Autoscaling without a hard cap can scale straight into a surprise bill. Set a max instance count and a scale-down schedule first.\n\nShare this with the person who still believes it. Share this with the colleague who keeps asking.\n\n@theitsupportguru — tech myths, busted daily.\n\n#cloud #devops #theitsupportguru #techtips #cloudcomputing",
       "status": "pending"
     },
     {
-      "id": "20261211-prompt-tricks-it-pros-use-daily",
+      "id": "20261212-ops-rules-that-prevent-the-worst-outages",
       "slot": 2,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "hook": "Prompt tricks IT pros use daily",
-      "title": "Prompt tricks IT pros use daily",
+      "hook": "Ops rules that prevent the worst outages",
+      "title": "Ops rules that prevent the worst outages",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Prompt tricks IT pros use daily\nGive the model a role: 'You are a senior sysadmin'"
+          "text": "Ops rules that prevent the worst outages\nSet budgets and alerts before you build"
         },
         {
           "kind": "facts",
-          "text": "Give the model a role: 'You are a senior sysadmin'\nState the goal and constraints, not just the question\nAsk for options, then a recommendation\nVerify code before running — AI writes plausible bugs too\nVersion your best prompts like you version code"
+          "text": "Set budgets and alerts before you build\nCap autoscale and scale dev to zero\nTag everything at creation, never later\nTest restores monthly — 'success' isn't proof\nMake infra code so it's reviewable and rollback-able"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "Prompt tricks IT pros use daily 🔓\n\nInsider knowledge, free.\n\n• Give the model a role: 'You are a senior sysadmin'\n• State the goal and constraints, not just the question\n• Ask for options, then a recommendation\n• Verify code before running — AI writes plausible bugs too\n\nSave this — it'll be your shortcut later. Save time, money and stress. Follow for a 60-second tech fix every weekday.\n\n@theitsupportguru — insider IT secrets, free. Every weekday.\n\n#ai #artificialintelligence #theitsupportguru #techsupport #machinelearning",
+      "caption": "Ops rules that prevent the worst outages 🔓\n\nInsider knowledge, free.\n\n• Set budgets and alerts before you build\n• Cap autoscale and scale dev to zero\n• Tag everything at creation, never later\n• Test restores monthly — 'success' isn't proof\n\nSave this — it'll be your shortcut later. Save time, money and stress. Follow for a 60-second tech fix every weekday.\n\n@theitsupportguru — insider IT secrets, free. Every weekday.\n\n#cloud #devops #theitsupportguru #sysadmin #cloudcomputing",
       "status": "pending"
     },
     {
-      "id": "20261211-stop-apps-tracking-your-every-move",
+      "id": "20261212-clean-up-data-brokers",
       "slot": 3,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "hook": "Stop apps tracking your every move in 60 seconds",
-      "title": "Stop apps tracking your every move",
+      "hook": "Clean up data brokers in 60 seconds",
+      "title": "Clean up data brokers",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Stop apps tracking your every move in 60 seconds\nSettings > Privacy > Location services"
+          "text": "Clean up data brokers in 60 seconds\nSearch yourself on people-search sites"
         },
         {
           "kind": "step",
-          "text": "Settings > Privacy > Location services"
+          "text": "Search yourself on people-search sites"
         },
         {
           "kind": "step",
-          "text": "Deny location for apps that don't need it"
+          "text": "Use each site's opt-out page"
         },
         {
           "kind": "step",
-          "text": "Revoke camera and mic access you don't use"
+          "text": "Remove your listing and note the case ID"
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "Stop apps tracking your every move 📱\n\n1. Settings > Privacy > Location services\n2. Deny location for apps that don't need it\n3. Revoke camera and mic access you don't use\n\nSave this for the next ticket. Save this for the next ticket.\n\n@theitsupportguru — a 60-second fix every weekday.\n\n#gadgets #smartphone #theitsupportguru #techdaily #tech",
-      "status": "pending"
-    },
-    {
-      "id": "20261211-gadget-focus-how-to-watch-the-madame-blanc-mysteries-christmas-specia",
-      "slot": 4,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
-      "format": "carousel",
-      "kind": "gadget-focus",
-      "title": "How to watch The Madame Blanc Mysteries Christmas…",
-      "source": "TechRadar",
-      "link": "https://www.techradar.com/how-to-watch-the-madame-blanc-mysteries-christmas-special",
-      "slides": [
-        {
-          "kind": "hook",
-          "text": "How to watch The Madame Blanc Mysteries\nHow to watch The Madame Blanc Mysteries Christmas Special on Channel 5"
-        },
-        {
-          "kind": "brief",
-          "text": "Jean White is back for more mystery solving in this cosy crime drama.\nHere, we explain how to watch The Madame Blanc Mysteries season 5 for FREE in the UK and if you're out of the country."
-        },
-        {
-          "kind": "cta",
-          "text": "Save this story — you'll want it later."
-        }
-      ],
-      "caption": "FRIDAY TECH GADGET FOCUS 📱\n\nHow to watch The Madame Blanc Mysteries Christmas…\n\n• Jean White is back for more mystery solving in this cosy crime drama.\n• Here, we explain how to watch The Madame Blanc Mysteries season 5 for FREE in the UK and if you're out of the country.\n\nSource: TechRadar — https://www.techradar.com/how-to-watch-the-madame-blanc-mysteries-christmas-special\n\nWhich one's on your wishlist? Drop it below 👇\n\n#gadgets #smartphone #theitsupportguru #techsupport #tech\n\n@theitsupportguru — the gadget worth your attention.\n\nTag the coworker who needs this one.",
+      "caption": "Clean up data brokers 🔐\n\n1. Search yourself on people-search sites\n2. Use each site's opt-out page\n3. Remove your listing and note the case ID\n\nSave this for the next ticket. Save this for the next ticket.\n\n@theitsupportguru — a 60-second fix every weekday.\n\n#cybersecurity #security #theitsupportguru #itsupportguru #privacy",
       "status": "pending"
     }
   ]

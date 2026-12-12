@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T09:53:43.550Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T10:19:33.668Z",
   "posts": [
     {
-      "id": "20261211-you-run-ai-generated-code-without-review",
+      "id": "20261212-you-ve-never-checked-iphone-battery-health",
       "slot": 0,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You run AI-generated code without review",
+      "title": "You've never checked iPhone battery health",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You run AI-generated code without review\nModels produce confident, plausible-looking bugs."
+          "text": "You've never checked iPhone battery\nA worn battery dies at the worst moment."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Models produce confident, plausible-looking bugs."
+          "text": "WHY IT'S A PROBLEM — A worn battery dies at the worst moment."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Read it, test it, and don't run untested AI output."
+          "text": "THE FIX — Settings > Battery > Battery Health — one tap."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 You run AI-generated code without review #AI #GenAI #tech Follow for daily tech intel.",
+      "caption": "🚩 You've never checked iPhone battery health #iOS #iPhone #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261211-only-important-people-get-targeted",
+      "id": "20261212-a-strong-password-is-enough",
       "slot": 1,
       "niche": "security",
       "nicheLabel": "Cybersecurity & Privacy",
@@ -46,129 +46,100 @@
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "Only important people get targeted",
+      "title": "A strong password is enough",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Only important people get targeted"
+          "text": "A strong password is enough"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Most attacks are automated — they spray everyone and take whoever falls for it. Being 'not important' is not a defense."
+          "text": "THE TRUTH — Even great passwords get stolen in breaches. 2FA is what actually stops the attacker from using them."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: Only important people get targeted Truth: Most attacks are automated — they spray everyone and take whoever falls for it. Being… #infosec #2FA #techtips Follow for daily tech intel.",
+      "caption": "🛑 Myth: A strong password is enough Truth: Even great passwords get stolen in breaches. 2FA is what actually stops the attacker… #2FA #infosec #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261211-how-to-tell-if-your-battery-is-really-dying",
+      "id": "20261212-why-works-on-my-machine-finally-died",
       "slot": 2,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "How to tell if your battery is really dying",
+      "title": "Why 'works on my machine' finally died",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "How to tell if your battery is really dying\nCheck Settings > Battery > Battery Health"
+          "text": "Why 'works on my machine' finally died\nDocker packages the app with its runtime"
         },
         {
           "kind": "facts",
-          "text": "Check Settings > Battery > Battery Health\nUnder 85% means meaningful capacity is gone\nWatch which app sits at 40%+ in battery usage\nA rogue location app drains more than screen\nRestart weekly to clear silent background hogs"
+          "text": "Docker packages the app with its runtime\nDev and prod now run identical containers\nConfig drift is the real enemy, not the code\nIaC makes every change reviewable in PRs\nLocal repros became a checkbox, not a mystery"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 How to tell if your battery is really dying — Check Settings > Battery > Battery Health #gadgets #smartphone #tech Follow for daily tech intel.",
+      "caption": "🔓 Why 'works on my machine' finally died — Docker packages the app with its runtime #AWS #DevOps #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261211-airdrop-files-the-right-way",
+      "id": "20261212-set-up-a-better-morning-phone-routine",
       "slot": 3,
-      "niche": "apple",
-      "nicheLabel": "Apple & macOS",
-      "accent": "#C7E1FF",
-      "emoji": "🍎",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "AirDrop files the right way",
+      "title": "Set up a better morning phone routine",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "AirDrop files the right way\nTurn on AirDrop on both devices (Control Center)"
+          "text": "Set up a better morning phone routine\nPlug in at night — 80% is plenty"
         },
         {
           "kind": "step",
-          "text": "Turn on AirDrop on both devices (Control Center)"
+          "text": "Plug in at night — 80% is plenty"
         },
         {
           "kind": "step",
-          "text": "Set Contacts Only so strangers can't send"
+          "text": "Glance at the lock screen, don't dive in"
         },
         {
           "kind": "step",
-          "text": "Select the file, Share > AirDrop, pick the person"
+          "text": "Clear junk notifications once a day"
         },
         {
           "kind": "step",
-          "text": "Accept on the receiving device"
+          "text": "Enable battery saver on your commute"
         },
         {
           "kind": "step",
-          "text": "Confirmed — no cable, no cloud middleman."
+          "text": "Arrive with 90% and a clearer head."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "🍎 AirDrop files the right way #macOS #iPhone #itsupportguru Follow for daily tech intel.",
-      "status": "pending"
-    },
-    {
-      "id": "20261211-gadget-focus-how-to-watch-the-madame-blanc-mysteries-christmas-specia",
-      "slot": 4,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
-      "format": "carousel",
-      "kind": "gadget-focus",
-      "title": "How to watch The Madame Blanc Mysteries Christmas…",
-      "source": "TechRadar",
-      "link": "https://www.techradar.com/how-to-watch-the-madame-blanc-mysteries-christmas-special",
-      "slides": [
-        {
-          "kind": "hook",
-          "text": "How to watch The Madame Blanc Mysteries\nHow to watch The Madame Blanc Mysteries Christmas Special on Channel 5"
-        },
-        {
-          "kind": "brief",
-          "text": "Jean White is back for more mystery solving in this cosy crime drama.\nHere, we explain how to watch The Madame Blanc Mysteries season 5 for FREE in the UK and if you're out of the country."
-        },
-        {
-          "kind": "cta",
-          "text": "Save this story — you'll want it later."
-        }
-      ],
-      "caption": "📱 How to watch The Madame Blanc Mysteries Christmas… (TechRadar) https://www.techradar.com/how-to-watch-the-madame-blanc-mysteries-christmas-special #Android #tech #itsupportguru Follow for daily tech intel.",
+      "caption": "📱 Set up a better morning phone routine #tech #gadgets #techtips Follow for daily tech intel.",
       "status": "pending"
     }
   ],

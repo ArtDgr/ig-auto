@@ -472,5 +472,33 @@
       "dueAt": "2026-12-11T10:30:00.000Z",
       "niche": "apple"
     }
+  },
+  "2026-12-12": {
+    "0": {
+      "postId": "20261212-you-click-click-click-in-the-console-instead-of-iac",
+      "bufferId": "6b1d1fc7f30f22d706bca806",
+      "dueAt": "2026-12-13T08:49:00.000Z",
+      "niche": "cloud-devops",
+      "title": "You click-click-click in the console instead of IaC"
+    },
+    "3": {
+      "postId": "20261212-clean-up-data-brokers",
+      "bufferId": "6b1d1fc9e4127730e154be4c",
+      "dueAt": "2026-12-13T01:11:00.000Z",
+      "niche": "security",
+      "title": "Clean up data brokers"
+    },
+    "reel": {
+      "file": "20261212-homeview-27-3-adds-ai-apps-soundscapes-and-door-lock-fix.mp4",
+      "bufferId": "6b1d1fcbeb81417f370128fd",
+      "dueAt": "2026-12-13T04:00:00.000Z",
+      "niche": "gadgets"
+    },
+    "reel2": {
+      "file": "20261212-itel-unveils-the-a300x-with-a-6-6-inch-display-and-a-5-000ma.mp4",
+      "bufferId": "6b1d1fcd6424bceeb20e06ca",
+      "dueAt": "2026-12-13T10:30:00.000Z",
+      "niche": "apple"
+    }
   }
 }

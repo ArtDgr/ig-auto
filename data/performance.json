@@ -3488,11 +3488,11 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 0.16
+          "value": 0.6
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 1.92
+          "value": 5.97
         },
         {
           "name": "Reach",
@@ -3545,11 +3545,11 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 1.69
+          "value": 2.23
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 4.82
+          "value": 6.09
         },
         {
           "name": "Reach",
@@ -3772,11 +3772,11 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 13.34
+          "value": 13.66
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 7.14
+          "value": 7.25
         },
         {
           "name": "Reach",
@@ -8265,7 +8265,511 @@
       "type": "reel",
       "niche": "apple",
       "firstSeenAt": "2026-12-10T20:03:25.868Z"
+    },
+    "6b1bf89c72afa716690af5ec": {
+      "bufferId": "6b1bf89c72afa716690af5ec",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 0
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "",
+      "assets": [
+        "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNYMOCYNg2uDfsFFIQPIpRoaTjKPoVfdIpGnyqybwgUU1DEm_NM9RLEgyEuPG4h1AwYwygZhFkbeKRfC_X08VkCvMLtWpx1Weu5inE.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=bJFZYOthS6QQ7kNvwFKKLmJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzNjI0MzkyMjc0MDc1MiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=563f0f8a4c9902fa&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yNkUwNERFMjg3RUM0M0M0QkVCMjA5RjUyNERGRTQ4Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzhBN0E3RDU0RTQyMTREOTk5OUJEOEE4QTI3MjMzQzlFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACagmKX2jNqEBBUCKAJDMywXQDCZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=prnJs1IQmV9dVGXkDuFVPQ&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLon5h0y-okP0L_tqFfJ2HietMLMr-5T0vTyncIVfUKq0OoNnle3_6wXOlDLV9mqThgaUO9fyiwzw&_nc_enc=U3F8EZf7RG8FKHgPru3NS1gXVlj7NZOuQQM4F26ATD4hxmauM1WbBNKt-uixTQiikEBJQzLBEbBsvGVhbNcKlHpFygmmSwbhJovnHygyv7GkBqTiQyUJTTp5PAIgH9UPIJVZ7QpxUNGzzvU2&oh=00_AQXQS-GFqeu383WGLXngyxSbLu5CxD5vtLpu4ph-PtoRBA&oe=6B1DDC62"
+      ],
+      "sentAt": "2026-12-11T08:00:03.000Z",
+      "type": "reel",
+      "niche": "",
+      "firstSeenAt": "2026-12-12T10:19:59.503Z"
+    },
+    "6b1b16d077b2a2a4c5fd775a": {
+      "bufferId": "6b1b16d077b2a2a4c5fd775a",
+      "views": 34,
+      "reach": 33,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 60.400000000000006,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 34
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 2.33
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 4.23
+        },
+        {
+          "name": "Reach",
+          "value": 33
+        }
+      ],
+      "text": "Touchscreen MacBook Pro guide: What to know before you buy.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru —",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-reels/20261211-touchscreen-macbook-pro-guide-what-to-know-before-you-buy.mp4"
+      ],
+      "sentAt": "2026-12-11T10:31:35.667Z",
+      "type": "reel",
+      "niche": "apple",
+      "firstSeenAt": "2026-12-12T10:19:59.503Z"
+    },
+    "6b1b058d3c070797c73b2819": {
+      "bufferId": "6b1b058d3c070797c73b2819",
+      "views": 3,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 4.6,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 3
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 0.09
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 1.85
+        },
+        {
+          "name": "Reach",
+          "value": 2
+        }
+      ],
+      "text": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix.\n\nSave this fix for later.\n\n@theitsupportguru — a 60-second t",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-reels/20261211-homeview-27-3-adds-ai-apps-soundscapes-and-door-lock-fix.mp4"
+      ],
+      "sentAt": "2026-12-11T04:01:10.611Z",
+      "type": "reel",
+      "niche": "apple",
+      "firstSeenAt": "2026-12-12T10:19:59.504Z"
+    },
+    "6b1b058a244e24c9f7807926": {
+      "bufferId": "6b1b058a244e24c9f7807926",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Follows",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "FRIDAY TECH GADGET FOCUS 📱\n\nThese were the most downloaded iPhone and iPad apps…\n\n• Last week, Apple announced the winn",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261211-gadget-focus-these-were-the-most-downloaded-iphone-and-ipad-apps-and-/01.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261211-gadget-focus-these-were-the-most-downloaded-iphone-and-ipad-apps-and-/02.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261211-gadget-focus-these-were-the-most-downloaded-iphone-and-ipad-apps-and-/03.png"
+      ],
+      "sentAt": "2026-12-11T07:44:24.182Z",
+      "type": "card",
+      "niche": "gadgets",
+      "firstSeenAt": "2026-12-12T10:19:59.504Z"
+    },
+    "6b1b05884095f34b459528a0": {
+      "bufferId": "6b1b05884095f34b459528a0",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Follows",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "How to actually verify AI output 🔓\n\nInsider knowledge, free.\n\n• Ask for a source for every key claim\n• Independently ch",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261211-how-to-actually-verify-ai-output/01.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261211-how-to-actually-verify-ai-output/02.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261211-how-to-actually-verify-ai-output/03.png"
+      ],
+      "sentAt": "2026-12-11T01:14:26.873Z",
+      "type": "card",
+      "niche": "ai",
+      "firstSeenAt": "2026-12-12T10:19:59.504Z"
+    },
+    "6b1b0586affe20aa213d03be": {
+      "bufferId": "6b1b0586affe20aa213d03be",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Follows",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "🛑 TECH MYTHBUSTER\n\nMyth: Macs can't get viruses\nTruth: macOS has malware too — it's just less common. Phishing and soci",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261211-macs-can-t-get-viruses/01.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261211-macs-can-t-get-viruses/02.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261211-macs-can-t-get-viruses/03.png"
+      ],
+      "sentAt": "2026-12-11T08:46:25.213Z",
+      "type": "card",
+      "niche": "apple",
+      "firstSeenAt": "2026-12-12T10:19:59.504Z"
+    },
+    "6b1a637c5249862a548fc822": {
+      "bufferId": "6b1a637c5249862a548fc822",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Follows",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "Build a simple auto-classifier 🤖\n\n1. Collect 10-20 examples per category\n2. Prompt: 'Classify each item into X, Y, or Z",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-build-a-simple-auto-classifier/01.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-build-a-simple-auto-classifier/02.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-build-a-simple-auto-classifier/03.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-build-a-simple-auto-classifier/04.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-build-a-simple-auto-classifier/05.png"
+      ],
+      "sentAt": "2026-12-11T08:18:39.212Z",
+      "type": "card",
+      "niche": "ai",
+      "firstSeenAt": "2026-12-12T10:19:59.505Z"
+    },
+    "6b1a637a1c984e8abe142f17": {
+      "bufferId": "6b1a637a1c984e8abe142f17",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Follows",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "🛑 TECH MYTHBUSTER\n\nMyth: You must charge your iPhone to 100%\nTruth: Lithium batteries age fastest at the extremes. Char",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-you-must-charge-your-iphone-to-100/01.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-you-must-charge-your-iphone-to-100/02.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-you-must-charge-your-iphone-to-100/03.png"
+      ],
+      "sentAt": "2026-12-11T01:18:29.071Z",
+      "type": "card",
+      "niche": "apple",
+      "firstSeenAt": "2026-12-12T10:19:59.505Z"
+    },
+    "6b1a6378f8bdb4a1b1c2c5e7": {
+      "bufferId": "6b1a6378f8bdb4a1b1c2c5e7",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Follows",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "🚩 DAILY RED FLAG\n\nYou charge overnight to 100% every night\n\nWhy it's a problem: Lithium batteries age fastest at the ex",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-you-charge-overnight-to-100-every-night/01.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-you-charge-overnight-to-100-every-night/02.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-you-charge-overnight-to-100-every-night/03.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261210-you-charge-overnight-to-100-every-night/04.png"
+      ],
+      "sentAt": "2026-12-11T08:42:28.029Z",
+      "type": "card",
+      "niche": "gadgets",
+      "firstSeenAt": "2026-12-12T10:19:59.506Z"
     }
   },
-  "updatedAt": "2026-12-11T09:54:01.557Z"
+  "updatedAt": "2026-12-12T10:19:59.518Z"
 }

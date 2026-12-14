@@ -132,23 +132,29 @@ const RELEVANCE_KEYS = [
 
 export function pickReelTopic(flat, exclTitles = []) {
   if (!flat.length) return null;
-  // Never re-run the previous build day's reel topic — a repeat reel reads as
-  // a broken loop. Look up yesterday's reel deck title from data/reel.json when
-  // it belongs to an earlier date, or from the last rendered reel caption.
-  const prevTitle = previousReelTitle();
+  // Never re-run a recent prior build day's reel topics — a repeat reel reads
+  // as a broken loop. Remember BOTH reels of 2-reel days (the old guard only
+  // kept the last rendered file, so Dec 12 reel 1 re-ran Dec 11's HomeView).
+  const prevTitles = previousReelTitles();
+  const prevKeys = prevTitles.map((p) => normKey(p).slice(0, 24)).filter(Boolean);
   const clean = flat.filter(
     (t) => !isRetailPromo((t.title || "") + " " + (t.snippet || ""))
   );
   if (clean.length) flat = clean;
-  // Second-reel support: never pick the same topic twice in one day.
-  const excl = (Array.isArray(exclTitles) ? exclTitles : [exclTitles]).filter(Boolean).map((t) => String(t).toLowerCase().slice(0, 24));
+  // Hard-exclude same-day picks (second reel) + recent prior reels.
+  // Normalized matching: slug text ("homeview 27 3...") must match raw titles
+  // ("HomeView 27.3...") — punctuation differences used to defeat includes().
+  const excl = [...(Array.isArray(exclTitles) ? exclTitles : [exclTitles]), ...prevTitles]
+    .filter(Boolean)
+    .map((t) => normKey(t).slice(0, 24))
+    .filter(Boolean);
   if (excl.length) {
-    const kept = flat.filter((t) => !excl.some((x) => String(t.title || "").toLowerCase().includes(x)));
+    const kept = flat.filter((t) => !excl.some((x) => normKey(t.title).includes(x)));
     if (kept.length) flat = kept;
   }
   const score = (t) => {
     const s = (t.title + " " + (t.snippet || "") + " " + (t.nicheId || "")).toLowerCase();
-    if (prevTitle && s.includes(prevTitle.slice(0, 24).toLowerCase())) return -1;
+    if (prevKeys.length && prevKeys.some((k) => normKey(s).includes(k))) return -1;
     let sc = 0;
     for (const k of BLEED_KEYS) if (s.includes(k)) sc += 5;
     // Avatar relevance (Dec 15): the HomeView reel (3 views, 1.85s watch)
@@ -168,24 +174,33 @@ export function pickReelTopic(flat, exclTitles = []) {
   return [...flat].sort((a, b) => score(b) - score(a))[0];
 }
 
-// Reel topic used by the most recent prior build day (previous reel in
-// out/instagram-reels), so today never repeats it. If today's file already
-// exists (a re-run), skip it and use the one before.
-function previousReelTitle() {
+function normKey(s) {
+  return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+// Reel topics from the last two prior build days (all reels those days, from
+// out/instagram-reels filenames), so neither of a 2-reel day repeats. Today's
+// files are ignored (re-run case). Returns slug titles, newest day first.
+function previousReelTitles(now = new Date()) {
   try {
     const dir = (config.instagramReel && config.instagramReel.postDir) || "out/instagram-reels";
-    if (fs.existsSync(dir)) {
-      const files = fs.readdirSync(dir).filter((f) => f.endsWith(".mp4")).sort();
-      if (files.length) {
-        let prev = files[files.length - 1];
-        const now = new Date();
-        const ymd = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10).replace(/-/g, "");
-        if (prev.startsWith(ymd) && files.length > 1) prev = files[files.length - 2];
-        return prev.replace(/^\d{8}-/, "").replace(/\.mp4$/, "").replace(/-/g, " ").trim();
-      }
+    if (!fs.existsSync(dir)) return [];
+    const files = fs.readdirSync(dir).filter((f) => f.endsWith(".mp4")).sort();
+    const ymd = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10).replace(/-/g, "");
+    const byDate = new Map();
+    for (const f of files) {
+      const d = f.slice(0, 8);
+      if (!/^\d{8}$/.test(d) || d >= ymd) continue;
+      if (!byDate.has(d)) byDate.set(d, []);
+      byDate.get(d).push(f);
     }
-  } catch {}
-  return null;
+    const dates = [...byDate.keys()].sort().slice(-2);
+    return dates
+      .flatMap((d) => byDate.get(d))
+      .map((f) => f.replace(/^\d{8}-/, "").replace(/\.mp4$/, "").replace(/-/g, " ").trim());
+  } catch {
+    return [];
+  }
 }
 
 // TikTok-style reel hook: lead with a bold stat when the story has one,

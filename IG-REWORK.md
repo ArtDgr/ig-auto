@@ -313,8 +313,13 @@ performance.json backfill ends Dec 11 (158 posts). Last reels: Dec 8 —
 (Touchscreen). Criteria need ≥80 avg views AND ≥8s avg watch over 3 straight
 reels. Dec 12+ posts (scheduled, due Dec 13) are not yet in performance.json
 — next schedule run's monitor should backfill them. Note: the Dec 12 reel
-slot re-used the Dec 11 HomeView file (reel-level repeat guard gap — lead
-follow-up, not urgent during cool-down).
+slot re-used the Dec 11 HomeView file. **Fixed Dec 15 (user-directed):**
+the guard now remembers both reels from each of the last two build days
+(old code kept only the last rendered file — reel 2 on 2-reel days) and
+hard-excludes them with punctuation-normalized matching (slug
+"homeview 27 3…" vs raw "HomeView 27.3…" previously defeated the check);
+soft −1 remains only as the empty-pool fallback. Verified by replaying
+the Dec 11→12 scenario in a test harness.
 
 **✅ Bio discrepancy — RESOLVED Dec 15, option (b):** user approved keeping
 the live bio ("IT pro for 30 years ⚡ / Enterprise • Consumer • Cyber • AI /

@@ -139,7 +139,7 @@ Merge protocol: small PRs/branch commits per item; note files touched in
 
 | Week | Posts | Reach | New follows | Saves | Shares | Best post | Notes |
 |---|---|---|---|---|---|---|---|
-| 2026-12-14 | | | | | | | first week of rework |
+| 2026-12-14 | | | | | | | first week of rework — perf backfill through Dec 11 only (158 posts); Dec 12+ pending next monitor run. Reel-2 restart criteria NOT met (see §14) |
 
 ## 9. Ember changelog (this rework)
 
@@ -289,3 +289,48 @@ day: HomeView reel 3 views / 1.85s avg watch, Touchscreen reel 34 views /
    @theitsupportguru (browser session currently on a personal account —
    switch in app to check). Any "not recommended" flag → pause all
    posting, flip secondDaily stays off, review before resuming.
+
+---
+
+## 14. Lead resume (Dec 15) — Ember leads, Muse collaborates
+
+**Verified on `main`:** incident guards `1c36dc7` live; ig_stealth dry run
+#94 succeeded; Dec 15 generation committed (`fe324cc`) with **zero** Dec 15
+Buffer bookings — cool-down held. Cron resumes tonight at 2 cards + 1 reel.
+Single-dispatch rule (§13.1) restated: Ember dispatches `ig_stealth`, Muse
+never does manually.
+
+**Reel-2 restart criteria (§13.3) checked — NOT met, stays paused:**
+performance.json backfill ends Dec 11 (158 posts). Last reels: Dec 8 —
+22 views; Dec 10 — 0; Dec 11 — 3 views/1.85s (HomeView) and 34 views/4.23s
+(Touchscreen). Criteria need ≥80 avg views AND ≥8s avg watch over 3 straight
+reels. Dec 12+ posts (scheduled, due Dec 13) are not yet in performance.json
+— next schedule run's monitor should backfill them. Note: the Dec 12 reel
+slot re-used the Dec 11 HomeView file (reel-level repeat guard gap — lead
+follow-up, not urgent during cool-down).
+
+**🚩 Bio discrepancy — OPEN decision (Muse/user):** live bio read Dec 15 is
+"IT pro for 30 years ⚡ / Enterprise • Consumer • Cyber • AI / Daily fixes,
+no jargon / 👇 Free IT Checklist" (164 posts · 1 follower) — this supersedes
+the §2 merged bio in-app (edited after the Dec 11 merge). It drops the 60s
+promise (§12 single-promise rule) and restores the everything-bagel line
+(audit finding #1). Lead ruling needed: (a) Muse restores the §2 merged bio
+in-app, or (b) user approves superseding §2, in which case pipeline copy
+must be re-aligned to the new promise. Until decided: pipeline keeps 60s
+copy; Muse's checklist link untouched. Ember has NOT edited the profile —
+no @theitsupportguru session in the shared browser, switcher untouched
+(§13.5).
+
+**QA on Dec 15 generation (dry, unscheduled):** slot-0 hook gerund bug
+("Pluging in unknown USB drives") **fixed** in `src/ig-generator.js`, plus
+two latent library bugs fixed the same way ("You bought…" → "Boughting…",
+"You still use…" → "Stilling use…") — all 33 library red-flag hooks verified
+clean. Reel pick (Gurman/iPhone launch story) passes the keyword relevance
+gate but fails the §3 "Monday morning" test and its caption truncates
+mid-word ("base.") — Muse §7.2 render review to confirm; lead treats the
+gate as necessary-not-sufficient (launch/rumour scoring follow-up).
+
+**Files touched by Ember in this entry:** `src/ig-generator.js`,
+`IG-REWORK.md`. **Muse open items unchanged:** §7.2 render review (incl.
+Dec 15), §7.4 engagement, §7.5 pins, §7.6 IG-Insights scoreboard (incl.
+cards-reach truth + §13.5 Profile status check in-app).

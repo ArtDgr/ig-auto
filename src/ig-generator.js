@@ -612,12 +612,17 @@ const FORMAT_CYCLE = [
 // imperative loss-framed headlines ("Charging overnight to 100% every night"),
 // myths get a FALSE: verdict, guides get a 60-second promise. Canonical
 // titles stay untouched for captions/search.
-const GERUND_IRREGULAR = { let: "letting", run: "running", stop: "stopping", buy: "buying", click: "clicking" };
+const GERUND_IRREGULAR = { let: "letting", run: "running", stop: "stopping", buy: "buying", click: "clicking", plug: "plugging", get: "getting", set: "setting", put: "putting", cut: "cutting", drop: "dropping", plan: "planning", skip: "skipping", shop: "shopping", swim: "swimming", begin: "beginning" };
+const PAST_IRREGULAR = new Set(["bought", "sold", "paid", "told", "took", "gave", "made", "lost", "forgot", "chose", "wrote", "sent", "ran", "spent", "kept", "left", "held", "found", "thought", "brought", "caught"]);
 function gerund(w) {
   const lw = String(w).toLowerCase().replace(/['"]/g, "");
   if (GERUND_IRREGULAR[lw]) return GERUND_IRREGULAR[lw];
-  if (lw.endsWith("ie")) return lw.slice(0, -2) + "ying";
+  if (lw.endsWith("ed")) return lw; // past tense: wowHook bails to the original title
+  if (lw.endsWith("ie") && lw.length > 2) return lw.slice(0, -2) + "ying";
+  if (/(ee|ye|oe)$/.test(lw)) return lw + "ing";
   if (lw.endsWith("e") && lw.length > 2) return lw.slice(0, -1) + "ing";
+  // Short single-vowel-group CVC verbs double the final consonant: plug->plugging.
+  if (/[^aeiou][aeiou][^aeiouwxy]$/.test(lw) && (lw.match(/[aeiou]+/g) || []).length === 1) return lw + lw.slice(-1) + "ing";
   return lw + "ing";
 }
 function wowHook(line, kind) {
@@ -626,12 +631,15 @@ function wowHook(line, kind) {
   if (kind === "redflag") {
     let m = t.match(/^you've\s+never\s+(\w+)(.*)$/i);
     if (m) return `Never ${m[1]}${m[2]}`; // participle as-is: "Never checked your battery health"
-    m = t.match(/^you\s+(never\s+)?['"]?(\w+)/i);
+    m = t.match(/^you\s+(never\s+|still\s+|always\s+)?['"]?(\w+)/i);
     if (m) {
+      const adv = m[1] ? m[1].trim().toLowerCase() : "";
+      const verbWord = m[2].toLowerCase();
+      // Past-tense first verbs can't gerundize ("You bought a laptop" -> "Boughting..."): keep original.
+      if (verbWord.endsWith("ed") || PAST_IRREGULAR.has(verbWord)) return t;
       const rest = t.slice(m[0].length).replace(/^['"]/, "");
       const g = gerund(m[2]);
-      const verb = m[1] ? g : g[0].toUpperCase() + g.slice(1);
-      const out = `${m[1] ? "Never " : ""}${verb}${rest}`;
+      const out = adv === "never" ? `Never ${g}${rest}` : adv ? `${adv[0].toUpperCase()}${adv.slice(1)} ${g}${rest}` : `${g[0].toUpperCase()}${g.slice(1)}${rest}`;
       return out.length <= 54 ? out : t;
     }
     m = t.match(/^your\s+(.*)$/i);

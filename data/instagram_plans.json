@@ -1,141 +1,141 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T10:19:22.584Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T23:04:38.977Z",
   "posts": [
     {
-      "id": "20261212-you-click-click-click-in-the-console-instead-of-iac",
+      "id": "20261215-you-plug-in-unknown-usb-drives",
       "slot": 0,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "hook": "Clicking-click-click in the console instead of IaC",
-      "title": "You click-click-click in the console instead of IaC",
+      "hook": "Pluging in unknown USB drives",
+      "title": "You plug in unknown USB drives",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Clicking-click-click in the console\nManual clicks are invisible, unreviewable and can't be rolled back."
+          "text": "Pluging in unknown USB drives\nOne 'lost' USB stick can walk malware straight past your firewall and antivirus."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Manual clicks are invisible, unreviewable and can't be rolled back."
+          "text": "WHY IT'S A PROBLEM — One 'lost' USB stick can walk malware straight past your firewall and antivirus."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Write Terraform or CloudFormation — infra as code."
+          "text": "THE FIX — Never plug in found media. Scan it on a junk machine first — or bin it."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYou click-click-click in the console instead of IaC\n\nWhy it's a problem: Manual clicks are invisible, unreviewable and can't be rolled back.\nThe fix: Write Terraform or CloudFormation — infra as code.\n\nSave this before it becomes a repair bill. Bookmark this — you'll need it at 2am.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#cloud #devops #theitsupportguru #techtips #cloudcomputing",
+      "caption": "🚩 DAILY RED FLAG\n\nYou plug in unknown USB drives\n\nWhy it's a problem: One 'lost' USB stick can walk malware straight past your firewall and antivirus.\nThe fix: Never plug in found media. Scan it on a junk machine first — or bin it.\n\nSave this before it becomes a repair bill. Tag the coworker who needs this one.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#itsupport #techsupport #theitsupportguru #itsupportguru #pchelp",
       "status": "pending"
     },
     {
-      "id": "20261212-autoscaling-handles-everything",
+      "id": "20261215-closing-all-your-apps-saves-battery",
       "slot": 1,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "hook": "FALSE: Autoscaling handles everything",
-      "title": "Autoscaling handles everything",
+      "hook": "FALSE: Closing all your apps saves battery",
+      "title": "Closing all your apps saves battery",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "FALSE: Autoscaling handles everything"
+          "text": "FALSE: Closing all your apps saves battery"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Autoscaling without a hard cap can scale straight into a surprise bill. Set a max instance count and a scale-down schedule first."
+          "text": "THE TRUTH — Idle apps barely drain — it's screen brightness and the one app hammering the CPU that eat your battery. Closing background tabs changes almost nothing."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Autoscaling handles everything\nTruth: Autoscaling without a hard cap can scale straight into a surprise bill. Set a max instance count and a scale-down schedule first.\n\nShare this with the person who still believes it. Share this with the colleague who keeps asking.\n\n@theitsupportguru — tech myths, busted daily.\n\n#cloud #devops #theitsupportguru #techtips #cloudcomputing",
+      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Closing all your apps saves battery\nTruth: Idle apps barely drain — it's screen brightness and the one app hammering the CPU that eat your battery. Closing background tabs changes almost nothing.\n\nShare this with the person who still believes it. Save this for the next ticket.\n\n@theitsupportguru — tech myths, busted daily.\n\n#batterytips #gadgets #smartphone #theitsupportguru #sysadmin",
       "status": "pending"
     },
     {
-      "id": "20261212-ops-rules-that-prevent-the-worst-outages",
+      "id": "20261215-the-hidden-windows-tools-nobody-uses",
       "slot": 2,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "hook": "Ops rules that prevent the worst outages",
-      "title": "Ops rules that prevent the worst outages",
+      "hook": "The hidden Windows tools nobody uses",
+      "title": "The hidden Windows tools nobody uses",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Ops rules that prevent the worst outages\nSet budgets and alerts before you build"
+          "text": "The hidden Windows tools nobody uses\n`sfc /scannow` repairs corrupted system files"
         },
         {
           "kind": "facts",
-          "text": "Set budgets and alerts before you build\nCap autoscale and scale dev to zero\nTag everything at creation, never later\nTest restores monthly — 'success' isn't proof\nMake infra code so it's reviewable and rollback-able"
+          "text": "`sfc /scannow` repairs corrupted system files\n`DISM /Online /Cleanup-Image /RestoreHealth` fixes the store\n`msinfo32` exports a full hardware report\n`resmon` shows what's actually maxing your disk\n`gpresult` reveals every applied policy at once"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "Ops rules that prevent the worst outages 🔓\n\nInsider knowledge, free.\n\n• Set budgets and alerts before you build\n• Cap autoscale and scale dev to zero\n• Tag everything at creation, never later\n• Test restores monthly — 'success' isn't proof\n\nSave this — it'll be your shortcut later. Save time, money and stress. Follow for a 60-second tech fix every weekday.\n\n@theitsupportguru — insider IT secrets, free. Every weekday.\n\n#cloud #devops #theitsupportguru #sysadmin #cloudcomputing",
+      "caption": "The hidden Windows tools nobody uses 🔓\n\nInsider knowledge, free.\n\n• `sfc /scannow` repairs corrupted system files\n• `DISM /Online /Cleanup-Image /RestoreHealth` fixes the store\n• `msinfo32` exports a full hardware report\n• `resmon` shows what's actually maxing your disk\n\nSave this — it'll be your shortcut later. Share this with the colleague who keeps asking.\n\n@theitsupportguru — insider IT secrets, free. Every weekday.\n\n#windows11 #itsupport #techsupport #theitsupportguru #itpro",
       "status": "pending"
     },
     {
-      "id": "20261212-clean-up-data-brokers",
+      "id": "20261215-spin-up-a-linux-vm-in-the-cloud",
       "slot": 3,
-      "niche": "security",
-      "nicheLabel": "Cybersecurity & Privacy",
-      "accent": "#FF4D4D",
-      "emoji": "🔐",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "hook": "Clean up data brokers in 60 seconds",
-      "title": "Clean up data brokers",
+      "hook": "Spin up a Linux VM in the cloud in 60 seconds",
+      "title": "Spin up a Linux VM in the cloud",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Clean up data brokers in 60 seconds\nSearch yourself on people-search sites"
+          "text": "Spin up a Linux VM in the cloud in 60 seconds\nSign in to your cloud console"
         },
         {
           "kind": "step",
-          "text": "Search yourself on people-search sites"
+          "text": "Sign in to your cloud console"
         },
         {
           "kind": "step",
-          "text": "Use each site's opt-out page"
+          "text": "Compute > Create VM — pick Ubuntu LTS"
         },
         {
           "kind": "step",
-          "text": "Remove your listing and note the case ID"
+          "text": "Choose the smallest free-tier size"
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "Clean up data brokers 🔐\n\n1. Search yourself on people-search sites\n2. Use each site's opt-out page\n3. Remove your listing and note the case ID\n\nSave this for the next ticket. Save this for the next ticket.\n\n@theitsupportguru — a 60-second fix every weekday.\n\n#cybersecurity #security #theitsupportguru #itsupportguru #privacy",
+      "caption": "Spin up a Linux VM in the cloud ☁️\n\n1. Sign in to your cloud console\n2. Compute > Create VM\n     ✓ pick Ubuntu LTS\n3. Choose the smallest free-tier size\n\nSave this for the next ticket. Save this for the next ticket.\n\n@theitsupportguru — a 60-second fix every weekday.\n\n#cloud #devops #theitsupportguru #techtips #cloudcomputing",
       "status": "pending"
     }
   ]

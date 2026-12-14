@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T10:19:33.668Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T23:04:48.750Z",
   "posts": [
     {
-      "id": "20261212-you-ve-never-checked-iphone-battery-health",
+      "id": "20261215-you-click-click-click-in-the-console-instead-of-iac",
       "slot": 0,
-      "niche": "apple",
-      "nicheLabel": "Apple & macOS",
-      "accent": "#C7E1FF",
-      "emoji": "🍎",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You've never checked iPhone battery health",
+      "title": "You click-click-click in the console instead of IaC",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You've never checked iPhone battery\nA worn battery dies at the worst moment."
+          "text": "You click-click-click in the console\nManual clicks are invisible, unreviewable and can't be rolled back."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — A worn battery dies at the worst moment."
+          "text": "WHY IT'S A PROBLEM — Manual clicks are invisible, unreviewable and can't be rolled back."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Settings > Battery > Battery Health — one tap."
+          "text": "THE FIX — Write Terraform or CloudFormation — infra as code."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 You've never checked iPhone battery health #iOS #iPhone #itsupportguru Follow for daily tech intel.",
+      "caption": "🚩 You click-click-click in the console instead of IaC #AWS #cloud #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261212-a-strong-password-is-enough",
+      "id": "20261215-antivirus-alone-keeps-you-safe",
       "slot": 1,
-      "niche": "security",
-      "nicheLabel": "Cybersecurity & Privacy",
-      "accent": "#FF4D4D",
-      "emoji": "🔐",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "A strong password is enough",
+      "title": "Antivirus alone keeps you safe",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "A strong password is enough"
+          "text": "Antivirus alone keeps you safe"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Even great passwords get stolen in breaches. 2FA is what actually stops the attacker from using them."
+          "text": "THE TRUTH — A good antivirus is one layer, not a shield. The biggest entry points are phishing, weak passwords and unpatched software — none of which your AV stops by itself."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: A strong password is enough Truth: Even great passwords get stolen in breaches. 2FA is what actually stops the attacker… #2FA #infosec #tech Follow for daily tech intel.",
+      "caption": "🛑 Myth: Antivirus alone keeps you safe Truth: A good antivirus is one layer, not a shield. The biggest entry points are phishing, weak… #Windows11 #techsupport #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261212-why-works-on-my-machine-finally-died",
+      "id": "20261215-how-to-tell-if-your-battery-is-really-dying",
       "slot": 2,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "Why 'works on my machine' finally died",
+      "title": "How to tell if your battery is really dying",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Why 'works on my machine' finally died\nDocker packages the app with its runtime"
+          "text": "How to tell if your battery is really dying\nCheck Settings > Battery > Battery Health"
         },
         {
           "kind": "facts",
-          "text": "Docker packages the app with its runtime\nDev and prod now run identical containers\nConfig drift is the real enemy, not the code\nIaC makes every change reviewable in PRs\nLocal repros became a checkbox, not a mystery"
+          "text": "Check Settings > Battery > Battery Health\nUnder 85% means meaningful capacity is gone\nWatch which app sits at 40%+ in battery usage\nA rogue location app drains more than screen\nRestart weekly to clear silent background hogs"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 Why 'works on my machine' finally died — Docker packages the app with its runtime #AWS #DevOps #itsupportguru Follow for daily tech intel.",
+      "caption": "🔓 How to tell if your battery is really dying — Check Settings > Battery > Battery Health #gadgets #Android #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261212-set-up-a-better-morning-phone-routine",
+      "id": "20261215-clean-a-laptop-without-breaking-it",
       "slot": 3,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "hardware",
+      "nicheLabel": "Laptops & PC Hardware",
+      "accent": "#8FE3B0",
+      "emoji": "💻",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Set up a better morning phone routine",
+      "title": "Clean a laptop without breaking it",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Set up a better morning phone routine\nPlug in at night — 80% is plenty"
+          "text": "Clean a laptop without breaking it\nPower down and unplug first"
         },
         {
           "kind": "step",
-          "text": "Plug in at night — 80% is plenty"
+          "text": "Power down and unplug first"
         },
         {
           "kind": "step",
-          "text": "Glance at the lock screen, don't dive in"
+          "text": "Use compressed air in short bursts on vents"
         },
         {
           "kind": "step",
-          "text": "Clear junk notifications once a day"
+          "text": "Wipe the lid with microfiber and isopropyl"
         },
         {
           "kind": "step",
-          "text": "Enable battery saver on your commute"
+          "text": "Never spray liquid directly at ports or fans"
         },
         {
           "kind": "step",
-          "text": "Arrive with 90% and a clearer head."
+          "text": "Do it quarterly — dust is the silent throttler."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "📱 Set up a better morning phone routine #tech #gadgets #techtips Follow for daily tech intel.",
+      "caption": "💻 Clean a laptop without breaking it #GPU #hardware #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     }
   ],

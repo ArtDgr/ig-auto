@@ -260,3 +260,32 @@ single 60s promise and the 21-day repeat guard.
 2. Apple teases launches reel (188 views, Oct 28) or Galaxy S27 dummy (159)
 3. Best carousel by saves once metrics accumulate (currently only 1 save
    in account history — pick the strongest Red Flag instead)
+
+---
+
+## 13. Incident Dec 11-15 + protective rules (lead decision)
+
+**What happened:** overlapping manual dispatches (two agents) raced on
+Dec 11 — each run regenerated the day plan and checked out the pre-run
+schedule state, so dedup couldn't see the other run's bookings. The
+account sent **9 posts on Dec 11** (6 cards incl. a duplicated Mythbuster
++ 3 reels) after weeks of ~3/day. Reel distribution cratered the same
+day: HomeView reel 3 views / 1.85s avg watch, Touchscreen reel 34 views /
+4.23s (Nov baseline: 117 avg views). Cards remain at Buffer-reported zero.
+
+**Rules from here (no exceptions):**
+1. **Single-dispatch authority:** only the lead (Ember) dispatches
+   `ig_stealth`. Muse/user: never dispatch it manually — ask the lead.
+   Cron is the only other trigger.
+2. **Code guard:** `mergeRemoteState()` unions any slots already pushed
+   from another run before scheduling (best-effort, CI-only).
+3. **Volume rollback:** `instagramReel.secondDaily=false` (paused Dec 15).
+   Restart criteria: reel-1 avg views ≥80 AND avg watch ≥8s across 3
+   consecutive reels, no recommendation warnings. Then flip the flag.
+4. **Relevance gate for reels:** avatar-owned device/account topics
+   (phone, Windows, password, update, battery, router…) outrank obscure
+   product-launch news in `pickReelTopic` (HomeView lesson).
+5. **Verify account standing in-app:** Profile status for
+   @theitsupportguru (browser session currently on a personal account —
+   switch in app to check). Any "not recommended" flag → pause all
+   posting, flip secondDaily stays off, review before resuming.

@@ -233,6 +233,38 @@ function loadState() {
   }
 }
 
+// Concurrent-run guard (Dec 15 incident): two dispatches racing on the same
+// day each checked out the pre-run state, both scheduled "their" regenerated
+// plan, and the account sent 9 posts on Dec 11 (incl. a duplicate Mythbuster).
+// Before scheduling, union-merge any slots another run already pushed to
+// origin/main so dedup sees them. Best-effort, never blocks scheduling.
+function mergeRemoteState() {
+  if (!process.env.GITHUB_REPOSITORY) return;
+  try {
+    const fetchR = spawnSync("git", ["fetch", "origin", "main"], { encoding: "utf8", timeout: 60000 });
+    if (fetchR.status !== 0) return;
+    const show = spawnSync("git", ["show", "origin/main:" + SCHED_STATE.replace(/\\/g, "/")], { encoding: "utf8", timeout: 60000, maxBuffer: 8 * 1024 * 1024 });
+    if (show.status !== 0 || !show.stdout) return;
+    const remote = JSON.parse(show.stdout);
+    const local = loadState();
+    let changed = false;
+    for (const [d, slots] of Object.entries(remote || {})) {
+      for (const [k, v] of Object.entries(slots || {})) {
+        if (v && typeof v === "object" && v.bufferId) {
+          local[d] = local[d] || {};
+          if (!local[d][k]) { local[d][k] = v; changed = true; }
+        }
+      }
+    }
+    if (changed) {
+      saveState(local);
+      console.log("[buffer] merged remote schedule state (concurrent-run guard)");
+    }
+  } catch (e) {
+    console.warn(`[buffer] remote state merge skipped (non-fatal): ${e.message}`);
+  }
+}
+
 function saveState(state) {
   fs.mkdirSync("data", { recursive: true });
   fs.writeFileSync(SCHED_STATE, JSON.stringify(state, null, 2));
@@ -296,6 +328,7 @@ export async function scheduleDate(dateStr, { dry = false, reel = false, force =
 
   const times = config.instagram.postingTimes || ["06:30", "10:00", "13:00"];
   const gfCfg = (config.instagram && config.instagram.fridayGadgetFocus) || {};
+  mergeRemoteState();
   const state = loadState();
   const scheduled = [];
 

@@ -124,6 +124,12 @@ const BLEED_KEYS = [
   "teardown", "leak", "launches", "gadget", "wearable", "router"
 ];
 
+const RELEVANCE_KEYS = [
+  "iphone", "windows", "macbook", "laptop", "password", "update", "battery",
+  "router", "wifi", "wi-fi", "email", "inbox", "security", "phone", "android",
+  "charge", "backup", "2fa", "spam", "phishing", "don't", "never", "stop", "fix", "free"
+];
+
 export function pickReelTopic(flat, exclTitles = []) {
   if (!flat.length) return null;
   // Never re-run the previous build day's reel topic — a repeat reel reads as
@@ -145,6 +151,10 @@ export function pickReelTopic(flat, exclTitles = []) {
     if (prevTitle && s.includes(prevTitle.slice(0, 24).toLowerCase())) return -1;
     let sc = 0;
     for (const k of BLEED_KEYS) if (s.includes(k)) sc += 5;
+    // Avatar relevance (Dec 15): the HomeView reel (3 views, 1.85s watch)
+    // proved obscure-product news dies. Topics touching devices/accounts
+    // the audience actually owns outrank launch filler.
+    for (const k of RELEVANCE_KEYS) if (s.includes(k)) sc += 3;
     // Fix-first (Dec 2026): reels that teach a fix/risk outrank launch news.
     sc += ({ "it-support": 4, security: 3, hardware: 3, ai: 2, gadgets: 1, apple: 1, "cloud-devops": 1 }[t.nicheId] || 0);
     if (t.pubDate) {

@@ -226,7 +226,7 @@ function buildReelDeck(topic) {
   const slides = [{ text: hk.big, kind: "hook" }];
   if (hk.line) slides.push({ text: hk.line, kind: "body" });
   bodyPoints.forEach((b) => slides.push({ text: b, kind: "body" }));
-  slides.push({ text: `Send this to someone who needs this fix. Follow ${handle} — a 60-second IT fix every weekday.`, kind: "cta" }); // sends/reach is a top-3 2026 reel signal; saves follow via Explore
+  slides.push({ text: `Send this to someone who needs this fix. Follow ${handle} — daily fixes, no jargon.`, kind: "cta" }); // sends/reach is a top-3 2026 reel signal; saves follow via Explore
   return {
     id: slug(raw),
     niche: topic.nicheId || "",
@@ -246,7 +246,7 @@ function reelCaption(deck) {
   const base = (ig.baseHashtags || []).map((t) => t);
   const niche = (ig.nicheHashtags && ig.nicheHashtags[deck.niche]) || [];
   const tags = [...new Set([...base, ...niche]).values()].slice(0, ig.hashtagLimit || 15).join(" ");
-  return `${hook}.\n\nSend this fix to someone who needs it.\n\n${ig.handle} — a 60-second tech fix every weekday.\n\n${tags}`;
+  return `${hook}.\n\nSend this fix to someone who needs it.\n\n${ig.handle} — daily fixes, no jargon.\n\n${tags}`;
 }
 
 export function generateReel(opts = {}) {

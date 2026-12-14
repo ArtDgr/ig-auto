@@ -356,7 +356,7 @@ export function cardHtml(post, slide, index, total) {
   <div class="stage${["facts", "brief", "step", "body"].includes(kind) ? " scrim" : ""}">${content}</div>
   ${total > 1 && index === 1 && kind !== "cta" ? `<div class="swipe">SWIPE \u2192</div>` : ""}
   <div class="bottom">
-    <div class="niche">${esc(post.nicheLabel || "")} \u2022 fixes in 60s</div>
+    <div class="niche">${esc(post.nicheLabel || "")} \u2022 daily fixes, no jargon</div>
     <div class="count">${index} <span>/</span> ${total}</div>
   </div>
 </body></html>`;

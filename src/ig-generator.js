@@ -558,7 +558,7 @@ function captionFor(post, rnd) {
     const fix = post.slides.find((s) => /THE FIX/i.test(s.text || ""));
     const whyLine = body ? body.text.replace(/^WHY IT'S A PROBLEM\s*—\s*/i, "").trim() : "";
     const fixLine = fix ? fix.text.replace(/^THE FIX\s*—\s*/i, "").trim() : "";
-    return `🚩 DAILY RED FLAG\n\n${post.title}\n\nWhy it's a problem: ${whyLine}\nThe fix: ${fixLine}\n\nSave this before it becomes a repair bill. ${cta()}\n\n${handle} — a 60-second tech fix every weekday.\n\n${tags}`;
+    return `🚩 DAILY RED FLAG\n\n${post.title}\n\nWhy it's a problem: ${whyLine}\nThe fix: ${fixLine}\n\nSave this before it becomes a repair bill. ${cta()}\n\n${handle} — daily fixes, no jargon.\n\n${tags}`;
   }
   if (post.kind === "myth") {
     const body = post.slides.find((s) => /THE TRUTH/i.test(s.text || ""));
@@ -572,7 +572,7 @@ function captionFor(post, rnd) {
   }
   if (post.format === "carousel" && post.kind === "howto") {
     const list = stepLines(post).join("\n");
-    return `${post.title} ${emoji}\n\n${list}\n\nSave this for the next ticket. ${cta()}\n\n${handle} — a 60-second fix every weekday.\n\n${tags}`;
+    return `${post.title} ${emoji}\n\n${list}\n\nSave this for the next ticket. ${cta()}\n\n${handle} — daily fixes, no jargon.\n\n${tags}`;
   }
   if (post.format === "carousel") {
     const headline = post.title;
@@ -610,8 +610,8 @@ const FORMAT_CYCLE = [
 // blue; red for Red Flag) and captions stay on-voice.
 // WOW hook layer (Dec 2026 rework): the cover line IS the post. Red flags get
 // imperative loss-framed headlines ("Charging overnight to 100% every night"),
-// myths get a FALSE: verdict, guides get a 60-second promise. Canonical
-// titles stay untouched for captions/search.
+// myths get a FALSE: verdict, guides keep their title (no time promise since
+// the Dec 15 bio re-align, §14). Canonical titles stay untouched for captions/search.
 const GERUND_IRREGULAR = { let: "letting", run: "running", stop: "stopping", buy: "buying", click: "clicking", plug: "plugging", get: "getting", set: "setting", put: "putting", cut: "cutting", drop: "dropping", plan: "planning", skip: "skipping", shop: "shopping", swim: "swimming", begin: "beginning" };
 const PAST_IRREGULAR = new Set(["bought", "sold", "paid", "told", "took", "gave", "made", "lost", "forgot", "chose", "wrote", "sent", "ran", "spent", "kept", "left", "held", "found", "thought", "brought", "caught"]);
 function gerund(w) {
@@ -647,7 +647,7 @@ function wowHook(line, kind) {
     return t;
   }
   if (kind === "myth") return /^false:/i.test(t) ? t : `FALSE: ${t}`;
-  if (kind === "howto") return (/\b\d+\b|60 sec|minute/i.test(t) || t.length > 36) ? t : `${t} in 60 seconds`;
+  if (kind === "howto") return t; // no time-promise suffix (Dec 15 bio re-align, §14)
   return t;
 }
 

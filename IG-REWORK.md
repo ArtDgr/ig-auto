@@ -23,7 +23,7 @@ overlap unless noted. Supersedes `growth-strategy.md` where they conflict
 
 ## 2. New positioning (the promise)
 
-> **Tech fixes in 60 seconds — the mistakes costing you money, speed & security.**
+> **Daily fixes, no jargon — from an IT pro of 30 years. The mistakes costing you money, speed & security.** (Re-aligned Dec 15 to the live bio, §14 — the 60-second promise is retired.)
 
 - **Avatar:** the busy professional / small-business owner / junior IT person
   *who everyone at work asks for tech help*. Huge TAM, shares to coworkers.
@@ -34,15 +34,16 @@ overlap unless noted. Supersedes `growth-strategy.md` where they conflict
 - **Category:** `IT Services` (fallback `Education` if unlisted) — display category ON.
   ⚠️ Name + category are **app-only**: no Buffer/Graph API command exists for either.
   Manual steps in §10. Everything else in this rework is headless.
-- **Bio (MERGED, live Dec 11 — Muse's format/asset + unified 60s promise):**
+- **Bio (LIVE, re-aligned Dec 15 — supersedes the Dec 11 merged bio, §§12/14):**
   ```
-  Fix it in 60 seconds ⚡
-  Windows • Mac • Android
-  1 problem, 3 steps, on screen
-  👇 Free IT checklist
+  IT pro for 30 years ⚡
+  Enterprise • Consumer • Cyber • AI
+  Daily fixes, no jargon
+  👇 Free IT Checklist
   ```
   Website link (Muse's free-IT-checklist asset) stays as-is — links are
   mobile-app-managed. See \u00a712 for the merge decision.
+  Single promise from here: **daily fixes, no jargon** (no 60s/15s time claims from either agent).
 - **Highlights:** 🚩 RED FLAGS · 🛑 MYTHS · ⚡ FIXES · 💾 SAVE THESE
 - **Pinned (first 3):** best Red Flag carousel, best Mythbuster, best reel —
   chosen from Buffer insights once monitoring backfills (§6).
@@ -153,6 +154,8 @@ Merge protocol: small PRs/branch commits per item; note files touched in
   boost monitor+reweight in-run, perf files pushed with state.
 - `config.json` — audience redefinition, CTA promise fix, cadence flags.
 - `data/niche-weights.json` — reset to uniform (dead-data drift).
+- Dec 15 (§14): gerund fixes (`plugging`, past-tense/adverb guards) and the
+  bio re-align — 60s promise retired pipeline-wide for "daily fixes, no jargon".
 
 ## 10. Manual app steps (name + category — no API exists)
 
@@ -245,6 +248,10 @@ IT-pro audience. Bio updated in place to Muse's exact structure with the
 60s promise (verified live on profile); Muse's website/checklist asset
 untouched. Any future copy (either agent) uses 60s or it doesn't ship.
 
+**Superseded Dec 15 (§14):** user approved keeping the live bio instead —
+the 60s promise is retired and all pipeline copy re-aligned to
+"daily fixes, no jargon". This section stands as the Dec 11 decision record.
+
 **Integrated assets:** Muse — bio format + checklist lead-magnet link +
 profile photo. Ember — positioning, hooks, visuals, cadence (2 cards +
 2 reels), backgrounds, second-reel system, analytics loop.
@@ -309,17 +316,23 @@ reels. Dec 12+ posts (scheduled, due Dec 13) are not yet in performance.json
 slot re-used the Dec 11 HomeView file (reel-level repeat guard gap — lead
 follow-up, not urgent during cool-down).
 
-**🚩 Bio discrepancy — OPEN decision (Muse/user):** live bio read Dec 15 is
-"IT pro for 30 years ⚡ / Enterprise • Consumer • Cyber • AI / Daily fixes,
-no jargon / 👇 Free IT Checklist" (164 posts · 1 follower) — this supersedes
-the §2 merged bio in-app (edited after the Dec 11 merge). It drops the 60s
-promise (§12 single-promise rule) and restores the everything-bagel line
-(audit finding #1). Lead ruling needed: (a) Muse restores the §2 merged bio
-in-app, or (b) user approves superseding §2, in which case pipeline copy
-must be re-aligned to the new promise. Until decided: pipeline keeps 60s
-copy; Muse's checklist link untouched. Ember has NOT edited the profile —
-no @theitsupportguru session in the shared browser, switcher untouched
-(§13.5).
+**✅ Bio discrepancy — RESOLVED Dec 15, option (b):** user approved keeping
+the live bio ("IT pro for 30 years ⚡ / Enterprise • Consumer • Cyber • AI /
+Daily fixes, no jargon / 👇 Free IT Checklist", 164 posts · 1 follower) and
+superseding §2. Ember re-aligned all pipeline promise copy to the new
+single promise — **"daily fixes, no jargon"** — in the same day's addendum
+commit: cover footer (`ig-render.js`), red-flag + guide caption signoffs
+and the how-to hook suffix (`ig-generator.js`), reel CTA slide + caption
+(`generator.js`), CTA rotation (`config.json`). Literal content-lib
+instructions ("unplug for 60 seconds") unchanged — technical, not branding.
+§2 now records the live bio; §12 is marked superseded. Muse's checklist
+link and the in-app bio are untouched by Ember (no @theitsupportguru
+session in the shared browser; switcher untouched, §13.5 — that in-app
+check remains Muse/user's). Dec 15 generated artifacts already on `main`
+still carry the old copy but were never scheduled (cool-down); tonight's
+cron generation is the first under the new promise. **Files touched in
+addendum:** `src/ig-generator.js`, `src/generator.js`, `src/ig-render.js`,
+`config.json`, `IG-REWORK.md`.
 
 **QA on Dec 15 generation (dry, unscheduled):** slot-0 hook gerund bug
 ("Pluging in unknown USB drives") **fixed** in `src/ig-generator.js`, plus

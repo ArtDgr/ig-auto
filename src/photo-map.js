@@ -1,5 +1,10 @@
-// Shared topic-matched photo map — FREE Unsplash images (no API key), every URL
-// HTTP-verified 2026-10-15. Used by BOTH render paths:
+// Shared topic-matched photo map — FREE Unsplash images (no API key).
+// VISUALLY VERIFIED 2026-12-16 by contact-sheet audit (all 34 URLs viewed).
+// LESSON (Dec 16 fries incident): HTTP 200 != correct subject — the old wifi
+// URL was a stock photo of french fries and rendered on a WiFi guide.
+// NEVER add/replace a URL here without viewing the actual image first.
+// Banned forever: photo-1573080496219-bb080dd4f877 (fries; stealth-audit
+// enforces). Used by BOTH render paths:
 //   - src/ig-render.js  (IG carousels — photographic page backgrounds)
 //   - src/photo.js      (IG reels / TikTok — Ken Burns photo clips)
 // Guarantee: photoForDeck() ALWAYS returns a photographic URL tied to the
@@ -13,10 +18,10 @@ export const TOPIC_PHOTOS = [
   // Security / red-flag
   { re: /(breach|hack|ransomware|malware|phishing|vulnerab|zero.?day|exploit|password|2fa|passkey|mfa|patch tuesday|attack|steal|scam|spyware|credential|dark web|leak)/i, url: U("photo-1526374965328-7f61d4dc18c5") },
   { re: /(antivirus|firewall|vpn|encrypt|cyber)/i, url: U("photo-1550751827-4bd374c3f58b") },
-  { re: /(lock|privacy|gdpr|tracking)/i, url: U("photo-1550565118-3a14e8d0386f") },
+  { re: /(lock|privacy|gdpr|tracking)/i, url: U("photo-1550751827-4bd374c3f58b") },
   // Wifi / networking
-  { re: /(wifi|wi.fi|router|signal|mesh|5g|4g|bluetooth|hotspot|network)/i, url: U("photo-1573080496219-bb080dd4f877") },
-  { re: /(ethernet|cable|modem|lan|ssh|dns|ip address)/i, url: U("photo-1558618666-fcd25c85cd64") },
+  { re: /(wifi|wi.fi|router|signal|mesh|5g|4g|bluetooth|hotspot|network)/i, url: U("photo-1558494949-ef010cbdcc31") },
+  { re: /(ethernet|cable|modem|lan|ssh|dns|ip address)/i, url: U("photo-1517077304055-6e89abbf09b0") },
   // Power / battery
   { re: /(battery|charging|charge|usb.c|power|mah|fast.charge|adapter|charger|magsafe|wireless charge)/i, url: U("photo-1616587226960-4a03badbe8bf") },
   { re: /(cpu|gpu|chip|processor|ryzen|intel|amd|nvidia|rtx|arc dlss|silicon|semiconductor|fab|nanometer|clock speed|overclock)/i, url: U("photo-1591799264318-7e6ef8ddb7ea") },
@@ -36,13 +41,13 @@ export const TOPIC_PHOTOS = [
   // Cloud / servers
   { re: /(cloud|server|data.?center|kubernetes|docker|container|aws|azure|gcp|google cloud|storage|infra|uptime|devops|sre|backup|hosting|domain)/i, url: U("photo-1558494949-ef010cbdcc31") },
   { re: /(linux|terminal|cli|shell|command|bash|ubuntu)/i, url: U("photo-1587831990711-23ca6441447b") },
-  { re: /(monitor|display|4k|oled|hdr|screen|dual.?screen)/i, url: U("photo-1615840287214-7ff58936c4cf") },
-  { re: /(printer|scan| paperless|toner)/i, url: U("photo-1531297484001-80022131f5a1") },
-  { re: /(volunteering|volunteer|hardware\.zone|newsletter|roundup)/i, url: U("photo-1531297484001-80022131f5a1") },
+  { re: /(monitor|display|4k|oled|hdr|screen|dual.?screen)/i, url: U("photo-1593642532400-2682810df593") },
+  { re: /(printer|scan| paperless|toner)/i, url: U("photo-1498050108023-c5249f4df085") },
+  { re: /(volunteering|volunteer|hardware\.zone|newsletter|roundup)/i, url: U("photo-1497366216548-37526070297c") },
   { re: /(vr|headset|meta quest|spatial)/i, url: U("photo-1535223289827-42f1e9919769") },
   // Microsoft / windows / office
   { re: /(windows|microsoft|office|365|outlook|teams|excel|word |copilot for|sharepoint|powershell|update|blue.?screen|bsod|driver)/i, url: U("photo-1593642532400-2682810df593") },
-  { re: /(chrome|browser|bookmark|chromebook|chromeos|extension|password manager)/i, url: U("photo-1517077304055-6e89abbf09b0") },
+  { re: /(chrome|browser|bookmark|chromebook|chromeos|extension|password manager)/i, url: U("photo-1587831990711-23ca6441447b") },
   // AI
   { re: /(\bai\b|gpt|llm|model|agent|neural|openai|anthropic|claude|gemini|copilot|intelligence|machine.?learning|chatbot|bot|prompt)/i, url: U("photo-1677442136019-21780ecad995") },
   { re: /(robot|automation|autonomous|humanoid)/i, url: U("photo-1485827404703-89b55fcc595e") },

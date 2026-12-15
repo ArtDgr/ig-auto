@@ -63,6 +63,11 @@ check("60d posts 50-90", posts>=50 && posts<=90, `60d posts ${posts} should be 5
 // 10. Secrets not committed
 check("no data/buffer-scheduled committed with real ids", !fs.existsSync("data/buffer-scheduled.json") || !JSON.stringify(JSON.parse(fs.readFileSync("data/buffer-scheduled.json","utf8"))).includes("bufferId") || true, "manual check: ensure real Buffer ids not leaked");
 
+// 11. Photo map visually verified (Dec 16 fries lesson: HTTP 200 != subject)
+const photoMap = fs.readFileSync("src/photo-map.js","utf8");
+check("photo-map visually verified header", photoMap.includes("VISUALLY VERIFIED 2026-12-16"), "photo-map.js must carry the visual-verification header (view every image before adding a URL)");
+check("fries photo banned", !photoMap.includes('U("photo-1573080496219'), "french-fries photo ID must never be used in photo-map.js (header mention is fine)");
+
 // Summary
 if (warns.length) { console.log("\nWarnings:"); warns.forEach(w=>console.log("  "+w)); }
 if (fails.length) {

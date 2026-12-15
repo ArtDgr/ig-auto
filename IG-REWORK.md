@@ -385,3 +385,21 @@ the aim is genuinely natural writing, not detector-gaming tricks.
   paste-in-Buffer-UI or leave-as-booked — never cancel/rebook churn.
 
 **Files touched:** `src/ig-generator.js`, `src/generator.js`, `IG-REWORK.md`.
+
+---
+
+## 16. Lesson — visually verify photo subjects (Dec 16 fries incident)
+
+The Dec 16 WiFi carousel rendered with a stock photo of french fries behind
+every slide: the wifi URL in `src/photo-map.js` was mislabeled (HTTP-verified
+in Oct, never viewed). A full 34-photo contact-sheet audit (Dec 16) found 6
+wrong-subject mappings — wifi=fries, ethernet, lock/privacy=money,
+monitor=phone-in-hands, printer=dark laptop, chrome=Raspberry Pi — all
+remapped to visually verified subjects from the existing pool (duplicates
+accepted over wrong subjects; all niche floors + default passed).
+**Rule, no exceptions:** never add/replace a photo URL without viewing the
+image — HTTP 200 proves an image exists, not what it depicts.
+`stealth-audit` now enforces the verification header + fries-ID ban in CI.
+Muse (§7.2): check the background photo's subject on every render, not
+just hook text. Ember lead QA now screenshots at least one render per
+scheduled day.

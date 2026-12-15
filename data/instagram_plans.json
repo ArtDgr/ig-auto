@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-14T23:04:38.977Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T14:48:54.921Z",
   "posts": [
     {
-      "id": "20261215-you-plug-in-unknown-usb-drives",
+      "id": "20261216-your-system-drive-is-under-15-free-space",
       "slot": 0,
       "niche": "it-support",
       "nicheLabel": "IT Support & Troubleshooting",
@@ -12,130 +12,130 @@
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "hook": "Pluging in unknown USB drives",
-      "title": "You plug in unknown USB drives",
+      "hook": "Warning: your system drive is under 15% free space",
+      "title": "Your system drive is under 15% free space",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Pluging in unknown USB drives\nOne 'lost' USB stick can walk malware straight past your firewall and antivirus."
+          "text": "Warning: your system drive is under 15% free\nA full drive crawls no matter how new the PC is."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — One 'lost' USB stick can walk malware straight past your firewall and antivirus."
+          "text": "WHY IT'S A PROBLEM — A full drive crawls no matter how new the PC is."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Never plug in found media. Scan it on a junk machine first — or bin it."
+          "text": "THE FIX — Settings > Storage > Temporary files — clear it, then empty the Recycle Bin."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYou plug in unknown USB drives\n\nWhy it's a problem: One 'lost' USB stick can walk malware straight past your firewall and antivirus.\nThe fix: Never plug in found media. Scan it on a junk machine first — or bin it.\n\nSave this before it becomes a repair bill. Tag the coworker who needs this one.\n\n@theitsupportguru — a 60-second tech fix every weekday.\n\n#itsupport #techsupport #theitsupportguru #itsupportguru #pchelp",
+      "caption": "🚩 DAILY RED FLAG\n\nYour system drive is under 15% free space\n\nWhy it's a problem: A full drive crawls no matter how new the PC is.\nThe fix: Settings > Storage > Temporary files — clear it, then empty the Recycle Bin.\n\nSave this before it becomes a repair bill. Save time, money and stress. Follow for daily fixes, no jargon.\n\n@theitsupportguru — daily fixes, no jargon.\n\n#itsupport #techsupport #theitsupportguru #pchelp #windows11",
       "status": "pending"
     },
     {
-      "id": "20261215-closing-all-your-apps-saves-battery",
+      "id": "20261216-the-cloud-saves-you-money-automatically",
       "slot": 1,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "hook": "FALSE: Closing all your apps saves battery",
-      "title": "Closing all your apps saves battery",
+      "hook": "FALSE: The cloud saves you money automatically",
+      "title": "The cloud saves you money automatically",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "FALSE: Closing all your apps saves battery"
+          "text": "FALSE: The cloud saves you money automatically"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Idle apps barely drain — it's screen brightness and the one app hammering the CPU that eat your battery. Closing background tabs changes almost nothing."
+          "text": "THE TRUTH — Cloud saves money with discipline — unmonitored resources bill forever. Without budget alerts and auto-shutdown, the bill is the surprise."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Closing all your apps saves battery\nTruth: Idle apps barely drain — it's screen brightness and the one app hammering the CPU that eat your battery. Closing background tabs changes almost nothing.\n\nShare this with the person who still believes it. Save this for the next ticket.\n\n@theitsupportguru — tech myths, busted daily.\n\n#batterytips #gadgets #smartphone #theitsupportguru #sysadmin",
+      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: The cloud saves you money automatically\nTruth: Cloud saves money with discipline — unmonitored resources bill forever. Without budget alerts and auto-shutdown, the bill is the surprise.\n\nShare this with the person who still believes it. Save this for the next ticket.\n\n@theitsupportguru — tech myths, busted daily.\n\n#cloud #devops #theitsupportguru #techtips #cloudcomputing",
       "status": "pending"
     },
     {
-      "id": "20261215-the-hidden-windows-tools-nobody-uses",
+      "id": "20261216-why-works-on-my-machine-finally-died",
       "slot": 2,
-      "niche": "it-support",
-      "nicheLabel": "IT Support & Troubleshooting",
-      "accent": "#00E5FF",
-      "emoji": "🛠️",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "hook": "The hidden Windows tools nobody uses",
-      "title": "The hidden Windows tools nobody uses",
+      "hook": "Why 'works on my machine' finally died",
+      "title": "Why 'works on my machine' finally died",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "The hidden Windows tools nobody uses\n`sfc /scannow` repairs corrupted system files"
+          "text": "Why 'works on my machine' finally died\nDocker packages the app with its runtime"
         },
         {
           "kind": "facts",
-          "text": "`sfc /scannow` repairs corrupted system files\n`DISM /Online /Cleanup-Image /RestoreHealth` fixes the store\n`msinfo32` exports a full hardware report\n`resmon` shows what's actually maxing your disk\n`gpresult` reveals every applied policy at once"
+          "text": "Docker packages the app with its runtime\nDev and prod now run identical containers\nConfig drift is the real enemy, not the code\nIaC makes every change reviewable in PRs\nLocal repros became a checkbox, not a mystery"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "The hidden Windows tools nobody uses 🔓\n\nInsider knowledge, free.\n\n• `sfc /scannow` repairs corrupted system files\n• `DISM /Online /Cleanup-Image /RestoreHealth` fixes the store\n• `msinfo32` exports a full hardware report\n• `resmon` shows what's actually maxing your disk\n\nSave this — it'll be your shortcut later. Share this with the colleague who keeps asking.\n\n@theitsupportguru — insider IT secrets, free. Every weekday.\n\n#windows11 #itsupport #techsupport #theitsupportguru #itpro",
+      "caption": "Why 'works on my machine' finally died 🔓\n\nInsider knowledge, free.\n\n• Docker packages the app with its runtime\n• Dev and prod now run identical containers\n• Config drift is the real enemy, not the code\n• IaC makes every change reviewable in PRs\n\nSave this — it'll be your shortcut later. Bookmark this — you'll need it at 2am.\n\n@theitsupportguru — insider IT secrets, free. Every weekday.\n\n#cloud #devops #theitsupportguru #sysadmin #cloudcomputing",
       "status": "pending"
     },
     {
-      "id": "20261215-spin-up-a-linux-vm-in-the-cloud",
+      "id": "20261216-connect-your-wifi-step-by-step",
       "slot": 3,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "hook": "Spin up a Linux VM in the cloud in 60 seconds",
-      "title": "Spin up a Linux VM in the cloud",
+      "hook": "Connect your WiFi step by step",
+      "title": "Connect your WiFi step by step",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Spin up a Linux VM in the cloud in 60 seconds\nSign in to your cloud console"
+          "text": "Connect your WiFi step by step\nClick the network icon in the system tray"
         },
         {
           "kind": "step",
-          "text": "Sign in to your cloud console"
+          "text": "Click the network icon in the system tray"
         },
         {
           "kind": "step",
-          "text": "Compute > Create VM — pick Ubuntu LTS"
+          "text": "Pick your network name and enter the password exactly"
         },
         {
           "kind": "step",
-          "text": "Choose the smallest free-tier size"
+          "text": "Watch for auto-correct — passwords get mangled silently"
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "Spin up a Linux VM in the cloud ☁️\n\n1. Sign in to your cloud console\n2. Compute > Create VM\n     ✓ pick Ubuntu LTS\n3. Choose the smallest free-tier size\n\nSave this for the next ticket. Save this for the next ticket.\n\n@theitsupportguru — a 60-second fix every weekday.\n\n#cloud #devops #theitsupportguru #techtips #cloudcomputing",
+      "caption": "Connect your WiFi step by step 🛠️\n\n1. Click the network icon in the system tray\n2. Pick your network name and enter the password exactly\n3. Watch for auto-correct\n     ✓ passwords get mangled silently\n\nSave this for the next ticket. Save this for the next ticket.\n\n@theitsupportguru — daily fixes, no jargon.\n\n#homenetwork #itsupport #techsupport #theitsupportguru #helpdesk",
       "status": "pending"
     }
   ]

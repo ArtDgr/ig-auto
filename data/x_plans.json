@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-14T23:04:48.750Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T14:49:04.589Z",
   "posts": [
     {
-      "id": "20261215-you-click-click-click-in-the-console-instead-of-iac",
+      "id": "20261216-you-click-links-in-unexpected-emails",
       "slot": 0,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You click-click-click in the console instead of IaC",
+      "title": "You click links in unexpected emails",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You click-click-click in the console\nManual clicks are invisible, unreviewable and can't be rolled back."
+          "text": "You click links in unexpected emails\nDisplay names lie — the address and URL are what matter."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Manual clicks are invisible, unreviewable and can't be rolled back."
+          "text": "WHY IT'S A PROBLEM — Display names lie — the address and URL are what matter."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Write Terraform or CloudFormation — infra as code."
+          "text": "THE FIX — Hover links, check the sender address, verify through the real site."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 You click-click-click in the console instead of IaC #AWS #cloud #itsupportguru Follow for daily tech intel.",
+      "caption": "🚩 You click links in unexpected emails #privacy #2FA #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261215-antivirus-alone-keeps-you-safe",
+      "id": "20261216-closing-all-your-apps-saves-battery",
       "slot": 1,
-      "niche": "it-support",
-      "nicheLabel": "IT Support & Troubleshooting",
-      "accent": "#00E5FF",
-      "emoji": "🛠️",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "Antivirus alone keeps you safe",
+      "title": "Closing all your apps saves battery",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Antivirus alone keeps you safe"
+          "text": "Closing all your apps saves battery"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — A good antivirus is one layer, not a shield. The biggest entry points are phishing, weak passwords and unpatched software — none of which your AV stops by itself."
+          "text": "THE TRUTH — Idle apps barely drain — it's screen brightness and the one app hammering the CPU that eat your battery. Closing background tabs changes almost nothing."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: Antivirus alone keeps you safe Truth: A good antivirus is one layer, not a shield. The biggest entry points are phishing, weak… #Windows11 #techsupport #tech Follow for daily tech intel.",
+      "caption": "🛑 Myth: Closing all your apps saves battery Truth: Idle apps barely drain — it's screen brightness and the one app hammering the CPU that… #tech #Android #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261215-how-to-tell-if-your-battery-is-really-dying",
+      "id": "20261216-the-fastest-way-to-find-anything-on-a-mac",
       "slot": 2,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "How to tell if your battery is really dying",
+      "title": "The fastest way to find anything on a Mac",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "How to tell if your battery is really dying\nCheck Settings > Battery > Battery Health"
+          "text": "The fastest way to find anything on a Mac\nSpotlight is the app launcher and file finder"
         },
         {
           "kind": "facts",
-          "text": "Check Settings > Battery > Battery Health\nUnder 85% means meaningful capacity is gone\nWatch which app sits at 40%+ in battery usage\nA rogue location app drains more than screen\nRestart weekly to clear silent background hogs"
+          "text": "Spotlight is the app launcher and file finder\nSwipe left past the last page for App Library\nDrag onto the Dock to avoid desktop clutter\nUse Activity Monitor to find the real battery hog\nScreenshots live in one album — clean it weekly"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 How to tell if your battery is really dying — Check Settings > Battery > Battery Health #gadgets #Android #techtips Follow for daily tech intel.",
+      "caption": "🔓 The fastest way to find anything on a Mac — Spotlight is the app launcher and file finder #iOS #iPhone #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261215-clean-a-laptop-without-breaking-it",
+      "id": "20261216-automate-repetitive-prompts",
       "slot": 3,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "ai",
+      "nicheLabel": "AI & Machine Learning",
+      "accent": "#FF5C7A",
+      "emoji": "🤖",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Clean a laptop without breaking it",
+      "title": "Automate repetitive prompts",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Clean a laptop without breaking it\nPower down and unplug first"
+          "text": "Automate repetitive prompts\nTurn a good prompt into a template with placeholders"
         },
         {
           "kind": "step",
-          "text": "Power down and unplug first"
+          "text": "Turn a good prompt into a template with placeholders"
         },
         {
           "kind": "step",
-          "text": "Use compressed air in short bursts on vents"
+          "text": "Wrap it in a small script or saved gist"
         },
         {
           "kind": "step",
-          "text": "Wipe the lid with microfiber and isopropyl"
+          "text": "Swap in the new subject each run"
         },
         {
           "kind": "step",
-          "text": "Never spray liquid directly at ports or fans"
+          "text": "Check outputs for drift — templates decay"
         },
         {
           "kind": "step",
-          "text": "Do it quarterly — dust is the silent throttler."
+          "text": "Schedule a monthly review."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "💻 Clean a laptop without breaking it #GPU #hardware #itsupportguru Follow for daily tech intel.",
+      "caption": "🤖 Automate repetitive prompts #GenAI #MachineLearning #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     }
   ],

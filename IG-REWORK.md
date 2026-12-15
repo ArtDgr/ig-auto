@@ -359,3 +359,29 @@ Motorola/Gurman/HomeView picks vs real fix stories.
 `IG-REWORK.md`. **Muse open items unchanged:** §7.2 render review (incl.
 Dec 15), §7.4 engagement, §7.5 pins, §7.6 IG-Insights scoreboard (incl.
 cards-reach truth + §13.5 Profile status check in-app).
+
+---
+
+## 15. Humanization rules (Dec 16, user-directed)
+
+Goal: professional copy that reads like a working IT pro typed it between
+tickets — varied, specific, imperfect-in-a-human-way. **Honesty note:** no
+copy can be *guaranteed* to pass any AI detector (they're unreliable);
+the aim is genuinely natural writing, not detector-gaming tricks.
+
+- **No identical closers:** signoffs rotate from seeded pools
+  (`SIGNOFFS` in `ig-generator.js`, reel signoff in `generator.js`) —
+  stable per post across re-runs, different across days.
+- **Never repeat yourself:** CTA sentence and signoff must not echo each
+  other's phrases (the Dec 16 queue literally repeated "Save this for
+  the next ticket." twice — fixed via `joinCta` dedupe).
+- **Ticket voice:** contractions, short plain sentences, one concrete
+  detail over three generic claims. Stock AI phrases banned ("delve",
+  "leverage", "in today's fast-paced world", "unlock the power of").
+- **Read-aloud test:** if a caption sounds like a template when read
+  aloud, it doesn't ship. Muse's §7.2 render review includes this check.
+- **Queued-post edits:** `updateSlots` can refresh Buffer text in place
+  (dueAt preserved) but needs the CI secret + Node; same-day edits are
+  paste-in-Buffer-UI or leave-as-booked — never cancel/rebook churn.
+
+**Files touched:** `src/ig-generator.js`, `src/generator.js`, `IG-REWORK.md`.

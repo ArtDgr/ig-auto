@@ -186,6 +186,16 @@ export function pickReelTopic(flat, exclTitles = []) {
   return [...flat].sort((a, b) => score(b) - score(a))[0];
 }
 
+// Deterministic per-topic variant pick (stable across re-runs of the same
+// topic, different across topics/days) — breaks the identical-line AI tell
+// in fallback reel scripts without introducing run-to-run randomness.
+function pickByTitle(title, arr) {
+  let h = 0;
+  const s = String(title || "");
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return arr[h % arr.length];
+}
+
 function normKey(s) {
   return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
@@ -246,9 +256,9 @@ function buildReelDeck(topic) {
   const bodyPoints = longForm
     ? longForm.map((s) => phraseCut(s, 80)).filter((s) => !isRetailPromo(s)).slice(0, 3) // phraseCut: word-boundary, no trailing \u2026 fragment for TTS
     : [
-        `Here is the short version: ${phraseCut(raw, 72)}.`,
-        "Why it matters to you: this changes what your phone, laptop, or accounts do next.",
-        "The takeaway: know the fix before it lands on your desk."
+        `${pickByTitle(raw, ["Here is the short version:", "The short version:", "In short:"])} ${phraseCut(raw, 72)}.`,
+        pickByTitle(raw + "why", ["Why it matters to you: this changes what your phone, laptop, or accounts do next.", "What this means for you: sooner or later it lands on a device you own.", "This one is worth two minutes if you own the device — most of us do."]),
+        pickByTitle(raw + "takeaway", ["The takeaway: know the fix before it lands on your desk.", "Bottom line: know the fix before it lands on your desk.", "My take: know the fix before it lands on your desk."])
       ];
   const slides = [{ text: hk.big, kind: "hook" }];
   if (hk.line) slides.push({ text: hk.line, kind: "body" });
@@ -283,7 +293,8 @@ function reelCaption(deck) {
   const base = (ig.baseHashtags || []).map((t) => t);
   const niche = (ig.nicheHashtags && ig.nicheHashtags[deck.niche]) || [];
   const tags = [...new Set([...base, ...niche]).values()].slice(0, ig.hashtagLimit || 15).join(" ");
-  return `${hook}.\n\nSend this fix to someone who needs it.\n\n${ig.handle} — daily fixes, no jargon.\n\n${tags}`;
+  const signoff = pickByTitle(hook, ["daily fixes, no jargon", "one fix every weekday, no jargon", "real fixes, explained plainly"]);
+  return `${hook}.\n\nSend this fix to someone who needs it.\n\n${ig.handle} — ${signoff}.\n\n${tags}`;
 }
 
 export function generateReel(opts = {}) {

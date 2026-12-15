@@ -526,6 +526,28 @@ function captionPoints(post) {
   return pts.slice(0, 4);
 }
 
+// Humanization (Dec 16): an identical signoff on every post is the biggest
+// AI tell. Rotate promise-aligned closers (rnd is seeded by slot+title, so a
+// post is stable across re-runs but differs across days/posts).
+const SIGNOFFS = {
+  redflag: ["daily fixes, no jargon", "one fix every weekday, no jargon", "real fixes, explained plainly"],
+  myth: ["tech myths, busted daily", "myth-busting every weekday", "no folklore — just fixes"],
+  secrets: ["insider IT secrets, free, every weekday", "the stuff tickets don't teach you", "free secrets from the ticket queue"],
+  howto: ["daily fixes, no jargon", "one fix every weekday, no jargon", "real fixes, explained plainly"]
+};
+function signoffFor(kind, rnd, avoidText) {
+  const pool = SIGNOFFS[kind] || SIGNOFFS.howto;
+  const avoid = String(avoidText || "");
+  const clean = avoid
+    ? pool.filter((s) => !avoid.includes(s) && !(avoid.includes("no jargon") && s.includes("no jargon")))
+    : pool;
+  const use = clean.length ? clean : pool;
+  return use[Math.floor(rnd() * use.length)] || use[0];
+}
+function joinCta(lead, cta) {
+  return cta && !lead.includes(cta) ? `${lead} ${cta}` : lead;
+}
+
 function captionFor(post, rnd) {
   const n = NICHES[post.niche];
   const handle = config.instagram.handle;
@@ -558,21 +580,26 @@ function captionFor(post, rnd) {
     const fix = post.slides.find((s) => /THE FIX/i.test(s.text || ""));
     const whyLine = body ? body.text.replace(/^WHY IT'S A PROBLEM\s*—\s*/i, "").trim() : "";
     const fixLine = fix ? fix.text.replace(/^THE FIX\s*—\s*/i, "").trim() : "";
-    return `🚩 DAILY RED FLAG\n\n${post.title}\n\nWhy it's a problem: ${whyLine}\nThe fix: ${fixLine}\n\nSave this before it becomes a repair bill. ${cta()}\n\n${handle} — daily fixes, no jargon.\n\n${tags}`;
+    const c = cta();
+    return `🚩 DAILY RED FLAG\n\n${post.title}\n\nWhy it's a problem: ${whyLine}\nThe fix: ${fixLine}\n\n${joinCta("Save this before it becomes a repair bill.", c)}\n\n${handle} — ${signoffFor("redflag", rnd, c)}.\n\n${tags}`;
   }
   if (post.kind === "myth") {
     const body = post.slides.find((s) => /THE TRUTH/i.test(s.text || ""));
     const truth = body ? body.text.replace(/^THE TRUTH\s*—\s*/i, "").trim() : "";
-    return `🛑 TECH MYTHBUSTER\n\nMyth: ${post.title}\nTruth: ${truth}\n\nShare this with the person who still believes it. ${cta()}\n\n${handle} — tech myths, busted daily.\n\n${tags}`;
+    const c = cta();
+    return `🛑 TECH MYTHBUSTER\n\nMyth: ${post.title}\nTruth: ${truth}\n\n${joinCta("Share this with the person who still believes it.", c)}\n\n${handle} — ${signoffFor("myth", rnd, c)}.\n\n${tags}`;
   }
   if (post.kind === "secrets") {
     const pts = captionPoints(post);
     const bullets = pts.length ? "\n\n" + pts.map((p) => "• " + p).join("\n") : "";
-    return `${post.title} 🔓\n\nInsider knowledge, free.${bullets}\n\nSave this — it'll be your shortcut later. ${cta()}\n\n${handle} — insider IT secrets, free. Every weekday.\n\n${tags}`;
+    const opener = ["Insider knowledge, free.", "The stuff that never makes the manual.", "Straight from the ticket queue:"][Math.floor(rnd() * 3)];
+    const c = cta();
+    return `${post.title} 🔓\n\n${opener}${bullets}\n\n${joinCta("Save this — it'll be your shortcut later.", c)}\n\n${handle} — ${signoffFor("secrets", rnd, c)}.\n\n${tags}`;
   }
   if (post.format === "carousel" && post.kind === "howto") {
     const list = stepLines(post).join("\n");
-    return `${post.title} ${emoji}\n\n${list}\n\nSave this for the next ticket. ${cta()}\n\n${handle} — daily fixes, no jargon.\n\n${tags}`;
+    const c = cta();
+    return `${post.title} ${emoji}\n\n${list}\n\n${joinCta("Save this for the next ticket.", c)}\n\n${handle} — ${signoffFor("howto", rnd, c)}.\n\n${tags}`;
   }
   if (post.format === "carousel") {
     const headline = post.title;

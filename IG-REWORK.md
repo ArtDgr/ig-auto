@@ -346,7 +346,14 @@ two latent library bugs fixed the same way ("You bought…" → "Boughting…",
 clean. Reel pick (Gurman/iPhone launch story) passes the keyword relevance
 gate but fails the §3 "Monday morning" test and its caption truncates
 mid-word ("base.") — Muse §7.2 render review to confirm; lead treats the
-gate as necessary-not-sufficient (launch/rumour scoring follow-up).
+gate as necessary-not-sufficient. **Fixed Dec 16 (user-directed,
+code-only):** launch/leak/rumour penalty (−10/key + new-device pattern),
+word-boundary BLEED matching (kills substring noise like "ai" in
+"details"), and caption truncation fixed at source (`phraseCut` titles +
+complete-first-clause caption headline — no more "…leak pits."). The
+Dec 16 Motorola reel was already booked, so it still posts today; the
+gate applies from the Dec 17 generation. Harness-verified against the
+Motorola/Gurman/HomeView picks vs real fix stories.
 
 **Files touched by Ember in this entry:** `src/ig-generator.js`,
 `IG-REWORK.md`. **Muse open items unchanged:** §7.2 render review (incl.

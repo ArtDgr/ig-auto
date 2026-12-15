@@ -4243,14 +4243,14 @@
     },
     "6b0a37cf41454797eae19334": {
       "bufferId": "6b0a37cf41454797eae19334",
-      "views": 0,
+      "views": 2,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 0,
+      "score": 2,
       "raw": [
         {
           "name": "Reactions",
@@ -4266,7 +4266,7 @@
         },
         {
           "name": "Views",
-          "value": 0
+          "value": 2
         },
         {
           "name": "Shares",
@@ -8325,14 +8325,14 @@
     },
     "6b1b16d077b2a2a4c5fd775a": {
       "bufferId": "6b1b16d077b2a2a4c5fd775a",
-      "views": 34,
-      "reach": 33,
+      "views": 66,
+      "reach": 64,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 60.400000000000006,
+      "score": 117.2,
       "raw": [
         {
           "name": "Reactions",
@@ -8348,7 +8348,7 @@
         },
         {
           "name": "Views",
-          "value": 34
+          "value": 66
         },
         {
           "name": "Shares",
@@ -8360,15 +8360,15 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 2.33
+          "value": 4.54
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 4.23
+          "value": 4.19
         },
         {
           "name": "Reach",
-          "value": 33
+          "value": 64
         }
       ],
       "text": "Touchscreen MacBook Pro guide: What to know before you buy.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru —",
@@ -8382,14 +8382,14 @@
     },
     "6b1b058d3c070797c73b2819": {
       "bufferId": "6b1b058d3c070797c73b2819",
-      "views": 3,
-      "reach": 2,
+      "views": 6,
+      "reach": 4,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 4.6,
+      "score": 9.2,
       "raw": [
         {
           "name": "Reactions",
@@ -8405,7 +8405,7 @@
         },
         {
           "name": "Views",
-          "value": 3
+          "value": 6
         },
         {
           "name": "Shares",
@@ -8417,15 +8417,15 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 0.09
+          "value": 0.31
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 1.85
+          "value": 3.72
         },
         {
           "name": "Reach",
-          "value": 2
+          "value": 4
         }
       ],
       "text": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix.\n\nSave this fix for later.\n\n@theitsupportguru — a 60-second t",
@@ -8769,7 +8769,462 @@
       "type": "card",
       "niche": "gadgets",
       "firstSeenAt": "2026-12-12T10:19:59.506Z"
+    },
+    "6b213ec10355c0bb6bc8a8ed": {
+      "bufferId": "6b213ec10355c0bb6bc8a8ed",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 0
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "Spotted a gift deal that looks too good? 🎄\n1. Check the store — a $400 console for $49 from a shop you've never heard o",
+      "assets": [
+        "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQMuhoRU_LB7o7LVHLiS9MGEvmgW06aPMK2Gd7uPfBmYkpaurCiwYNlXPNGbZ37NMMciEXmWyy1lOeCMsLgLgiJfoIF150LPYHsO8KQ.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=hGEqhSydpMEQ7kNvwGX_eZg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2MTUwMjM4NTE5MDMwNiwiYXNzZXRfYWdlX2RheXMiOjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=82f9d939b4a27b34&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNzJDQTU5MEE5OTQ0MzI0QjM3RDFCQzczMTk0OTQ3NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzhGQzc3RjFCOTkwQTQzNkM5MERDOTU3M0Y1NEIwQUZBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbE1tfG2cHOBhUCKAJDMywXQDFVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=hRWZUctQbDpmAmJWKgcuXw&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKZ-BFV-G7FhJIv61j_72BjvBuXkSlgwUuS9EByzYw3sOjfD8XaVvssSOVHd4Q9qW0EGV5loO5BKQ&_nc_enc=UxquD6RKxzJKGuwxsZUvGoKq0tsVXPabeQav0tymvzSYDHgkHcB30IbLh1TZ3BQpcvtxkDe0o_1S8r2UxyzOZrBMl3jji1zfmFhQuUSCx5h4M6uxpFXNcknhLJjq_l0d8qggQGrfIMfJpAlR&oh=00_AQVGx5g5FC930rEF635rKmK0t4rAnf6b9qihRAKsOI8Ibg&oe=6B2305FF"
+      ],
+      "sentAt": "2026-12-15T08:00:03.000Z",
+      "type": "reel",
+      "niche": "it-support",
+      "firstSeenAt": "2026-12-15T14:49:25.528Z"
+    },
+    "6b1fed36c0d6eb5044706c45": {
+      "bufferId": "6b1fed36c0d6eb5044706c45",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 0
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "",
+      "assets": [
+        "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m86/AQOThLE7-AlpSZiLv6c9Y1BTbQ80JznRjnG0YiUBZJtj3tp-0hru1wQaXE0AflpFDcnjFAhmZ7HD1-XjobhKRLYX2zqUPX8UpcyTzug.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=awz7qpeSAacQ7kNvwFaaBkX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY0NTA3OTQ1NzYzODk2NSwiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=c8b14d3f222a3b6b&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82NUU3NkQxOTM5Mjg0MTRBQkY1Q0FEMEI5NTBGM0Q0NV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JDNzk3MjQ4QUJDNDRCRDZCQzE2NDdFMjgwODJBRjhEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqqJmLnYzsBRUCKAJDMywXQDF3S8an754YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=0QIe9OMGYNfjNTkCgh8T6Q&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJEuOOxNL_nej2o6kwoY6c9Tr1khEdr5RG_UN2FFsXZnI4tOn7srALfH9nQNiyhpm6RYY80XXR_BA&_nc_enc=U0TLAPRdpGYpVqIrf_-JbT1XH2w5_eOHTjY25qnO-Zyjj0kl0XrZd0x9ASEsHevtL4dQOFAuXJTHjJOcRuiNW5pGEGi6CtYkU_GJx8t_bMw-8ycf4yAylKdt8PVrQBphwBBqUELO8NSDIvlu&oh=00_AQVfaQ6VNa3KkE35FinEe92SeNt76wJTZKuk3L1kpI004w&oe=6B21C974"
+      ],
+      "sentAt": "2026-12-14T08:00:05.000Z",
+      "type": "reel",
+      "niche": "",
+      "firstSeenAt": "2026-12-15T14:49:25.529Z"
+    },
+    "6b1e9bae76a252c3f3b0064f": {
+      "bufferId": "6b1e9bae76a252c3f3b0064f",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 0
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "",
+      "assets": [
+        "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQM5KRbrEYoUBskcpebRh85m8UUTtoFTO8u4ebJmNoYsRxi2iKAj6Dk70DTa8yGQSN2V9K1J3G_7N7yOAb9FfoBI5U6IZJ5j6fhCTA0.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=vwo96wPf10sQ7kNvwGZYCOG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUxNzU2MzA1Njk0NjQzNywiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=9cceefedbdf72a25&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DQTFFQjY4RTU0MkU0N0FFOTAyMTMxMzFERDQ3ODYyOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzc2MzdGNkQ1NTE5MDRCNDlCNjgyMDg4M0JEODM0RDAxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaK9Pfu5Y2yBRUCKAJDMywXQDGZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=YWiPESunZWC4t9XfHb1NHQ&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJT7i45zDJOfGRe-mRAR9phEgv557dN06PRiQ53I7KJZKJKUXjWM8aykt7SuU7DS9NI_wh_GKACsw&_nc_enc=U300nFNLg5OiCrQ3hiusVqRsauZem3OH_ch-_SetFb99kTIKq1_GdTYUpGO4k-bZqM4gAWdC3AH_1uhbkNjEmQtTcrCA7aadba88mORJ90b0FT9t-QHR2eE7llZlWxEtqLYoEziyfa3-UvKV&oh=00_AQXGnlpGU3t-eOtEiLq7yQs4M8LaE1ll_tIv16HYgxRIoA&oe=6B208B88"
+      ],
+      "sentAt": "2026-12-13T08:00:02.000Z",
+      "type": "reel",
+      "niche": "",
+      "firstSeenAt": "2026-12-15T14:49:25.529Z"
+    },
+    "6b1d4a275391c79ffb667741": {
+      "bufferId": "6b1d4a275391c79ffb667741",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 0
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "",
+      "assets": [
+        "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQPiDx5QUH9spGxAc6cBb_l3ZcjakFn_Qg3FkqjsVuPk7exulug9_APGGbsTLt1_lAcIxRyIZeFCZIOyWtcjCNI-xlHHgrvvWtSwJM0.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=qVTdkq3GQPkQ7kNvwH_v4WZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDcwNTE0Njc3MzA1NTk4MSwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=97db3e3754c6423f&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENUVBMTY4MzJDMzg0MUIyQkE2MzNBNzNEQzg0QzZDRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NEMTQ2OUEwMjZFOTQ2OUU5RTk0RDM1NEU4QzA1QTA0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbap7Ggy9PbEBUCKAJDMywXQDGAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=NVtDtPtFTfrfmPkXFEjcTA&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKZqGQM5QwZ9ZDm-qIP7dqDxfcVN8AHiaYfSfRE_YCXNKhLdqq_04zcl2c7usNMqDn5PCDQjUGpOw&_nc_enc=U-AnsVRIGzbs4gMuwhiNUIF15cOtUkf1-CAEwI1TKj8pUVrG5ggNbGVCIzqNTukcXftgJkIN51Ej5EAi6xp0qwY-gJocvMVpUohJl4DX2I200b24zqCZgmWPKOsbd1K0Bzm5CEgUomWQaG84&oh=00_AQX1ggewCm8POuSM-jaHstCxK-lSBf2wE7mGYIeTyioKog&oe=6B1F1FC5"
+      ],
+      "sentAt": "2026-12-12T08:00:03.000Z",
+      "type": "reel",
+      "niche": "",
+      "firstSeenAt": "2026-12-15T14:49:25.529Z"
+    },
+    "6b1d1fcd6424bceeb20e06ca": {
+      "bufferId": "6b1d1fcd6424bceeb20e06ca",
+      "views": 12,
+      "reach": 10,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 20,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 12
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 0.59
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 2.73
+        },
+        {
+          "name": "Reach",
+          "value": 10
+        }
+      ],
+      "text": "itel unveils the A300x with a 6.6-inch display and a 5,000mAh battery.\n\nSend this fix to someone who needs it.\n\n@theitsu",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-reels/20261212-itel-unveils-the-a300x-with-a-6-6-inch-display-and-a-5-000ma.mp4"
+      ],
+      "sentAt": "2026-12-13T10:31:06.564Z",
+      "type": "reel",
+      "niche": "apple",
+      "firstSeenAt": "2026-12-15T14:49:25.530Z"
+    },
+    "6b1d1fcbeb81417f370128fd": {
+      "bufferId": "6b1d1fcbeb81417f370128fd",
+      "views": 5,
+      "reach": 5,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 9,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 5
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 59.36
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 593.58
+        },
+        {
+          "name": "Reach",
+          "value": 5
+        }
+      ],
+      "text": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru —",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-reels/20261212-homeview-27-3-adds-ai-apps-soundscapes-and-door-lock-fix.mp4"
+      ],
+      "sentAt": "2026-12-13T04:01:35.152Z",
+      "type": "reel",
+      "niche": "gadgets",
+      "firstSeenAt": "2026-12-15T14:49:25.530Z"
+    },
+    "6b1d1fc9e4127730e154be4c": {
+      "bufferId": "6b1d1fc9e4127730e154be4c",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Follows",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "Clean up data brokers 🔐\n\n1. Search yourself on people-search sites\n2. Use each site's opt-out page\n3. Remove your listi",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261212-clean-up-data-brokers/01.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261212-clean-up-data-brokers/02.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261212-clean-up-data-brokers/03.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261212-clean-up-data-brokers/04.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261212-clean-up-data-brokers/05.png"
+      ],
+      "sentAt": "2026-12-13T01:11:33.478Z",
+      "type": "card",
+      "niche": "security",
+      "firstSeenAt": "2026-12-15T14:49:25.530Z"
+    },
+    "6b1d1fc7f30f22d706bca806": {
+      "bufferId": "6b1d1fc7f30f22d706bca806",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Follows",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "🚩 DAILY RED FLAG\n\nYou click-click-click in the console instead of IaC\n\nWhy it's a problem: Manual clicks are invisible,",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261212-you-click-click-click-in-the-console-instead-of-iac/01.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261212-you-click-click-click-in-the-console-instead-of-iac/02.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261212-you-click-click-click-in-the-console-instead-of-iac/03.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261212-you-click-click-click-in-the-console-instead-of-iac/04.png"
+      ],
+      "sentAt": "2026-12-13T08:49:29.551Z",
+      "type": "card",
+      "niche": "cloud-devops",
+      "firstSeenAt": "2026-12-15T14:49:25.530Z"
     }
   },
-  "updatedAt": "2026-12-12T10:19:59.518Z"
+  "updatedAt": "2026-12-15T14:49:25.538Z"
 }

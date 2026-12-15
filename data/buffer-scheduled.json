@@ -500,5 +500,27 @@
       "dueAt": "2026-12-13T10:30:00.000Z",
       "niche": "apple"
     }
+  },
+  "2026-12-16": {
+    "0": {
+      "postId": "20261216-your-system-drive-is-under-15-free-space",
+      "bufferId": "6b21536e8829b86a3c0777f9",
+      "dueAt": "2026-12-16T08:43:00.000Z",
+      "niche": "it-support",
+      "title": "Your system drive is under 15% free space"
+    },
+    "3": {
+      "postId": "20261216-connect-your-wifi-step-by-step",
+      "bufferId": "6b21537178173da2d33b6754",
+      "dueAt": "2026-12-16T01:17:00.000Z",
+      "niche": "it-support",
+      "title": "Connect your WiFi step by step"
+    },
+    "reel": {
+      "file": "20261216-motorola-confirms-razr-flex-27-launch-date-and-a-juicy-new-l.mp4",
+      "bufferId": "6b2153730272c4ba7c52601a",
+      "dueAt": "2026-12-16T04:00:00.000Z",
+      "niche": "gadgets"
+    }
   }
 }

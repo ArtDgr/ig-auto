@@ -402,4 +402,7 @@ image — HTTP 200 proves an image exists, not what it depicts.
 `stealth-audit` now enforces the verification header + fries-ID ban in CI.
 Muse (§7.2): check the background photo's subject on every render, not
 just hook text. Ember lead QA now screenshots at least one render per
-scheduled day.
+scheduled day. Caption-head fallback refined Dec 17: keep the full ≤70
+title when there's no comma (hook-slide fallback only on a dangling
+conjunction ending) — the 48-char hook could dangle worse
+("…video super.").

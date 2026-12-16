@@ -288,7 +288,11 @@ function reelCaption(deck) {
     const comma = hook.indexOf(",");
     const head = comma > 0 ? hook.slice(0, comma).trim() : "";
     if (head.length >= 24) hook = head;
-    else if (hookSlide) hook = hookSlide;
+    // No comma: keep the full ≤70 phraseCut title (word-boundary clean, e.g.
+    // "...super resolution to 615 million") — the 48-char hook slide can
+    // dangle worse ("...video super."). Fall back to it only on a dangling
+    // conjunction/preposition/article ending.
+    else if (hookSlide && /\b(and|or|the|a|an|to|of|in|on|with|for)$/i.test(hook)) hook = hookSlide;
   }
   const base = (ig.baseHashtags || []).map((t) => t);
   const niche = (ig.nicheHashtags && ig.nicheHashtags[deck.niche]) || [];

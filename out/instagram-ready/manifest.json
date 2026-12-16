@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "renderedAt": "2026-12-15T14:49:04.581Z",
+  "renderedAt": "2026-12-16T09:03:15.634Z",
   "posts": [
     {
       "id": "20261216-your-system-drive-is-under-15-free-space",
@@ -34,7 +34,7 @@
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYour system drive is under 15% free space\n\nWhy it's a problem: A full drive crawls no matter how new the PC is.\nThe fix: Settings > Storage > Temporary files — clear it, then empty the Recycle Bin.\n\nSave this before it becomes a repair bill. Save time, money and stress. Follow for daily fixes, no jargon.\n\n@theitsupportguru — daily fixes, no jargon.\n\n#itsupport #techsupport #theitsupportguru #pchelp #windows11",
+      "caption": "🚩 DAILY RED FLAG\n\nYour system drive is under 15% free space\n\nWhy it's a problem: A full drive crawls no matter how new the PC is.\nThe fix: Settings > Storage > Temporary files — clear it, then empty the Recycle Bin.\n\nSave this before it becomes a repair bill. Save time, money and stress. Follow for daily fixes, no jargon.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#itsupport #techsupport #theitsupportguru #pchelp #windows11",
       "status": "pending",
       "media": [
         "out/instagram-ready/20261216-your-system-drive-is-under-15-free-space/01.png",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "20261216-the-cloud-saves-you-money-automatically",
+      "id": "20261216-a-backup-that-says-success-is-safe",
       "slot": 1,
       "niche": "cloud-devops",
       "nicheLabel": "Cloud & DevOps",
@@ -53,30 +53,30 @@
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "hook": "FALSE: The cloud saves you money automatically",
-      "title": "The cloud saves you money automatically",
+      "hook": "FALSE: A backup that says 'success' is safe",
+      "title": "A backup that says 'success' is safe",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "FALSE: The cloud saves you money automatically"
+          "text": "FALSE: A backup that says 'success' is safe"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Cloud saves money with discipline — unmonitored resources bill forever. Without budget alerts and auto-shutdown, the bill is the surprise."
+          "text": "THE TRUTH — Your backup is only as good as a restore you've actually tested. Corruption, missing buckets and wrong regions hide until you need it."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: The cloud saves you money automatically\nTruth: Cloud saves money with discipline — unmonitored resources bill forever. Without budget alerts and auto-shutdown, the bill is the surprise.\n\nShare this with the person who still believes it. Save this for the next ticket.\n\n@theitsupportguru — tech myths, busted daily.\n\n#cloud #devops #theitsupportguru #techtips #cloudcomputing",
+      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: A backup that says 'success' is safe\nTruth: Your backup is only as good as a restore you've actually tested. Corruption, missing buckets and wrong regions hide until you need it.\n\nShare this with the person who still believes it. Bookmark this — you'll need it at 2am.\n\n@theitsupportguru — tech myths, busted daily.\n\n#databackup #cloud #devops #theitsupportguru #sysadmin",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261216-the-cloud-saves-you-money-automatically/01.png",
-        "out/instagram-ready/20261216-the-cloud-saves-you-money-automatically/02.png",
-        "out/instagram-ready/20261216-the-cloud-saves-you-money-automatically/03.png"
+        "out/instagram-ready/20261216-a-backup-that-says-success-is-safe/01.png",
+        "out/instagram-ready/20261216-a-backup-that-says-success-is-safe/02.png",
+        "out/instagram-ready/20261216-a-backup-that-says-success-is-safe/03.png"
       ]
     },
     {
@@ -107,7 +107,7 @@
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "Why 'works on my machine' finally died 🔓\n\nInsider knowledge, free.\n\n• Docker packages the app with its runtime\n• Dev and prod now run identical containers\n• Config drift is the real enemy, not the code\n• IaC makes every change reviewable in PRs\n\nSave this — it'll be your shortcut later. Bookmark this — you'll need it at 2am.\n\n@theitsupportguru — insider IT secrets, free. Every weekday.\n\n#cloud #devops #theitsupportguru #sysadmin #cloudcomputing",
+      "caption": "Why 'works on my machine' finally died 🔓\n\nStraight from the ticket queue:\n\n• Docker packages the app with its runtime\n• Dev and prod now run identical containers\n• Config drift is the real enemy, not the code\n• IaC makes every change reviewable in PRs\n\nSave this — it'll be your shortcut later. Bookmark this — you'll need it at 2am.\n\n@theitsupportguru — the stuff tickets don't teach you.\n\n#cloud #devops #theitsupportguru #itsupportguru #cloudcomputing",
       "status": "pending",
       "media": [
         "out/instagram-ready/20261216-why-works-on-my-machine-finally-died/01.png",
@@ -116,7 +116,7 @@
       ]
     },
     {
-      "id": "20261216-connect-your-wifi-step-by-step",
+      "id": "20261216-back-up-your-files-the-easy-way",
       "slot": 3,
       "niche": "it-support",
       "nicheLabel": "IT Support & Troubleshooting",
@@ -125,40 +125,40 @@
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "hook": "Connect your WiFi step by step",
-      "title": "Connect your WiFi step by step",
+      "hook": "Back up your files the easy way",
+      "title": "Back up your files the easy way",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Connect your WiFi step by step\nClick the network icon in the system tray"
+          "text": "Back up your files the easy way\nPlug in a USB drive or external SSD"
         },
         {
           "kind": "step",
-          "text": "Click the network icon in the system tray"
+          "text": "Plug in a USB drive or external SSD"
         },
         {
           "kind": "step",
-          "text": "Pick your network name and enter the password exactly"
+          "text": "Settings > System > Storage > Advanced > Backup options"
         },
         {
           "kind": "step",
-          "text": "Watch for auto-correct — passwords get mangled silently"
+          "text": "Turn on File History — it keeps versioned copies"
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "Connect your WiFi step by step 🛠️\n\n1. Click the network icon in the system tray\n2. Pick your network name and enter the password exactly\n3. Watch for auto-correct\n     ✓ passwords get mangled silently\n\nSave this for the next ticket. Save this for the next ticket.\n\n@theitsupportguru — daily fixes, no jargon.\n\n#homenetwork #itsupport #techsupport #theitsupportguru #helpdesk",
+      "caption": "Back up your files the easy way 🛠️\n\n1. Plug in a USB drive or external SSD\n2. Settings > System > Storage > Advanced > Backup options\n3. Turn on File History\n     ✓ it keeps versioned copies\n\nSave this for the next ticket. Save time, money and stress. Follow for daily fixes, no jargon.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#itsupport #techsupport #theitsupportguru #techtips #pchelp",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261216-connect-your-wifi-step-by-step/01.png",
-        "out/instagram-ready/20261216-connect-your-wifi-step-by-step/02.png",
-        "out/instagram-ready/20261216-connect-your-wifi-step-by-step/03.png",
-        "out/instagram-ready/20261216-connect-your-wifi-step-by-step/04.png",
-        "out/instagram-ready/20261216-connect-your-wifi-step-by-step/05.png"
+        "out/instagram-ready/20261216-back-up-your-files-the-easy-way/01.png",
+        "out/instagram-ready/20261216-back-up-your-files-the-easy-way/02.png",
+        "out/instagram-ready/20261216-back-up-your-files-the-easy-way/03.png",
+        "out/instagram-ready/20261216-back-up-your-files-the-easy-way/04.png",
+        "out/instagram-ready/20261216-back-up-your-files-the-easy-way/05.png"
       ]
     }
   ]

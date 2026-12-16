@@ -1,26 +1,30 @@
 {
   "date": "20261216",
   "deck": {
-    "id": "motorola-confirms-razr-flex-27-launch-date-and-a-juicy-new-l",
-    "niche": "gadgets",
-    "href": "https://www.phonearena.com/news/motorola-razr-flex-27-launch-date-confirmed-leaked-pictures-alongside-iphone-duo_id185576",
-    "title": "Motorola confirms Razr Flex 27 launch date, and a juicy new leak pits…",
+    "id": "microsoft-brings-on-device-video-super-resolution-to-615-mil",
+    "niche": "it-support",
+    "href": "https://4sysops.com/archives/microsoft-brings-on-device-video-super-resolution-to-615-million-windows-pcs/",
+    "title": "Microsoft brings on-device video super resolution to 615 million",
     "pillar": "DAILY IT FIX",
     "slides": [
       {
-        "text": "Motorola confirms Razr Flex 27 launch date",
+        "text": "Microsoft brings on-device video super",
         "kind": "hook"
       },
       {
-        "text": "Here is the short version: Motorola confirms Razr Flex 27 launch date, and a juicy new leak pits i….",
+        "text": "615 million",
         "kind": "body"
       },
       {
-        "text": "Why it matters to you: this changes what your phone, laptop, or accounts do next.",
+        "text": "Microsoft’s new Video Super Resolution (VSR) models sharpen live video locally",
         "kind": "body"
       },
       {
-        "text": "The takeaway: know the fix before it lands on your desk.",
+        "text": "Microsoft estimates that up to 615 million PCs could qualify, and says",
+        "kind": "body"
+      },
+      {
+        "text": "Developers can access the broader model family through an experimental Windows",
         "kind": "body"
       },
       {
@@ -29,5 +33,5 @@
       }
     ]
   },
-  "caption": "Motorola confirms Razr Flex 27 launch date, and a juicy new leak pits.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru — daily fixes, no jargon.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily"
+  "caption": "Microsoft brings on-device video super.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily"
 }

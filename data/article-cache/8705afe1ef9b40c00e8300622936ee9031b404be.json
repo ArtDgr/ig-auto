@@ -1,0 +1,15 @@
+{
+  "url": "https://www.cultofmac.com/news/openai-skydive-ai-agent-on-mac-demo",
+  "fetched": "2026-12-16T08:59:54.993Z",
+  "paragraphs": [
+    "OpenAI unveiled Skydive, a lightning-fast agentic AI that can control a Mac, in a live stream Monday. Skydive can see what’s on your computer screen, respond to voice commands and use any software on a Mac.",
+    "In his intro to the video, OpenAI CEO Sam Altman called Skydive “one of the coolest things OpenAI has ever launched” and likened it to the biggest paradigm shifts in computing history. And the excitement of the AI company’s team was matched only by the reactions of people who have seen Skydive in action.",
+    "Controlling computers by voice is a longtime dream that’s slowly but surely coming to fruition. Early software like Dragon Dictate, which arrived in 1990 as the first consumer speech-recognition app, worked painfully slowly and required specialized hardware. Apple made voice commands mainstream by putting Siri on the iPhone in 2011. And chatbots like ChatGPT have made human-computer interactions far more powerful.",
+    "While those early products were early steps toward the seamless voice interaction depicted in sci-fi shows like Star Trek, Skydive looks faster and far more capable. We’re moving quickly toward the point where talking to a computer feels fast, natural and trustworthy.",
+    "In OpenAI’s demo video, Skydive zips around the screen, performing actions faster than a human ever could.",
+    "“It’s a whole new way to use your computer, where you just talk to your computer naturally and ask it to do things, and it performs the task for you, and it feels really great to use because it’s incredibly fast,” said Ari Weinstein, who leads OpenAI’s frontier interfaces and computer-use team, in the video. “It can see and click over 17 times faster than any computer use we’ve done before, and that makes it feel really, really fun and creative to use your computer because you can see exactly what it’s doing. You stay in all the details, but you get to guide and steer it in real time, and it makes it very empowering.”",
+    "OpenAI’s Hanson Wang said in its fastest setting, “Skydive can click over 300 times per minute, which is really superhuman, and that’s about 26 times faster than Terra and ChatGPT.”",
+    "The fact that Skydive can control any app on your Mac means you don’t even need to know how to use the software. During the demo, the OpenAI team used Skydive with Adobe Illustrator. The AI agent whipped through the process, creating and refining the image at a shockingly fast pace, driven simply by voice commands."
+  ],
+  "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/OpenAI-Skydive-demo.jpg.webp"
+}

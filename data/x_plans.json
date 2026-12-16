@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T14:49:04.589Z",
+  "generatedAt": "2026-12-16T09:03:15.644Z",
   "posts": [
     {
       "id": "20261216-you-click-links-in-unexpected-emails",
@@ -37,109 +37,109 @@
       "status": "pending"
     },
     {
-      "id": "20261216-closing-all-your-apps-saves-battery",
+      "id": "20261216-ai-is-always-right",
       "slot": 1,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "ai",
+      "nicheLabel": "AI & Machine Learning",
+      "accent": "#FF5C7A",
+      "emoji": "🤖",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "Closing all your apps saves battery",
+      "title": "AI is always right",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Closing all your apps saves battery"
+          "text": "AI is always right"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Idle apps barely drain — it's screen brightness and the one app hammering the CPU that eat your battery. Closing background tabs changes almost nothing."
+          "text": "THE TRUTH — Models are confident even when wrong — that confidence is the danger. Fact-check anything important against a primary source before you act on it."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: Closing all your apps saves battery Truth: Idle apps barely drain — it's screen brightness and the one app hammering the CPU that… #tech #Android #itsupportguru Follow for daily tech intel.",
+      "caption": "🛑 Myth: AI is always right Truth: Models are confident even when wrong — that confidence is the danger. Fact-check… #MachineLearning #GenAI #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261216-the-fastest-way-to-find-anything-on-a-mac",
+      "id": "20261216-how-to-tell-if-your-battery-is-really-dying",
       "slot": 2,
-      "niche": "apple",
-      "nicheLabel": "Apple & macOS",
-      "accent": "#C7E1FF",
-      "emoji": "🍎",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "The fastest way to find anything on a Mac",
+      "title": "How to tell if your battery is really dying",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "The fastest way to find anything on a Mac\nSpotlight is the app launcher and file finder"
+          "text": "How to tell if your battery is really dying\nCheck Settings > Battery > Battery Health"
         },
         {
           "kind": "facts",
-          "text": "Spotlight is the app launcher and file finder\nSwipe left past the last page for App Library\nDrag onto the Dock to avoid desktop clutter\nUse Activity Monitor to find the real battery hog\nScreenshots live in one album — clean it weekly"
+          "text": "Check Settings > Battery > Battery Health\nUnder 85% means meaningful capacity is gone\nWatch which app sits at 40%+ in battery usage\nA rogue location app drains more than screen\nRestart weekly to clear silent background hogs"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 The fastest way to find anything on a Mac — Spotlight is the app launcher and file finder #iOS #iPhone #tech Follow for daily tech intel.",
+      "caption": "🔓 How to tell if your battery is really dying — Check Settings > Battery > Battery Health #Android #smartphone #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261216-automate-repetitive-prompts",
+      "id": "20261216-set-up-icloud-keychain-properly",
       "slot": 3,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Automate repetitive prompts",
+      "title": "Set up iCloud Keychain properly",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Automate repetitive prompts\nTurn a good prompt into a template with placeholders"
+          "text": "Set up iCloud Keychain properly\nSettings > your name > iCloud > Passwords & Keychain"
         },
         {
           "kind": "step",
-          "text": "Turn a good prompt into a template with placeholders"
+          "text": "Settings > your name > iCloud > Passwords & Keychain"
         },
         {
           "kind": "step",
-          "text": "Wrap it in a small script or saved gist"
+          "text": "Turn on Passwords & Keychain"
         },
         {
           "kind": "step",
-          "text": "Swap in the new subject each run"
+          "text": "Add your important logins to it"
         },
         {
           "kind": "step",
-          "text": "Check outputs for drift — templates decay"
+          "text": "Enable it on your Mac too (System Settings > Apple Account)"
         },
         {
           "kind": "step",
-          "text": "Schedule a monthly review."
+          "text": "Autofill everywhere, one passcode to remember."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "🤖 Automate repetitive prompts #GenAI #MachineLearning #itsupportguru Follow for daily tech intel.",
+      "caption": "🍎 Set up iCloud Keychain properly #iOS #macOS #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     }
   ],

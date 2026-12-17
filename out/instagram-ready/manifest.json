@@ -1,164 +1,164 @@
 {
-  "date": "2026-12-16",
-  "renderedAt": "2026-12-16T09:03:15.634Z",
+  "date": "2026-12-17",
+  "renderedAt": "2026-12-17T01:03:58.310Z",
   "posts": [
     {
-      "id": "20261216-your-system-drive-is-under-15-free-space",
+      "id": "20261217-you-reuse-one-password-everywhere",
       "slot": 0,
-      "niche": "it-support",
-      "nicheLabel": "IT Support & Troubleshooting",
-      "accent": "#00E5FF",
-      "emoji": "🛠️",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "hook": "Warning: your system drive is under 15% free space",
-      "title": "Your system drive is under 15% free space",
+      "hook": "Reusing one password everywhere",
+      "title": "You reuse one password everywhere",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Warning: your system drive is under 15% free\nA full drive crawls no matter how new the PC is."
+          "text": "Reusing one password everywhere\nOne breach anywhere becomes access everywhere."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — A full drive crawls no matter how new the PC is."
+          "text": "WHY IT'S A PROBLEM — One breach anywhere becomes access everywhere."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Settings > Storage > Temporary files — clear it, then empty the Recycle Bin."
+          "text": "THE FIX — Password manager, unique password per site, change the important ones first."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYour system drive is under 15% free space\n\nWhy it's a problem: A full drive crawls no matter how new the PC is.\nThe fix: Settings > Storage > Temporary files — clear it, then empty the Recycle Bin.\n\nSave this before it becomes a repair bill. Save time, money and stress. Follow for daily fixes, no jargon.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#itsupport #techsupport #theitsupportguru #pchelp #windows11",
+      "caption": "🚩 DAILY RED FLAG\n\nYou reuse one password everywhere\n\nWhy it's a problem: One breach anywhere becomes access everywhere.\nThe fix: Password manager, unique password per site, change the important ones first.\n\nSave this before it becomes a repair bill. Share this with the colleague who keeps asking.\n\n@theitsupportguru — daily fixes, no jargon.\n\n#cybersecurity #security #theitsupportguru #techsupport #privacy",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261216-your-system-drive-is-under-15-free-space/01.png",
-        "out/instagram-ready/20261216-your-system-drive-is-under-15-free-space/02.png",
-        "out/instagram-ready/20261216-your-system-drive-is-under-15-free-space/03.png",
-        "out/instagram-ready/20261216-your-system-drive-is-under-15-free-space/04.png"
+        "out/instagram-ready/20261217-you-reuse-one-password-everywhere/01.png",
+        "out/instagram-ready/20261217-you-reuse-one-password-everywhere/02.png",
+        "out/instagram-ready/20261217-you-reuse-one-password-everywhere/03.png",
+        "out/instagram-ready/20261217-you-reuse-one-password-everywhere/04.png"
       ]
     },
     {
-      "id": "20261216-a-backup-that-says-success-is-safe",
+      "id": "20261217-windows-update-breaks-more-than-it-fixes",
       "slot": 1,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "hook": "FALSE: A backup that says 'success' is safe",
-      "title": "A backup that says 'success' is safe",
+      "hook": "FALSE: Windows Update breaks more than it fixes",
+      "title": "Windows Update breaks more than it fixes",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "FALSE: A backup that says 'success' is safe"
+          "text": "FALSE: Windows Update breaks more than it fixes"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Your backup is only as good as a restore you've actually tested. Corruption, missing buckets and wrong regions hide until you need it."
+          "text": "THE TRUTH — Unpatched systems are how predictable breaches happen — most exploits hit flaws whose patches are already out. Update on a schedule you control, like weekend evenings. Don't skip updates entirely."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: A backup that says 'success' is safe\nTruth: Your backup is only as good as a restore you've actually tested. Corruption, missing buckets and wrong regions hide until you need it.\n\nShare this with the person who still believes it. Bookmark this — you'll need it at 2am.\n\n@theitsupportguru — tech myths, busted daily.\n\n#databackup #cloud #devops #theitsupportguru #sysadmin",
+      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Windows Update breaks more than it fixes\nTruth: Unpatched systems are how predictable breaches happen — most exploits hit flaws whose patches are already out. Update on a schedule you control, like weekend evenings. Don't skip updates entirely.\n\nShare this with the person who still believes it. Save this for the next ticket.\n\n@theitsupportguru — no folklore — just fixes.\n\n#windows11 #itsupport #techsupport #theitsupportguru #itsupportguru",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261216-a-backup-that-says-success-is-safe/01.png",
-        "out/instagram-ready/20261216-a-backup-that-says-success-is-safe/02.png",
-        "out/instagram-ready/20261216-a-backup-that-says-success-is-safe/03.png"
+        "out/instagram-ready/20261217-windows-update-breaks-more-than-it-fixes/01.png",
+        "out/instagram-ready/20261217-windows-update-breaks-more-than-it-fixes/02.png",
+        "out/instagram-ready/20261217-windows-update-breaks-more-than-it-fixes/03.png"
       ]
     },
     {
-      "id": "20261216-why-works-on-my-machine-finally-died",
+      "id": "20261217-phishing-tells-that-fool-most-people",
       "slot": 2,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "hook": "Why 'works on my machine' finally died",
-      "title": "Why 'works on my machine' finally died",
+      "hook": "Phishing tells that fool most people",
+      "title": "Phishing tells that fool most people",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Why 'works on my machine' finally died\nDocker packages the app with its runtime"
+          "text": "Phishing tells that fool most people\nDisplay name lies — check the sender address"
         },
         {
           "kind": "facts",
-          "text": "Docker packages the app with its runtime\nDev and prod now run identical containers\nConfig drift is the real enemy, not the code\nIaC makes every change reviewable in PRs\nLocal repros became a checkbox, not a mystery"
+          "text": "Display name lies — check the sender address\nHover links to see the real URL\nUrgency and threats are pressure, not proof\nOdd grammar is a smell, not a guarantee\nWhen in doubt, call the number on the card"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "Why 'works on my machine' finally died 🔓\n\nStraight from the ticket queue:\n\n• Docker packages the app with its runtime\n• Dev and prod now run identical containers\n• Config drift is the real enemy, not the code\n• IaC makes every change reviewable in PRs\n\nSave this — it'll be your shortcut later. Bookmark this — you'll need it at 2am.\n\n@theitsupportguru — the stuff tickets don't teach you.\n\n#cloud #devops #theitsupportguru #itsupportguru #cloudcomputing",
+      "caption": "Phishing tells that fool most people 🔓\n\nStraight from the ticket queue:\n\n• Display name lies — check the sender address\n• Hover links to see the real URL\n• Urgency and threats are pressure, not proof\n• Odd grammar is a smell, not a guarantee\n\nSave this — it'll be your shortcut later. Share this with the colleague who keeps asking.\n\n@theitsupportguru — insider IT secrets, free, every weekday.\n\n#cybersecurity #security #theitsupportguru #itpro #privacy",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261216-why-works-on-my-machine-finally-died/01.png",
-        "out/instagram-ready/20261216-why-works-on-my-machine-finally-died/02.png",
-        "out/instagram-ready/20261216-why-works-on-my-machine-finally-died/03.png"
+        "out/instagram-ready/20261217-phishing-tells-that-fool-most-people/01.png",
+        "out/instagram-ready/20261217-phishing-tells-that-fool-most-people/02.png",
+        "out/instagram-ready/20261217-phishing-tells-that-fool-most-people/03.png"
       ]
     },
     {
-      "id": "20261216-back-up-your-files-the-easy-way",
+      "id": "20261217-monitor-a-server-with-a-dashboard",
       "slot": 3,
-      "niche": "it-support",
-      "nicheLabel": "IT Support & Troubleshooting",
-      "accent": "#00E5FF",
-      "emoji": "🛠️",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "hook": "Back up your files the easy way",
-      "title": "Back up your files the easy way",
+      "hook": "Monitor a server with a dashboard",
+      "title": "Monitor a server with a dashboard",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Back up your files the easy way\nPlug in a USB drive or external SSD"
+          "text": "Monitor a server with a dashboard\nInstall a lightweight metrics agent"
         },
         {
           "kind": "step",
-          "text": "Plug in a USB drive or external SSD"
+          "text": "Install a lightweight metrics agent"
         },
         {
           "kind": "step",
-          "text": "Settings > System > Storage > Advanced > Backup options"
+          "text": "Point it at Grafana or your cloud metrics"
         },
         {
           "kind": "step",
-          "text": "Turn on File History — it keeps versioned copies"
+          "text": "Add CPU, memory, and disk widgets"
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "Back up your files the easy way 🛠️\n\n1. Plug in a USB drive or external SSD\n2. Settings > System > Storage > Advanced > Backup options\n3. Turn on File History\n     ✓ it keeps versioned copies\n\nSave this for the next ticket. Save time, money and stress. Follow for daily fixes, no jargon.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#itsupport #techsupport #theitsupportguru #techtips #pchelp",
+      "caption": "Monitor a server with a dashboard ☁️\n\n1. Install a lightweight metrics agent\n2. Point it at Grafana or your cloud metrics\n3. Add CPU, memory, and disk widgets\n\nSave this for the next ticket.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#cloud #devops #theitsupportguru #itsupportguru #cloudcomputing",
       "status": "pending",
       "media": [
-        "out/instagram-ready/20261216-back-up-your-files-the-easy-way/01.png",
-        "out/instagram-ready/20261216-back-up-your-files-the-easy-way/02.png",
-        "out/instagram-ready/20261216-back-up-your-files-the-easy-way/03.png",
-        "out/instagram-ready/20261216-back-up-your-files-the-easy-way/04.png",
-        "out/instagram-ready/20261216-back-up-your-files-the-easy-way/05.png"
+        "out/instagram-ready/20261217-monitor-a-server-with-a-dashboard/01.png",
+        "out/instagram-ready/20261217-monitor-a-server-with-a-dashboard/02.png",
+        "out/instagram-ready/20261217-monitor-a-server-with-a-dashboard/03.png",
+        "out/instagram-ready/20261217-monitor-a-server-with-a-dashboard/04.png",
+        "out/instagram-ready/20261217-monitor-a-server-with-a-dashboard/05.png"
       ]
     }
   ]

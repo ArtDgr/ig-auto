@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:03:15.644Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T01:03:58.325Z",
   "posts": [
     {
-      "id": "20261216-you-click-links-in-unexpected-emails",
+      "id": "20261217-you-ve-never-run-a-battery-report",
       "slot": 0,
-      "niche": "security",
-      "nicheLabel": "Cybersecurity & Privacy",
-      "accent": "#FF4D4D",
-      "emoji": "🔐",
+      "niche": "hardware",
+      "nicheLabel": "Laptops & PC Hardware",
+      "accent": "#8FE3B0",
+      "emoji": "💻",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You click links in unexpected emails",
+      "title": "You've never run a battery report",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You click links in unexpected emails\nDisplay names lie — the address and URL are what matter."
+          "text": "You've never run a battery report\nLaptop batteries degrade silently."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Display names lie — the address and URL are what matter."
+          "text": "WHY IT'S A PROBLEM — Laptop batteries degrade silently."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Hover links, check the sender address, verify through the real site."
+          "text": "THE FIX — Run `powercfg /batteryreport` before you trust a 'like new' listing."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 You click links in unexpected emails #privacy #2FA #techtips Follow for daily tech intel.",
+      "caption": "🚩 You've never run a battery report #GPU #CPU #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261216-ai-is-always-right",
+      "id": "20261217-antivirus-means-you-can-t-get-hacked",
       "slot": 1,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "AI is always right",
+      "title": "Antivirus means you can't get hacked",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "AI is always right"
+          "text": "Antivirus means you can't get hacked"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Models are confident even when wrong — that confidence is the danger. Fact-check anything important against a primary source before you act on it."
+          "text": "THE TRUTH — AV catches known malware, not the social engineering that steals most accounts and sessions. The weakest link is always the human."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: AI is always right Truth: Models are confident even when wrong — that confidence is the danger. Fact-check… #MachineLearning #GenAI #itsupportguru Follow for daily tech intel.",
+      "caption": "🛑 Myth: Antivirus means you can't get hacked Truth: AV catches known malware, not the social engineering that steals most accounts and… #cybersecurity #infosec #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261216-how-to-tell-if-your-battery-is-really-dying",
+      "id": "20261217-the-hidden-windows-tools-nobody-uses",
       "slot": 2,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "How to tell if your battery is really dying",
+      "title": "The hidden Windows tools nobody uses",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "How to tell if your battery is really dying\nCheck Settings > Battery > Battery Health"
+          "text": "The hidden Windows tools nobody uses\n`sfc /scannow` repairs corrupted system files"
         },
         {
           "kind": "facts",
-          "text": "Check Settings > Battery > Battery Health\nUnder 85% means meaningful capacity is gone\nWatch which app sits at 40%+ in battery usage\nA rogue location app drains more than screen\nRestart weekly to clear silent background hogs"
+          "text": "`sfc /scannow` repairs corrupted system files\n`DISM /Online /Cleanup-Image /RestoreHealth` fixes the store\n`msinfo32` exports a full hardware report\n`resmon` shows what's actually maxing your disk\n`gpresult` reveals every applied policy at once"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 How to tell if your battery is really dying — Check Settings > Battery > Battery Health #Android #smartphone #tech Follow for daily tech intel.",
+      "caption": "🔓 The hidden Windows tools nobody uses — `sfc /scannow` repairs corrupted system files #Windows11 #techsupport #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261216-set-up-icloud-keychain-properly",
+      "id": "20261217-transfer-everything-to-a-new-phone",
       "slot": 3,
-      "niche": "apple",
-      "nicheLabel": "Apple & macOS",
-      "accent": "#C7E1FF",
-      "emoji": "🍎",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Set up iCloud Keychain properly",
+      "title": "Transfer everything to a new phone",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Set up iCloud Keychain properly\nSettings > your name > iCloud > Passwords & Keychain"
+          "text": "Transfer everything to a new phone\nBack up the old phone first"
         },
         {
           "kind": "step",
-          "text": "Settings > your name > iCloud > Passwords & Keychain"
+          "text": "Back up the old phone first"
         },
         {
           "kind": "step",
-          "text": "Turn on Passwords & Keychain"
+          "text": "Choose 'transfer from old device' during setup"
         },
         {
           "kind": "step",
-          "text": "Add your important logins to it"
+          "text": "Scan the QR or pair the two phones"
         },
         {
           "kind": "step",
-          "text": "Enable it on your Mac too (System Settings > Apple Account)"
+          "text": "Let it copy apps, photos, and messages"
         },
         {
           "kind": "step",
-          "text": "Autofill everywhere, one passcode to remember."
+          "text": "Log in as accounts appear — done."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "🍎 Set up iCloud Keychain properly #iOS #macOS #itsupportguru Follow for daily tech intel.",
+      "caption": "📱 Transfer everything to a new phone #smartphone #gadgets #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     }
   ],

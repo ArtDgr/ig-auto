@@ -1,30 +1,26 @@
 {
-  "date": "20261216",
+  "date": "20261217",
   "deck": {
-    "id": "microsoft-brings-on-device-video-super-resolution-to-615-mil",
-    "niche": "it-support",
-    "href": "https://4sysops.com/archives/microsoft-brings-on-device-video-super-resolution-to-615-million-windows-pcs/",
-    "title": "Microsoft brings on-device video super resolution to 615 million",
+    "id": "ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-fr",
+    "niche": "apple",
+    "href": "https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/",
+    "title": "AI model used MacBook webcam to work out iPhone passcodes from thumb",
     "pillar": "DAILY IT FIX",
     "slides": [
       {
-        "text": "Microsoft brings on-device video super",
+        "text": "AI model used MacBook webcam to work out iPhone",
         "kind": "hook"
       },
       {
-        "text": "615 million",
+        "text": "Here is the short version: AI model used MacBook webcam to work out iPhone passcodes from thumb.",
         "kind": "body"
       },
       {
-        "text": "Microsoft’s new Video Super Resolution (VSR) models sharpen live video locally",
+        "text": "This one is worth two minutes if you own the device — most of us do.",
         "kind": "body"
       },
       {
-        "text": "Microsoft estimates that up to 615 million PCs could qualify, and says",
-        "kind": "body"
-      },
-      {
-        "text": "Developers can access the broader model family through an experimental Windows",
+        "text": "My take: know the fix before it lands on your desk.",
         "kind": "body"
       },
       {
@@ -33,5 +29,5 @@
       }
     ]
   },
-  "caption": "Microsoft brings on-device video super.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily"
+  "caption": "AI model used MacBook webcam to work out iPhone passcodes from thumb.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru — daily fixes, no jargon.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily"
 }

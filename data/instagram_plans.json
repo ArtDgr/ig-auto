@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T01:03:45.868Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T19:26:35.674Z",
   "posts": [
     {
-      "id": "20261217-you-reuse-one-password-everywhere",
+      "id": "20261218-you-reuse-the-same-email-for-everything",
       "slot": 0,
       "niche": "security",
       "nicheLabel": "Cybersecurity & Privacy",
@@ -12,95 +12,95 @@
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "hook": "Reusing one password everywhere",
-      "title": "You reuse one password everywhere",
+      "hook": "Reusing the same email for everything",
+      "title": "You reuse the same email for everything",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Reusing one password everywhere\nOne breach anywhere becomes access everywhere."
+          "text": "Reusing the same email for everything\nOne breached shopping site and attackers can map every account that matters to you — password resets all…"
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — One breach anywhere becomes access everywhere."
+          "text": "WHY IT'S A PROBLEM — One breached shopping site and attackers can map every account that matters to you — password resets all start with email."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Password manager, unique password per site, change the important ones first."
+          "text": "THE FIX — One email for banking and government, a different one for shopping and newsletters. Takes ten minutes."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYou reuse one password everywhere\n\nWhy it's a problem: One breach anywhere becomes access everywhere.\nThe fix: Password manager, unique password per site, change the important ones first.\n\nSave this before it becomes a repair bill. Share this with the colleague who keeps asking.\n\n@theitsupportguru — daily fixes, no jargon.\n\n#cybersecurity #security #theitsupportguru #techsupport #privacy",
+      "caption": "🚩 DAILY RED FLAG\n\nYou reuse the same email for everything\n\nWhy it's a problem: One breached shopping site and attackers can map every account that matters to you — password resets all start with email.\nThe fix: One email for banking and government, a different one for shopping and newsletters. Takes ten minutes.\n\nSave this before it becomes a repair bill. Save this for the next ticket.\n\n@theitsupportguru — one fix every weekday, no jargon.\n\n#emailtips #cybersecurity #security #theitsupportguru #sysadmin",
       "status": "pending"
     },
     {
-      "id": "20261217-windows-update-breaks-more-than-it-fixes",
+      "id": "20261218-deleting-a-file-removes-it-forever",
       "slot": 1,
-      "niche": "it-support",
-      "nicheLabel": "IT Support & Troubleshooting",
-      "accent": "#00E5FF",
-      "emoji": "🛠️",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "hook": "FALSE: Windows Update breaks more than it fixes",
-      "title": "Windows Update breaks more than it fixes",
+      "hook": "FALSE: Deleting a file removes it forever",
+      "title": "Deleting a file removes it forever",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "FALSE: Windows Update breaks more than it fixes"
+          "text": "FALSE: Deleting a file removes it forever"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Unpatched systems are how predictable breaches happen — most exploits hit flaws whose patches are already out. Update on a schedule you control, like weekend evenings. Don't skip updates entirely."
+          "text": "THE TRUTH — Delete usually just drops the pointer — recovery tools can pull 'deleted' photos and documents straight back. Empty the trash, and encrypt the drive so nothing survives."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Windows Update breaks more than it fixes\nTruth: Unpatched systems are how predictable breaches happen — most exploits hit flaws whose patches are already out. Update on a schedule you control, like weekend evenings. Don't skip updates entirely.\n\nShare this with the person who still believes it. Save this for the next ticket.\n\n@theitsupportguru — no folklore — just fixes.\n\n#windows11 #itsupport #techsupport #theitsupportguru #itsupportguru",
+      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Deleting a file removes it forever\nTruth: Delete usually just drops the pointer — recovery tools can pull 'deleted' photos and documents straight back. Empty the trash, and encrypt the drive so nothing survives.\n\nShare this with the person who still believes it. Tag the coworker who needs this one.\n\n@theitsupportguru — myth-busting every weekday.\n\n#cybersecurity #security #theitsupportguru #techsupport #privacy",
       "status": "pending"
     },
     {
-      "id": "20261217-phishing-tells-that-fool-most-people",
+      "id": "20261218-what-it-does-before-calling-it-a-hardware-problem",
       "slot": 2,
-      "niche": "security",
-      "nicheLabel": "Cybersecurity & Privacy",
-      "accent": "#FF4D4D",
-      "emoji": "🔐",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "hook": "Phishing tells that fool most people",
-      "title": "Phishing tells that fool most people",
+      "hook": "What IT does before calling it a hardware problem",
+      "title": "What IT does before calling it a hardware problem",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Phishing tells that fool most people\nDisplay name lies — check the sender address"
+          "text": "What IT does before calling it a hardware problem\nForce-restart once — clears 80% of weird states"
         },
         {
           "kind": "facts",
-          "text": "Display name lies — check the sender address\nHover links to see the real URL\nUrgency and threats are pressure, not proof\nOdd grammar is a smell, not a guarantee\nWhen in doubt, call the number on the card"
+          "text": "Force-restart once — clears 80% of weird states\nCheck disk space before touching drivers\nTest a clean user profile before reinstalling\nRe-seat RAM and cables before ordering parts\nAlways rule out the power supply first"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "Phishing tells that fool most people 🔓\n\nStraight from the ticket queue:\n\n• Display name lies — check the sender address\n• Hover links to see the real URL\n• Urgency and threats are pressure, not proof\n• Odd grammar is a smell, not a guarantee\n\nSave this — it'll be your shortcut later. Share this with the colleague who keeps asking.\n\n@theitsupportguru — insider IT secrets, free, every weekday.\n\n#cybersecurity #security #theitsupportguru #itpro #privacy",
+      "caption": "What IT does before calling it a hardware problem 🔓\n\nInsider knowledge, free.\n\n• Force-restart once — clears 80% of weird states\n• Check disk space before touching drivers\n• Test a clean user profile before reinstalling\n• Re-seat RAM and cables before ordering parts\n\nSave this — it'll be your shortcut later. Tag the coworker who needs this one.\n\n@theitsupportguru — the stuff tickets don't teach you.\n\n#itsupport #techsupport #theitsupportguru #helpdesk #pchelp",
       "status": "pending"
     },
     {
-      "id": "20261217-monitor-a-server-with-a-dashboard",
+      "id": "20261218-put-a-website-behind-https",
       "slot": 3,
       "niche": "cloud-devops",
       "nicheLabel": "Cloud & DevOps",
@@ -109,33 +109,62 @@
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "hook": "Monitor a server with a dashboard",
-      "title": "Monitor a server with a dashboard",
+      "hook": "Put a website behind HTTPS",
+      "title": "Put a website behind HTTPS",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Monitor a server with a dashboard\nInstall a lightweight metrics agent"
+          "text": "Put a website behind HTTPS\nPoint your domain at your server's IP"
         },
         {
           "kind": "step",
-          "text": "Install a lightweight metrics agent"
+          "text": "Point your domain at your server's IP"
         },
         {
           "kind": "step",
-          "text": "Point it at Grafana or your cloud metrics"
+          "text": "Install nginx or any web server"
         },
         {
           "kind": "step",
-          "text": "Add CPU, memory, and disk widgets"
+          "text": "Run certbot for a free Let's Encrypt cert"
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "Monitor a server with a dashboard ☁️\n\n1. Install a lightweight metrics agent\n2. Point it at Grafana or your cloud metrics\n3. Add CPU, memory, and disk widgets\n\nSave this for the next ticket.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#cloud #devops #theitsupportguru #itsupportguru #cloudcomputing",
+      "caption": "Put a website behind HTTPS ☁️\n\n1. Point your domain at your server's IP\n2. Install nginx or any web server\n3. Run certbot for a free Let's Encrypt cert\n\nSave this for the next ticket. What's your fix for this one? Drop it in the comments.\n\n@theitsupportguru — one fix every weekday, no jargon.\n\n#cloud #devops #theitsupportguru #techtips #cloudcomputing",
+      "status": "pending"
+    },
+    {
+      "id": "20261218-gadget-focus-how-to-watch-the-good-ship-murder-season-4-on-channel-5-",
+      "slot": 4,
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
+      "format": "carousel",
+      "kind": "gadget-focus",
+      "title": "How to watch The Good Ship Murder season 4 on Channel…",
+      "source": "TechRadar",
+      "link": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-the-good-ship-murder-season-4",
+      "slides": [
+        {
+          "kind": "hook",
+          "text": "How to watch The Good Ship Murder season 4\nHow to watch The Good Ship Murder season 4 on Channel 5 — Stream from anywhere for free"
+        },
+        {
+          "kind": "brief",
+          "text": "Shayne Ward and Catherine Tyldesley kick off the new season with a Christmas special.\nHere, we explain how to watch The Good Ship Murder season 4 for FREE."
+        },
+        {
+          "kind": "cta",
+          "text": "Save this story — you'll want it later."
+        }
+      ],
+      "caption": "FRIDAY TECH GADGET FOCUS 📱\n\nHow to watch The Good Ship Murder season 4 on Channel…\n\n• Shayne Ward and Catherine Tyldesley kick off the new season with a Christmas special.\n• Here, we explain how to watch The Good Ship Murder season 4 for FREE.\n\nSource: TechRadar — https://www.techradar.com/entertainment/tv-shows/how-to-watch-the-good-ship-murder-season-4\n\nWhich one's on your wishlist? Drop it below 👇\n\n#gadgets #smartphone #theitsupportguru #itsupportguru #tech\n\n@theitsupportguru — the gadget worth your attention.\n\nSave this for the next ticket.",
       "status": "pending"
     }
   ]

@@ -1,0 +1,15 @@
+{
+  "url": "https://www.thurrott.com/a-i/345021/adobe-now-lets-customers-turn-off-ai-in-photoshop-and-lightroom",
+  "fetched": "2026-12-17T19:23:53.156Z",
+  "paragraphs": [
+    "Adobe announced this week that it will let customers disable all AI functionality in Photoshop and Lightroom. It’s doing this because The New York Times recently told freelancer photographers to not use the AI features in the latest versions of Photoshop.",
+    "“We’re introducing a new setting that lets you turn off all generative AI features in Creative Cloud, starting with Photoshop and Lightroom,” Adobe’s Deepa Subramaniam writes. “We know this addresses only part of what you’ve asked for, and we’ll build on it with additional controls and greater in-product clarity across Creative Cloud over the coming months.”",
+    "According to Adobe, millions of its customers use generative AI workflows in its Creative Cloud apps. For example, Generative Fill is one of the five most-used features in Photoshop and about one-third of Lightroom users use its generative AI features. But “a photojournalist may need to work without it altogether to meet editorial requirements,” Adobe says, vaguely referencing new The New York Times requirement. And some customers simply don’t want to use generative AI or may use it for some projects but not others.",
+    "Adobe first implemented a generative AI toggle in Adobe Camera Raw earlier this year, and that work is informing its approach to expanding this functionality. So Photoshop and Lightroom (and Lightroom Classic) now have a new Generative AI page in Preferences, and customers can simply disable it using a single toggle. This setting doesn’t impact generative AI features in third-party plugins, nor does it remove generative AI metadata in existing files.",
+    "The generative AI toggle is coming soon to more of Adobe’s flagship products, with Illustrator and InDesign getting it in January, followed by Premiere, After Effects, and more Creative Cloud products in the spring. Adobe is also working to deliver more granular controls so customers can choose which specific generative AI features to use.",
+    "We maintain the community forums so our readers have access to rich conversations and can discuss their thoughts and opinions on technology topics of interest.",
+    "By participating in the conversations on this website, you agree to follow the rules to create a civil place for discussion.",
+    "Adobe has been adding AI tools to Photoshop for the last decade. They just didn’t call it AI. They used the terms machine learning and Adobe Sensei. People are going to be very surprised when tools they have been using for years don’t work when they flip that switch."
+  ],
+  "image": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/12/adobe-generative-ai.jpg"
+}

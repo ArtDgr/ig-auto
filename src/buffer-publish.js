@@ -10,7 +10,15 @@ const CHANNEL_CACHE = path.join("data", "buffer-channels.json");
 const TZ_OFFSET_MS = 10 * 3600 * 1000; // AEST (Australia/Brisbane, no DST)
 
 function apiKey() {
-  return process.env.BUFFER_API_KEY || (config.buffer && config.buffer.apiKey) || "";
+  const raw = process.env.BUFFER_API_KEY || (config.buffer && config.buffer.apiKey) || "";
+  const key = String(raw).trim();
+  // A pasted masked-token copy ("••••...") fails fetch with a cryptic
+  // ByteString error; diagnose it plainly (never print the key itself).
+  const badIdx = [...key].findIndex((ch) => ch.charCodeAt(0) > 127);
+  if (badIdx >= 0) {
+    throw new Error(`BUFFER_API_KEY contains a non-ASCII character at index ${badIdx} (likely copied masked bullets) — re-copy the real token via Buffer's Copy button and update the secret`);
+  }
+  return key;
 }
 
 function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }

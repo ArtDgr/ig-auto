@@ -3117,14 +3117,14 @@
     },
     "6b19557229a70fe7b4758889": {
       "bufferId": "6b19557229a70fe7b4758889",
-      "views": 0,
+      "views": 1,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 0,
+      "score": 1,
       "raw": [
         {
           "name": "Reactions",
@@ -3140,7 +3140,7 @@
         },
         {
           "name": "Views",
-          "value": 0
+          "value": 1
         },
         {
           "name": "Shares",
@@ -8494,14 +8494,14 @@
     },
     "6b1b05884095f34b459528a0": {
       "bufferId": "6b1b05884095f34b459528a0",
-      "views": 0,
+      "views": 1,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 0,
+      "score": 1,
       "raw": [
         {
           "name": "Reactions",
@@ -8517,7 +8517,7 @@
         },
         {
           "name": "Views",
-          "value": 0
+          "value": 1
         },
         {
           "name": "Shares",
@@ -8661,14 +8661,14 @@
     },
     "6b1a637a1c984e8abe142f17": {
       "bufferId": "6b1a637a1c984e8abe142f17",
-      "views": 0,
+      "views": 1,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 0,
+      "score": 1,
       "raw": [
         {
           "name": "Reactions",
@@ -8684,7 +8684,7 @@
         },
         {
           "name": "Views",
-          "value": 0
+          "value": 1
         },
         {
           "name": "Shares",
@@ -8772,14 +8772,14 @@
     },
     "6b213ec10355c0bb6bc8a8ed": {
       "bufferId": "6b213ec10355c0bb6bc8a8ed",
-      "views": 0,
+      "views": 3,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 0,
+      "score": 3,
       "raw": [
         {
           "name": "Reactions",
@@ -8795,7 +8795,7 @@
         },
         {
           "name": "Views",
-          "value": 0
+          "value": 3
         },
         {
           "name": "Shares",
@@ -8807,11 +8807,11 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 0
+          "value": 0.86
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 0
+          "value": 51.5
         },
         {
           "name": "Reach",
@@ -8829,14 +8829,14 @@
     },
     "6b1fed36c0d6eb5044706c45": {
       "bufferId": "6b1fed36c0d6eb5044706c45",
-      "views": 0,
+      "views": 3,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 0,
+      "score": 3,
       "raw": [
         {
           "name": "Reactions",
@@ -8852,7 +8852,7 @@
         },
         {
           "name": "Views",
-          "value": 0
+          "value": 3
         },
         {
           "name": "Shares",
@@ -8864,11 +8864,11 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 0
+          "value": 0.85
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 0
+          "value": 51.21
         },
         {
           "name": "Reach",
@@ -9224,7 +9224,332 @@
       "type": "card",
       "niche": "cloud-devops",
       "firstSeenAt": "2026-12-15T14:49:25.530Z"
+    },
+    "6b23e1d6551bbd1f2fa293cc": {
+      "bufferId": "6b23e1d6551bbd1f2fa293cc",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 0
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "iPhone owners, there's an update worth doing this week. iOS 27.3 fixes 137 security flaws, including one that could let ",
+      "assets": [
+        "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPCSoyC313POMx1sHIHBmbXr1kop6K7EFx9MMVdA2qyTMInV6M0nt_8b-tK0dwrO7XWTBUUBE9Ol7BptStyl5QIKguzySUN6sIL_MI.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=h0t-Iz2CHAUQ7kNvwGCmBtk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMjY0MjcyNzQ4MDU2MCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ff5d2f940f83238&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84MUNFNTUyODM4M0E0MThCQjJCNkRFRTQ3MjRFMkVERl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzkwMDdDRUNENTY0MzQ0NDNCQzE5MTNCQjQwNDY2OTI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbgs-32zt-zBhUCKAJDMywXQDGiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_RGdwbQ12DazGwdBlUHuug&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQL7oDKD-3wiCvXeUKxV75X22fgsiQbRNGTLXmrXxDhPOOzMIjpvZJxSeN2xwISdDwGI-PgksVoD1g&_nc_enc=U4NTCv5mOXC1KeluB-EmjWt-ZqLz_Dn7P0SaVPdVqxya7-M42-RxXAbgSZcN_C7raxnApGNjBDqtFXEX8Mqb5wZIg52_l5bswHF0sn1phIhDlFcd0AjxDb8it6uGEkPsDPE-Up75nyJJYvLG&oh=00_AQUkyY6wq5YpNqMP2jNx35w7TZ8ETleJBR_PZHdspR8fLA&oe=6B25D7BA"
+      ],
+      "sentAt": "2026-12-17T08:00:03.000Z",
+      "type": "reel",
+      "niche": "apple",
+      "firstSeenAt": "2026-12-17T21:24:39.465Z"
+    },
+    "6b23427d67eb3256f79e3451": {
+      "bufferId": "6b23427d67eb3256f79e3451",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        },
+        {
+          "name": "Replies",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Reactions",
+          "value": 0
+        }
+      ],
+      "text": "",
+      "assets": [
+        "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/696059da7b71f5f5cc3c31ec/69605fa5457dae6a34efc47d/6b23427d67eb3256f79e3451_thumbnail.jpg"
+      ],
+      "sentAt": "2026-12-16T21:41:25.000Z",
+      "type": "card",
+      "niche": "",
+      "firstSeenAt": "2026-12-17T21:24:39.465Z"
+    },
+    "6b22904c10d3619c0fb1decd": {
+      "bufferId": "6b22904c10d3619c0fb1decd",
+      "views": 5,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 5,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 5
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 1.62
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 97.38
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "Thirty years in IT and I can tell you this much: we don't cold-call you out of the blue. If 'IT support' rings you unexp",
+      "assets": [
+        "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQM_Whn2WedCdKKEaPySyb-I6GoRiruAsEuC_tcXXwbmU4KTSxxDHdGqXCn2tIva5nE7mEDFtzcFpPkptwyUhTYjbgWLX_N2IaJUheg.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=Su8LayKqY7oQ7kNvwHksSOo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwNzQ5MDczMzgxMzk5NywiYXNzZXRfYWdlX2RheXMiOjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5094efb00b18b246&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xREQ3MThBRjRCQkE0RDA0QUFDMDA0OTFFNDMwNzBDMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwNkI4RDc5MkUxMDQ5Rjg4NTMyNjcxRUEzNkZFRTUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbaw_2x5_m1BhUCKAJDMywXQDD3S8an754YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=oMz2nsT8bJ1V7u7WwsgEUA&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIGo5J3h9KZ7kfdLFyOOnppje4XpAJFQpC1Ohv_L5xL8MXYlSw_0P_LPKHYiQS4s_IvTEm5O962og&_nc_enc=U-HMYokmgDrI_bNyFkOFe8z29L9KhEuF0uWmGkQoVtvZeozJNRxMHO7xpdNCyiO8n_hot7HuMhz8ac-HDP1eZyGIdXd0gYHr9KHgArsGpegnfjckSC2FjqD6bZKX70-GoKdqkjYCkMMOh462&oh=00_AQVrjf_NWBl5z1QIO-N7agPq9A_fx2mNsPjLIpAXSqLMCA&oe=6B2486E4"
+      ],
+      "sentAt": "2026-12-16T08:00:02.000Z",
+      "type": "reel",
+      "niche": "it-support",
+      "firstSeenAt": "2026-12-17T21:24:39.466Z"
+    },
+    "6b2153730272c4ba7c52601a": {
+      "bufferId": "6b2153730272c4ba7c52601a",
+      "views": 24,
+      "reach": 15,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 36,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 24
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 2.68
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 8.45
+        },
+        {
+          "name": "Reach",
+          "value": 15
+        }
+      ],
+      "text": "Motorola confirms Razr Flex 27 launch date, and a juicy new leak pits.\n\nSend this fix to someone who needs it.\n\n@theitsu",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-reels/20261216-motorola-confirms-razr-flex-27-launch-date-and-a-juicy-new-l.mp4"
+      ],
+      "sentAt": "2026-12-16T04:02:01.398Z",
+      "type": "reel",
+      "niche": "gadgets",
+      "firstSeenAt": "2026-12-17T21:24:39.466Z"
+    },
+    "6b21537178173da2d33b6754": {
+      "bufferId": "6b21537178173da2d33b6754",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Follows",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "Connect your WiFi step by step 🛠️\n\n1. Click the network icon in the system tray\n2. Pick your network name and enter the",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261216-connect-your-wifi-step-by-step/01.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261216-connect-your-wifi-step-by-step/02.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261216-connect-your-wifi-step-by-step/03.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261216-connect-your-wifi-step-by-step/04.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261216-connect-your-wifi-step-by-step/05.png"
+      ],
+      "sentAt": "2026-12-16T01:17:40.583Z",
+      "type": "card",
+      "niche": "it-support",
+      "firstSeenAt": "2026-12-17T21:24:39.466Z"
+    },
+    "6b21536e8829b86a3c0777f9": {
+      "bufferId": "6b21536e8829b86a3c0777f9",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Follows",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "🚩 DAILY RED FLAG\n\nYour system drive is under 15% free space\n\nWhy it's a problem: A full drive crawls no matter how new ",
+      "assets": [
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261216-your-system-drive-is-under-15-free-space/01.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261216-your-system-drive-is-under-15-free-space/02.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261216-your-system-drive-is-under-15-free-space/03.png",
+        "https://raw.githubusercontent.com/ArtDgr/ig-auto/main/out/instagram-ready/20261216-your-system-drive-is-under-15-free-space/04.png"
+      ],
+      "sentAt": "2026-12-16T08:43:24.753Z",
+      "type": "card",
+      "niche": "it-support",
+      "firstSeenAt": "2026-12-17T21:24:39.466Z"
     }
   },
-  "updatedAt": "2026-12-16T09:03:30.326Z"
+  "updatedAt": "2026-12-17T21:24:39.482Z"
 }

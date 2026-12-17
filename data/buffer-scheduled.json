@@ -522,5 +522,34 @@
       "dueAt": "2026-12-16T04:00:00.000Z",
       "niche": "gadgets"
     }
+  },
+  "2026-12-18": {
+    "0": {
+      "postId": "20261218-you-reuse-the-same-email-for-everything",
+      "bufferId": "6b24530ec0c7ba1de1580abf",
+      "dueAt": "2026-12-18T08:43:00.000Z",
+      "niche": "security",
+      "title": "You reuse the same email for everything"
+    },
+    "3": {
+      "postId": "20261218-put-a-website-behind-https",
+      "bufferId": "6b245311fe56bf747cc983b2",
+      "dueAt": "2026-12-18T01:18:00.000Z",
+      "niche": "cloud-devops",
+      "title": "Put a website behind HTTPS"
+    },
+    "4": {
+      "postId": "20261218-gadget-focus-how-to-watch-the-good-ship-murder-season-4-on-channel-5-",
+      "bufferId": "6b245313c0c7ba1de158100b",
+      "dueAt": "2026-12-18T08:13:00.000Z",
+      "niche": "gadgets",
+      "title": "How to watch The Good Ship Murder season 4 on Channel…"
+    },
+    "reel": {
+      "file": "20261218-entering-your-passcode-in-public-may-be-less-safe-thanks-to.mp4",
+      "bufferId": "6b24531551188606e6f33925",
+      "dueAt": "2026-12-18T04:00:00.000Z",
+      "niche": "apple"
+    }
   }
 }

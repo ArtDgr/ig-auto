@@ -3117,14 +3117,14 @@
     },
     "6b19557229a70fe7b4758889": {
       "bufferId": "6b19557229a70fe7b4758889",
-      "views": 1,
+      "views": 2,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 1,
+      "score": 2,
       "raw": [
         {
           "name": "Reactions",
@@ -3140,7 +3140,7 @@
         },
         {
           "name": "Views",
-          "value": 1
+          "value": 2
         },
         {
           "name": "Shares",
@@ -8494,14 +8494,14 @@
     },
     "6b1b05884095f34b459528a0": {
       "bufferId": "6b1b05884095f34b459528a0",
-      "views": 1,
+      "views": 2,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 1,
+      "score": 2,
       "raw": [
         {
           "name": "Reactions",
@@ -8517,7 +8517,7 @@
         },
         {
           "name": "Views",
-          "value": 1
+          "value": 2
         },
         {
           "name": "Shares",
@@ -8661,14 +8661,14 @@
     },
     "6b1a637a1c984e8abe142f17": {
       "bufferId": "6b1a637a1c984e8abe142f17",
-      "views": 1,
+      "views": 3,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 1,
+      "score": 3,
       "raw": [
         {
           "name": "Reactions",
@@ -8684,7 +8684,7 @@
         },
         {
           "name": "Views",
-          "value": 1
+          "value": 3
         },
         {
           "name": "Shares",
@@ -8772,14 +8772,14 @@
     },
     "6b213ec10355c0bb6bc8a8ed": {
       "bufferId": "6b213ec10355c0bb6bc8a8ed",
-      "views": 3,
+      "views": 4,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 3,
+      "score": 4,
       "raw": [
         {
           "name": "Reactions",
@@ -8795,7 +8795,7 @@
         },
         {
           "name": "Views",
-          "value": 3
+          "value": 4
         },
         {
           "name": "Shares",
@@ -8807,11 +8807,11 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 0.86
+          "value": 0.87
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 51.5
+          "value": 26.13
         },
         {
           "name": "Reach",
@@ -8829,14 +8829,14 @@
     },
     "6b1fed36c0d6eb5044706c45": {
       "bufferId": "6b1fed36c0d6eb5044706c45",
-      "views": 3,
+      "views": 4,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 3,
+      "score": 4,
       "raw": [
         {
           "name": "Reactions",
@@ -8852,7 +8852,7 @@
         },
         {
           "name": "Views",
-          "value": 3
+          "value": 4
         },
         {
           "name": "Shares",
@@ -8864,11 +8864,11 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 0.85
+          "value": 0.86
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 51.21
+          "value": 25.95
         },
         {
           "name": "Reach",
@@ -9227,14 +9227,14 @@
     },
     "6b23e1d6551bbd1f2fa293cc": {
       "bufferId": "6b23e1d6551bbd1f2fa293cc",
-      "views": 0,
+      "views": 6,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 0,
+      "score": 6,
       "raw": [
         {
           "name": "Reactions",
@@ -9250,7 +9250,7 @@
         },
         {
           "name": "Views",
-          "value": 0
+          "value": 6
         },
         {
           "name": "Shares",
@@ -9262,11 +9262,11 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 0
+          "value": 4.18
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 0
+          "value": 125.27
         },
         {
           "name": "Reach",
@@ -9325,14 +9325,14 @@
     },
     "6b22904c10d3619c0fb1decd": {
       "bufferId": "6b22904c10d3619c0fb1decd",
-      "views": 5,
+      "views": 6,
       "reach": 0,
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "score": 5,
+      "score": 6,
       "raw": [
         {
           "name": "Reactions",
@@ -9348,7 +9348,7 @@
         },
         {
           "name": "Views",
-          "value": 5
+          "value": 6
         },
         {
           "name": "Shares",
@@ -9360,11 +9360,11 @@
         },
         {
           "name": "Watch Time (min)",
-          "value": 1.62
+          "value": 1.63
         },
         {
           "name": "Avg. Watch Time (sec)",
-          "value": 97.38
+          "value": 48.92
         },
         {
           "name": "Reach",
@@ -9549,7 +9549,105 @@
       "type": "card",
       "niche": "it-support",
       "firstSeenAt": "2026-12-17T21:24:39.466Z"
+    },
+    "6b253360b48bec6858737b99": {
+      "bufferId": "6b253360b48bec6858737b99",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Reactions",
+          "value": 0
+        },
+        {
+          "name": "Comments",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Shares",
+          "value": 0
+        },
+        {
+          "name": "Saves",
+          "value": 0
+        },
+        {
+          "name": "Watch Time (min)",
+          "value": 0
+        },
+        {
+          "name": "Avg. Watch Time (sec)",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        }
+      ],
+      "text": "Buying gift cards this week? Check the back before you pay. If the silver panel looks scratched or the seal's been tampe",
+      "assets": [
+        "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m86/AQOkGOJv4qRP1FTL7bqK4rRFTRCeRRikweVBqzPR_Di0gXIStqUzy90QOvnf5Pctyk8vuDxSgeEunsPjR8zPHVHX5J98IYG4y6f7DGE.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=Dhy8l0fJDe0Q7kNvwHALicC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ1MDE0NDQzNzEwNTY4MCwiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7f7ce0f2386813c0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ERkExOEIxRDczRTc0Q0U1QTFCRkJCNzVGNDgzOUJDQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0RFQTIwNDM2RjY3QjRGNDQ4RUMzMEU0NjVEMkIwRUZDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACag0N-AwrmTBRUCKAJDMywXQDEZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=Ls8Rc76xo2w-wQb9a6AHTA&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKwGBWOqH4Q7qK2RR0a1Z3_LoaNgVYXkq6j5XZdE7gq15vSA6qT45YnCgPTC1VR4bxjFzmhC-F4qg&_nc_ct=FQQlBhUKAA&_nc_enc=U5CYTuJXcabrzSatw1q6tLB05JOfBwV-t01tkpDpjNjK_wGKq1U9dce_mmyHLM8BVnf7LKTtmXFaxch2f1QCTljUh2F7g9ltuTzIFunb96jM5MVwFG8OHLSitPNbzP73wLkoV0v-10GP32K6&oh=00_AQVKvIdWk3S85VT9xgc0U74iX3vgqb757SWXVJ1nm6G6eg&oe=6B271043"
+      ],
+      "sentAt": "2026-12-18T08:00:02.000Z",
+      "type": "reel",
+      "niche": "",
+      "firstSeenAt": "2026-12-18T23:01:12.978Z"
+    },
+    "6b249afce132891607d0609a": {
+      "bufferId": "6b249afce132891607d0609a",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "score": 0,
+      "raw": [
+        {
+          "name": "Views",
+          "value": 0
+        },
+        {
+          "name": "Reach",
+          "value": 0
+        },
+        {
+          "name": "Replies",
+          "value": 0
+        },
+        {
+          "name": "Eng. Rate",
+          "value": 0
+        },
+        {
+          "name": "Reactions",
+          "value": 0
+        }
+      ],
+      "text": "",
+      "assets": [
+        "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/696059da7b71f5f5cc3c31ec/69605fa5457dae6a34efc47d/6b249afce132891607d0609a_thumbnail.jpg"
+      ],
+      "sentAt": "2026-12-17T23:36:49.000Z",
+      "type": "card",
+      "niche": "",
+      "firstSeenAt": "2026-12-18T23:01:12.979Z"
     }
   },
-  "updatedAt": "2026-12-17T23:01:41.904Z"
+  "updatedAt": "2026-12-18T23:01:12.988Z"
 }

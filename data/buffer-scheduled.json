@@ -551,5 +551,27 @@
       "dueAt": "2026-12-18T04:00:00.000Z",
       "niche": "apple"
     }
+  },
+  "2026-12-19": {
+    "1": {
+      "postId": "20261219-stronger-wifi-signal-means-faster-internet",
+      "bufferId": "6b25bb31df824b962d1626db",
+      "dueAt": "2026-12-19T08:51:00.000Z",
+      "niche": "it-support",
+      "title": "Stronger WiFi signal means faster internet"
+    },
+    "2": {
+      "postId": "20261219-what-reviewers-check-that-you-don-t",
+      "bufferId": "6b25bb33ce33402916ed3629",
+      "dueAt": "2026-12-19T01:08:00.000Z",
+      "niche": "hardware",
+      "title": "What reviewers check that you don't"
+    },
+    "reel": {
+      "file": "20261219-ipad-mini-8-teardown-reveals-smaller-battery-iphone-duo-leve.mp4",
+      "bufferId": "6b25bb3690643a28a1044d52",
+      "dueAt": "2026-12-19T04:00:00.000Z",
+      "niche": "apple"
+    }
   }
 }

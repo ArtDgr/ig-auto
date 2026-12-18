@@ -1,174 +1,145 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-17T23:01:28.026Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T23:00:51.777Z",
   "posts": [
     {
-      "id": "20261218-your-router-hasn-t-been-updated-in-years",
+      "id": "20261219-you-never-restart-your-pc",
       "slot": 0,
-      "niche": "security",
-      "nicheLabel": "Cybersecurity & Privacy",
-      "accent": "#FF4D4D",
-      "emoji": "🔐",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "Your router hasn't been updated in years",
+      "title": "You never restart your PC",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Your router hasn't been updated in years\nUnpatched router firmware is a silent back door."
+          "text": "You never restart your PC\nCaches, stuck sessions and pending updates pile up until something breaks."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Unpatched router firmware is a silent back door."
+          "text": "WHY IT'S A PROBLEM — Caches, stuck sessions and pending updates pile up until something breaks."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Check firmware once a quarter — security patches hide there."
+          "text": "THE FIX — One restart a week clears state and flushes memory."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 Your router hasn't been updated in years #2FA #privacy #techtips Follow for daily tech intel.",
+      "caption": "🚩 You never restart your PC #techsupport #Windows11 #itsupportguru Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261218-you-must-charge-your-iphone-to-100",
+      "id": "20261219-public-wifi-is-a-free-pass",
       "slot": 1,
-      "niche": "apple",
-      "nicheLabel": "Apple & macOS",
-      "accent": "#C7E1FF",
-      "emoji": "🍎",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "You must charge your iPhone to 100%",
+      "title": "Public WiFi is a free pass",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You must charge your iPhone to 100%"
+          "text": "Public WiFi is a free pass"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Lithium batteries age fastest at the extremes. Charging to 80% for daily use keeps meaningful capacity for years instead of months."
+          "text": "THE TRUTH — Public networks can be sniffed. Without a VPN, your login can ride on the same air as a stranger's."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: You must charge your iPhone to 100% Truth: Lithium batteries age fastest at the extremes. Charging to 80% for daily use keeps… #iOS #macOS #techtips Follow for daily tech intel.",
+      "caption": "🛑 Myth: Public WiFi is a free pass Truth: Public networks can be sniffed. Without a VPN, your login can ride on the same air as a… #2FA #cybersecurity #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261218-prompt-tricks-it-pros-use-daily",
+      "id": "20261219-ops-rules-that-prevent-the-worst-outages",
       "slot": 2,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "Prompt tricks IT pros use daily",
+      "title": "Ops rules that prevent the worst outages",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Prompt tricks IT pros use daily\nGive the model a role: 'You are a senior sysadmin'"
+          "text": "Ops rules that prevent the worst outages\nSet budgets and alerts before you build"
         },
         {
           "kind": "facts",
-          "text": "Give the model a role: 'You are a senior sysadmin'\nState the goal and constraints, not just the question\nAsk for options, then a recommendation\nVerify code before running — AI writes plausible bugs too\nVersion your best prompts like you version code"
+          "text": "Set budgets and alerts before you build\nCap autoscale and scale dev to zero\nTag everything at creation, never later\nTest restores monthly — 'success' isn't proof\nMake infra code so it's reviewable and rollback-able"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 Prompt tricks IT pros use daily — Give the model a role: 'You are a senior sysadmin' #ChatGPT #AI #tech Follow for daily tech intel.",
+      "caption": "🔓 Ops rules that prevent the worst outages — Set budgets and alerts before you build #Kubernetes #AWS #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261218-clean-a-laptop-without-breaking-it",
+      "id": "20261219-free-up-iphone-storage-in-5-minutes",
       "slot": 3,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Clean a laptop without breaking it",
+      "title": "Free up iPhone storage in 5 minutes",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Clean a laptop without breaking it\nPower down and unplug first"
+          "text": "Free up iPhone storage in 5 minutes\nSettings > General > iPhone Storage"
         },
         {
           "kind": "step",
-          "text": "Power down and unplug first"
+          "text": "Settings > General > iPhone Storage"
         },
         {
           "kind": "step",
-          "text": "Use compressed air in short bursts on vents"
+          "text": "Delete the biggest offline videos and games first"
         },
         {
           "kind": "step",
-          "text": "Wipe the lid with microfiber and isopropyl"
+          "text": "Offload apps you haven't opened in months"
         },
         {
           "kind": "step",
-          "text": "Never spray liquid directly at ports or fans"
+          "text": "Let iOS offload photos automatically"
         },
         {
           "kind": "step",
-          "text": "Do it quarterly — dust is the silent throttler."
+          "text": "Check again in a week — it stays under control."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "💻 Clean a laptop without breaking it #hardware #PC #itsupportguru Follow for daily tech intel.",
-      "status": "pending"
-    },
-    {
-      "id": "20261218-gadget-focus-how-to-watch-the-good-ship-murder-season-4-on-channel-5-",
-      "slot": 4,
-      "niche": "gadgets",
-      "nicheLabel": "Smartphones & Gadgets",
-      "accent": "#FFB020",
-      "emoji": "📱",
-      "format": "carousel",
-      "kind": "gadget-focus",
-      "title": "How to watch The Good Ship Murder season 4 on Channel…",
-      "source": "TechRadar",
-      "link": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-the-good-ship-murder-season-4",
-      "slides": [
-        {
-          "kind": "hook",
-          "text": "How to watch The Good Ship Murder season 4 on\nHow to watch The Good Ship Murder season 4 on Channel 5 — Stream from anywhere for free"
-        },
-        {
-          "kind": "brief",
-          "text": "Shayne Ward and Catherine Tyldesley kick off the new season with a Christmas special.\nHere, we explain how to watch The Good Ship Murder season 4 for FREE."
-        },
-        {
-          "kind": "cta",
-          "text": "Save this story — you'll want it later."
-        }
-      ],
-      "caption": "📱 How to watch The Good Ship Murder season 4 on Channel… (TechRadar) https://www.techradar.com/entertainment/tv-shows/how-to-watch-the-good-ship-murder-season-4 #smartphone #gadgets #itsupportguru Follow for daily tech intel.",
+      "caption": "🍎 Free up iPhone storage in 5 minutes #iOS #macOS #techtips Follow for daily tech intel.",
       "status": "pending"
     }
   ],

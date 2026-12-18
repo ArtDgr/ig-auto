@@ -1,5 +1,5 @@
-# Daily Status 2026-12-17
+# Daily Status 2026-12-18
 
 - Audit: PASS (see logs)
 - Next 14d runs: 3
-- Manifest: 2026-12-17
+- Manifest: 2026-12-18

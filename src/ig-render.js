@@ -7,6 +7,16 @@ import { loadPlan } from "./ig-generator.js";
 const W = 1080;
 const H = 1350;
 
+// Current brand logo (assets/logo.jpg — the profile owl, pulled Dec 20 from
+// the live profile). Embedded as a data URI so headless Chromium renders it
+// reliably inside setContent() without file-access flags. Missing file =>
+// graceful fallback to the plain accent dot in the header.
+let LOGO_DATA_URI = null;
+try {
+  const logoBuf = fs.readFileSync(path.join("assets", "logo.jpg"));
+  LOGO_DATA_URI = `data:image/jpeg;base64,${logoBuf.toString("base64")}`;
+} catch {}
+
 function esc(s) {
   return String(s)
     .replace(/&/g, "&amp;")
@@ -284,6 +294,7 @@ export function cardHtml(post, slide, index, total) {
   .top { display: flex; align-items: center; justify-content: space-between; font-size: 30px; letter-spacing: 3px; color: #8B93A6; position: relative; z-index: 1; }
   .top .dot { display: inline-block; width: 20px; height: 20px; border-radius: 50%; background: ${accent}; margin-right: 18px; box-shadow: 0 0 0 6px ${accent}33; }
   .top .brand { display: flex; align-items: center; font-weight: 900; color: #FFFFFF; text-transform: uppercase; letter-spacing: 2px; }
+  .brand-icon { width: 62px; height: 62px; border-radius: 16px; object-fit: cover; object-position: center 38%; margin-right: 16px; flex: none; border: 2px solid rgba(255,255,255,.28); box-shadow: 0 6px 18px rgba(0,0,0,.45); }
   .top .handle { font-size: 27px; letter-spacing: 1px; color: #A9B1C2; font-weight: 600; }
   .stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 30px 8px 20px; position: relative; z-index: 1; }
   body.poster .stage { justify-content: flex-end; padding-bottom: 4px; }
@@ -350,7 +361,7 @@ export function cardHtml(post, slide, index, total) {
 </style></head><body${bodyTag}>
   <div class="motif">${motifSvg}${motifSvg ? motifSvg.replace("<svg ", "<svg class=\"motif-2\" ") : ""}</div>
   <div class="top">
-    <div class="brand"><span class="dot"></span>${brand}</div>
+    <div class="brand">${LOGO_DATA_URI ? `<img class="brand-icon" src="${LOGO_DATA_URI}" alt=""/>` : `<span class="dot"></span>`}${brand}</div>
     <div class="handle">${esc(handle)}</div>
   </div>
   <div class="stage${["facts", "brief", "step", "body"].includes(kind) ? " scrim" : ""}">${content}</div>

@@ -288,7 +288,20 @@ export async function renderDeck(deck, outPath) {
   const concat = path.join(base, "concat.mp4");
   await ff(["-f", "concat", "-safe", "0", "-i", listFile, "-c", "copy", "-y", concat]);
 
-  await ff(["-i", concat, "-i", audio, "-c:v", "copy", "-c:a", "aac", "-shortest", "-y", outPath]);
+  const logoPath = path.join("assets", "logo.jpg");
+  if (fs.existsSync(logoPath)) {
+    // Brand icon (current owl logo) top-left on every frame — same mark as
+    // the card header, so reels and posts read as one account at a glance.
+    await ff([
+      "-i", concat, "-i", audio, "-loop", "1", "-i", logoPath,
+      "-filter_complex", "[2:v]scale=150:150:flags=lanczos,format=rgba[lg];[0:v][lg]overlay=36:36:format=auto[v]",
+      "-map", "[v]", "-map", "1:a",
+      "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+      "-c:a", "aac", "-shortest", "-y", outPath
+    ]);
+  } else {
+    await ff(["-i", concat, "-i", audio, "-c:v", "copy", "-c:a", "aac", "-shortest", "-y", outPath]);
+  }
   return outPath;
 }
 

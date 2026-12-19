@@ -1,26 +1,26 @@
 {
-  "date": "20261219",
+  "date": "20261220",
   "deck": {
-    "id": "ipad-mini-8-teardown-reveals-smaller-battery-iphone-duo-leve",
+    "id": "chatgpt-voice-gets-live-video-with-new-gpt-live-1-2-model",
     "niche": "apple",
-    "href": "https://appleinsider.com/articles/26/12/17/ipad-mini-8-teardown-reveals-smaller-battery-iphone-duo-level-repairability?utm_source=rss",
-    "title": "iPad mini 8 teardown reveals smaller battery, iPhone Duo-level",
+    "href": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
+    "title": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model",
     "pillar": "DAILY IT FIX",
     "slides": [
       {
-        "text": "iPad mini 8 teardown reveals smaller battery",
+        "text": "ChatGPT Voice Gets Live Video With New",
         "kind": "hook"
       },
       {
-        "text": "A new teardown reveals Apple's eighth-generation iPad mini offers a few",
+        "text": "OpenAI today announced a new voice model, GPT-Live–1.2.",
         "kind": "body"
       },
       {
-        "text": "Apple's iPad mini 8 is easier to repair than preceding models.",
+        "text": "The model gains live video, so it can listen, speak, and see all at once.",
         "kind": "body"
       },
       {
-        "text": "Back in October 2026 , Apple finally gave its tiniest tablet an OLED screen.",
+        "text": "Users can send live video from the iPhone's camera or use screen sharing during",
         "kind": "body"
       },
       {
@@ -29,5 +29,5 @@
       }
     ]
   },
-  "caption": "iPad mini 8 teardown reveals smaller battery.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru — daily fixes, no jargon.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily"
+  "caption": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model.\n\nSend this fix to someone who needs it.\n\n@theitsupportguru — one fix every weekday, no jargon.\n\n#techsupport #techtips #itsupportguru #sysadmin #techdaily"
 }

@@ -1,141 +1,141 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-18T23:00:42.185Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T23:48:10.481Z",
   "posts": [
     {
-      "id": "20261219-you-ve-never-run-a-battery-report",
+      "id": "20261220-you-clean-your-pc-with-booster-apps",
       "slot": 0,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "it-support",
+      "nicheLabel": "IT Support & Troubleshooting",
+      "accent": "#00E5FF",
+      "emoji": "🛠️",
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "hook": "Never run a battery report",
-      "title": "You've never run a battery report",
+      "hook": "Cleaning your PC with booster apps",
+      "title": "You 'clean' your PC with booster apps",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Never run a battery report\nLaptop batteries degrade silently."
+          "text": "Cleaning your PC with booster apps\nThey delete the wrong things and claim to fix problems you don't have."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Laptop batteries degrade silently."
+          "text": "WHY IT'S A PROBLEM — They delete the wrong things and claim to fix problems you don't have."
         },
         {
           "kind": "body",
-          "text": "THE FIX — Run `powercfg /batteryreport` before you trust a 'like new' listing."
+          "text": "THE FIX — Use Settings > Storage and Disk Cleanup — nothing more."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 DAILY RED FLAG\n\nYou've never run a battery report\n\nWhy it's a problem: Laptop batteries degrade silently.\nThe fix: Run `powercfg /batteryreport` before you trust a 'like new' listing.\n\nSave this before it becomes a repair bill. Tag the coworker who needs this one.\n\n@theitsupportguru — daily fixes, no jargon.\n\n#batterytips #laptop #pc #theitsupportguru #techtips",
+      "caption": "🚩 DAILY RED FLAG\n\nYou 'clean' your PC with booster apps\n\nWhy it's a problem: They delete the wrong things and claim to fix problems you don't have.\nThe fix: Use Settings > Storage and Disk Cleanup — nothing more.\n\nSave this before it becomes a repair bill. What's your fix for this one? Drop it in the comments.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#itsupport #techsupport #theitsupportguru #sysadmin #pchelp",
       "status": "pending"
     },
     {
-      "id": "20261219-stronger-wifi-signal-means-faster-internet",
+      "id": "20261220-hackers-only-attack-big-companies",
       "slot": 1,
-      "niche": "it-support",
-      "nicheLabel": "IT Support & Troubleshooting",
-      "accent": "#00E5FF",
-      "emoji": "🛠️",
+      "niche": "security",
+      "nicheLabel": "Cybersecurity & Privacy",
+      "accent": "#FF4D4D",
+      "emoji": "🔐",
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "hook": "FALSE: Stronger WiFi signal means faster internet",
-      "title": "Stronger WiFi signal means faster internet",
+      "hook": "FALSE: Hackers only attack big companies",
+      "title": "Hackers only attack big companies",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "FALSE: Stronger WiFi signal means faster internet"
+          "text": "FALSE: Hackers only attack big companies"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Signal bars show your connection to the router, not internet speed. Slow speeds are usually the ISP line or a congested band — test wired with a cable before blaming the router's position."
+          "text": "THE TRUTH — Attacks are automated and indiscriminate — small businesses and home accounts get sprayed constantly because they're easy wins, not because they're valuable."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Stronger WiFi signal means faster internet\nTruth: Signal bars show your connection to the router, not internet speed. Slow speeds are usually the ISP line or a congested band — test wired with a cable before blaming the router's position.\n\nShare this with the person who still believes it. Bookmark this — you'll need it at 2am.\n\n@theitsupportguru — tech myths, busted daily.\n\n#homenetwork #itsupport #techsupport #theitsupportguru #techdaily",
+      "caption": "🛑 TECH MYTHBUSTER\n\nMyth: Hackers only attack big companies\nTruth: Attacks are automated and indiscriminate — small businesses and home accounts get sprayed constantly because they're easy wins, not because they're valuable.\n\nShare this with the person who still believes it. Tag the coworker who needs this one.\n\n@theitsupportguru — tech myths, busted daily.\n\n#infosec #cybersecurity #security #theitsupportguru #sysadmin",
       "status": "pending"
     },
     {
-      "id": "20261219-what-reviewers-check-that-you-don-t",
+      "id": "20261220-the-fastest-way-to-find-anything-on-a-mac",
       "slot": 2,
-      "niche": "hardware",
-      "nicheLabel": "Laptops & PC Hardware",
-      "accent": "#8FE3B0",
-      "emoji": "💻",
+      "niche": "apple",
+      "nicheLabel": "Apple & macOS",
+      "accent": "#C7E1FF",
+      "emoji": "🍎",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "hook": "What reviewers check that you don't",
-      "title": "What reviewers check that you don't",
+      "hook": "The fastest way to find anything on a Mac",
+      "title": "The fastest way to find anything on a Mac",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "What reviewers check that you don't\nSustained FPS at your resolution, not peak numbers"
+          "text": "The fastest way to find anything on a Mac\nSpotlight is the app launcher and file finder"
         },
         {
           "kind": "facts",
-          "text": "Sustained FPS at your resolution, not peak numbers\nThermal throttling after 20 minutes of load\nThe GPU's real TGP in watts\nPanel brightness in nits — skipped too often\nBattery capacity, not just 'up to 10 hours'"
+          "text": "Spotlight is the app launcher and file finder\nSwipe left past the last page for App Library\nDrag onto the Dock to avoid desktop clutter\nUse Activity Monitor to find the real battery hog\nScreenshots live in one album — clean it weekly"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "What reviewers check that you don't 🔓\n\nThe stuff that never makes the manual.\n\n• Sustained FPS at your resolution, not peak numbers\n• Thermal throttling after 20 minutes of load\n• The GPU's real TGP in watts\n• Panel brightness in nits — skipped too often\n\nSave this — it'll be your shortcut later. Save time, money and stress. Follow for daily fixes, no jargon.\n\n@theitsupportguru — the stuff tickets don't teach you.\n\n#laptop #pc #theitsupportguru #techtips #hardware",
+      "caption": "The fastest way to find anything on a Mac 🔓\n\nInsider knowledge, free.\n\n• Spotlight is the app launcher and file finder\n• Swipe left past the last page for App Library\n• Drag onto the Dock to avoid desktop clutter\n• Use Activity Monitor to find the real battery hog\n\nSave this — it'll be your shortcut later. Save time, money and stress. Follow for daily fixes, no jargon.\n\n@theitsupportguru — insider IT secrets, free, every weekday.\n\n#apple #iphone #theitsupportguru #techtips #macbook",
       "status": "pending"
     },
     {
-      "id": "20261219-summarize-a-long-article-in-2-minutes",
+      "id": "20261220-set-up-a-github-actions-pipeline",
       "slot": 3,
-      "niche": "ai",
-      "nicheLabel": "AI & Machine Learning",
-      "accent": "#FF5C7A",
-      "emoji": "🤖",
+      "niche": "cloud-devops",
+      "nicheLabel": "Cloud & DevOps",
+      "accent": "#7C5CFF",
+      "emoji": "☁️",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "hook": "Summarize a long article in 2 minutes",
-      "title": "Summarize a long article in 2 minutes",
+      "hook": "Set up a GitHub Actions pipeline",
+      "title": "Set up a GitHub Actions pipeline",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Summarize a long article in 2 minutes\nCopy the article or paste the text"
+          "text": "Set up a GitHub Actions pipeline\nAdd a workflow file in .github/workflows/"
         },
         {
           "kind": "step",
-          "text": "Copy the article or paste the text"
+          "text": "Add a workflow file in .github/workflows/"
         },
         {
           "kind": "step",
-          "text": "Prompt: 'Summarize in 5 bullets under 15 words each'"
+          "text": "Use a simple job: checkout + run tests"
         },
         {
           "kind": "step",
-          "text": "Ask for the three biggest risks or takeaways"
+          "text": "Push — the pipeline runs automatically"
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "Summarize a long article in 2 minutes 🤖\n\n1. Copy the article or paste the text\n2. Prompt: 'Summarize in 5 bullets under 15 words each'\n3. Ask for the three biggest risks or takeaways\n\nSave this for the next ticket. Save time, money and stress. Follow for daily fixes, no jargon.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#ai #artificialintelligence #theitsupportguru #itpro #machinelearning",
+      "caption": "Set up a GitHub Actions pipeline ☁️\n\n1. Add a workflow file in .github/workflows/\n2. Use a simple job: checkout + run tests\n3. Push\n     ✓ the pipeline runs automatically\n\nSave this for the next ticket. Save time, money and stress. Follow for daily fixes, no jargon.\n\n@theitsupportguru — real fixes, explained plainly.\n\n#cloud #devops #theitsupportguru #techsupport #cloudcomputing",
       "status": "pending"
     }
   ]

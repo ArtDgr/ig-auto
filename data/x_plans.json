@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-18T23:00:51.777Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T23:48:21.735Z",
   "posts": [
     {
-      "id": "20261219-you-never-restart-your-pc",
+      "id": "20261220-your-system-drive-is-under-15-free-space",
       "slot": 0,
       "niche": "it-support",
       "nicheLabel": "IT Support & Troubleshooting",
@@ -12,32 +12,32 @@
       "format": "image",
       "kind": "redflag",
       "pillar": "DAILY RED FLAG",
-      "title": "You never restart your PC",
+      "title": "Your system drive is under 15% free space",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "You never restart your PC\nCaches, stuck sessions and pending updates pile up until something breaks."
+          "text": "Your system drive is under 15% free\nA full drive crawls no matter how new the PC is."
         },
         {
           "kind": "body",
-          "text": "WHY IT'S A PROBLEM — Caches, stuck sessions and pending updates pile up until something breaks."
+          "text": "WHY IT'S A PROBLEM — A full drive crawls no matter how new the PC is."
         },
         {
           "kind": "body",
-          "text": "THE FIX — One restart a week clears state and flushes memory."
+          "text": "THE FIX — Settings > Storage > Temporary files — clear it, then empty the Recycle Bin."
         },
         {
           "kind": "cta",
           "text": "Save this before it costs you a repair bill."
         }
       ],
-      "caption": "🚩 You never restart your PC #techsupport #Windows11 #itsupportguru Follow for daily tech intel.",
+      "caption": "🚩 Your system drive is under 15% free space #Windows11 #sysadmin #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261219-public-wifi-is-a-free-pass",
+      "id": "20261220-deleting-a-file-removes-it-forever",
       "slot": 1,
       "niche": "security",
       "nicheLabel": "Cybersecurity & Privacy",
@@ -46,100 +46,100 @@
       "format": "image",
       "kind": "myth",
       "pillar": "TECH MYTHBUSTER",
-      "title": "Public WiFi is a free pass",
+      "title": "Deleting a file removes it forever",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Public WiFi is a free pass"
+          "text": "Deleting a file removes it forever"
         },
         {
           "kind": "body",
-          "text": "THE TRUTH — Public networks can be sniffed. Without a VPN, your login can ride on the same air as a stranger's."
+          "text": "THE TRUTH — Delete usually just drops the pointer — recovery tools can pull 'deleted' photos and documents straight back. Empty the trash, and encrypt the drive so nothing survives."
         },
         {
           "kind": "cta",
           "text": "Share this with the person who still believes it."
         }
       ],
-      "caption": "🛑 Myth: Public WiFi is a free pass Truth: Public networks can be sniffed. Without a VPN, your login can ride on the same air as a… #2FA #cybersecurity #techtips Follow for daily tech intel.",
+      "caption": "🛑 Myth: Deleting a file removes it forever Truth: Delete usually just drops the pointer — recovery tools can pull 'deleted' photos and… #2FA #cybersecurity #tech Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261219-ops-rules-that-prevent-the-worst-outages",
+      "id": "20261220-how-to-tell-if-your-battery-is-really-dying",
       "slot": 2,
-      "niche": "cloud-devops",
-      "nicheLabel": "Cloud & DevOps",
-      "accent": "#7C5CFF",
-      "emoji": "☁️",
+      "niche": "gadgets",
+      "nicheLabel": "Smartphones & Gadgets",
+      "accent": "#FFB020",
+      "emoji": "📱",
       "format": "carousel",
       "kind": "secrets",
       "pillar": "IT GURU SECRETS",
-      "title": "Ops rules that prevent the worst outages",
+      "title": "How to tell if your battery is really dying",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Ops rules that prevent the worst outages\nSet budgets and alerts before you build"
+          "text": "How to tell if your battery is really dying\nCheck Settings > Battery > Battery Health"
         },
         {
           "kind": "facts",
-          "text": "Set budgets and alerts before you build\nCap autoscale and scale dev to zero\nTag everything at creation, never later\nTest restores monthly — 'success' isn't proof\nMake infra code so it's reviewable and rollback-able"
+          "text": "Check Settings > Battery > Battery Health\nUnder 85% means meaningful capacity is gone\nWatch which app sits at 40%+ in battery usage\nA rogue location app drains more than screen\nRestart weekly to clear silent background hogs"
         },
         {
           "kind": "cta",
           "text": "Save this — insider knowledge only pays off when you use it."
         }
       ],
-      "caption": "🔓 Ops rules that prevent the worst outages — Set budgets and alerts before you build #Kubernetes #AWS #techtips Follow for daily tech intel.",
+      "caption": "🔓 How to tell if your battery is really dying — Check Settings > Battery > Battery Health #gadgets #Android #techtips Follow for daily tech intel.",
       "status": "pending"
     },
     {
-      "id": "20261219-free-up-iphone-storage-in-5-minutes",
+      "id": "20261220-build-a-simple-auto-classifier",
       "slot": 3,
-      "niche": "apple",
-      "nicheLabel": "Apple & macOS",
-      "accent": "#C7E1FF",
-      "emoji": "🍎",
+      "niche": "ai",
+      "nicheLabel": "AI & Machine Learning",
+      "accent": "#FF5C7A",
+      "emoji": "🤖",
       "format": "carousel",
       "kind": "howto",
       "pillar": "MICRO GUIDE",
-      "title": "Free up iPhone storage in 5 minutes",
+      "title": "Build a simple auto-classifier",
       "source": null,
       "link": null,
       "slides": [
         {
           "kind": "hook",
-          "text": "Free up iPhone storage in 5 minutes\nSettings > General > iPhone Storage"
+          "text": "Build a simple auto-classifier\nCollect 10-20 examples per category"
         },
         {
           "kind": "step",
-          "text": "Settings > General > iPhone Storage"
+          "text": "Collect 10-20 examples per category"
         },
         {
           "kind": "step",
-          "text": "Delete the biggest offline videos and games first"
+          "text": "Prompt: 'Classify each item into X, Y, or Z'"
         },
         {
           "kind": "step",
-          "text": "Offload apps you haven't opened in months"
+          "text": "Test on items you've never shown it"
         },
         {
           "kind": "step",
-          "text": "Let iOS offload photos automatically"
+          "text": "Refine the examples if it's messy"
         },
         {
           "kind": "step",
-          "text": "Check again in a week — it stays under control."
+          "text": "Good enough to run — keep it monitored."
         },
         {
           "kind": "cta",
           "text": "Save this — you'll need it next time."
         }
       ],
-      "caption": "🍎 Free up iPhone storage in 5 minutes #iOS #macOS #techtips Follow for daily tech intel.",
+      "caption": "🤖 Build a simple auto-classifier #MachineLearning #AI #tech Follow for daily tech intel.",
       "status": "pending"
     }
   ],

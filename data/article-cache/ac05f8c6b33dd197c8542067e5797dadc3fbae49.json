@@ -1,0 +1,15 @@
+{
+  "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+  "fetched": "2026-12-19T23:45:20.617Z",
+  "paragraphs": [
+    "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.”",
+    "Google is dropping the “4” generation number before “Helium” as part of a simplified naming scheme for all current models.",
+    "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. In our internal tests, Helium also lowers estimated live coding costs by 20% to 30% at the medium thinking level, which helps it complete coding turns up to two times faster at xhigh thinking level.",
+    "On the Artificial Analysis Intelligence Index v5.1, Helium scores 55 at its xhigh thinking level compared to Hydrogen’s 50.",
+    "For everyday development, Google says Helium “excels” at scoped edits, bug fixes, backend pull requests, UI iteration, and codebase investigations. In Antigravity, it’s ideal as a subagent running in parallel with Neon, where the larger model is responsible for planning.",
+    "Helium “delivers strong results” for enterprise and other knowledge work, like analyzing complex materials and generating presentations.",
+    "In the Gemini app, Helium replies faster with “fresher, better-grounded responses.” When given complex questions, the model “breaks down dense information into key details and reasons through the pros and cons to give more complete, nuanced analysis.”",
+    "Helium is also better at accomplishing multi-step tasks by working faster and more reliably when using tools. On Zapier’s AutomationBench v1.5, it scores 52% versus Hydrogen’s 44%."
+  ],
+  "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&resize=1200,628"
+}
